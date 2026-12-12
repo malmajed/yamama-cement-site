@@ -1376,5 +1376,106 @@
     ]
    }
   ]
+ },
+ "land": {
+  "intro": {
+   "en": "Yamama's old plant in south Riyadh (Al-Manakh, near Exit 18 and the Al-Kharj road) closed after production moved to Al-Kharj. The company owns about 4.71 million m² there under an electronic deed, carried at about SAR 1 per m². In March 2024 the CEO said the board is studying a city for clean industries and logistics, with details to follow once regulatory approvals are obtained. No later announcement has been found.",
+   "ar": "أُغلق مصنع اليمامة القديم جنوب الرياض (حي المناخ، قرب مخرج 18 وطريق الخرج) بعد انتقال الإنتاج إلى الخرج. تملك الشركة هناك نحو 4.71 مليون م² بصك إلكتروني، مقيدة دفترياً بنحو ريال للمتر. وفي مارس 2024 قال الرئيس التنفيذي إن المجلس يدرس إنشاء مدينة للصناعات النظيفة والخدمات اللوجستية، وإن التفاصيل ستُعلن بعد الحصول على الموافقات النظامية. لم نجد أي إعلان لاحق."
+  },
+  "facts": [
+   {
+    "en": "Deed area",
+    "ar": "مساحة الصك",
+    "v": "4.71m m²"
+   },
+   {
+    "en": "Book value",
+    "ar": "القيمة الدفترية",
+    "v": "~SAR 1 / m²"
+   },
+   {
+    "en": "Value at SAR 1,500/m² (audit's assumption)",
+    "ar": "القيمة عند 1,500 ريال/م² (افتراض المراجعة)",
+    "v": "~SAR 7.07bn"
+   },
+   {
+    "en": "Per share at that value",
+    "ar": "للسهم عند تلك القيمة",
+    "v": "~SAR 34.9"
+   }
+  ],
+  "obs": [
+   {
+    "y": "2019",
+    "en": "Plant buildings, kilns and large dark raw-material and clinker stockpiles visible.",
+    "ar": "مباني المصنع والأفران ومخزونات المواد الخام والكلنكر الداكنة الكبيرة ظاهرة."
+   },
+   {
+    "y": "2020–21",
+    "en": "Stockpiles shrink and disappear; plant structures still standing.",
+    "ar": "تقلّص المخزونات واختفاؤها؛ ومنشآت المصنع ما زالت قائمة."
+   },
+   {
+    "y": "2022–23",
+    "en": "Most plant structures removed; the western plant area becomes bare ground.",
+    "ar": "إزالة معظم منشآت المصنع؛ وتحول الجزء الغربي إلى أرض فضاء."
+   },
+   {
+    "y": "2024–25",
+    "en": "Site largely cleared, with small remnants in the west. The old quarry pit in the centre remains.",
+    "ar": "الموقع شبه خالٍ مع بقايا صغيرة في الغرب، وتبقى حفرة المحجر القديمة في الوسط."
+   },
+   {
+    "y": "2026",
+    "en": "A new curved track or graded path appears in the western part around mid-2026. At 10 m resolution its purpose cannot be identified. No buildings are visible.",
+    "ar": "ظهور مسار منحنٍ جديد أو طريق ممهد في الجزء الغربي نحو منتصف 2026. لا يمكن تحديد غرضه بدقة 10 أمتار. لا تظهر مبانٍ."
+   }
+  ],
+  "labels": [
+   {
+    "x": 0.14,
+    "y": 0.47,
+    "en": "Former plant",
+    "ar": "موقع المصنع السابق"
+   },
+   {
+    "x": 0.56,
+    "y": 0.44,
+    "en": "Old quarry pit",
+    "ar": "حفرة المحجر القديمة"
+   },
+   {
+    "x": 0.33,
+    "y": 0.5,
+    "en": "New track (2026)",
+    "ar": "مسار جديد (2026)"
+   },
+   {
+    "x": 0.62,
+    "y": 0.82,
+    "en": "South Riyadh, Al-Manakh",
+    "ar": "جنوب الرياض، حي المناخ"
+   }
+  ],
+  "news": [
+   {
+    "d": "2024-03-07",
+    "en": "CEO: board studying a clean-industry and logistics city on the 4.71m m² site; details after regulatory approvals.",
+    "ar": "الرئيس التنفيذي: المجلس يدرس مدينة للصناعات النظيفة والخدمات اللوجستية على الأرض البالغة 4.71 مليون م²، والتفاصيل بعد الموافقات النظامية.",
+    "src": "Argaam",
+    "url": "https://www.argaam.com/en/article/articledetail/id/1710842"
+   },
+   {
+    "d": "2020-11-24",
+    "en": "Riyadh municipal council plans final closure of the south-Riyadh cement plant during 2022; six of seven lines already stopped.",
+    "ar": "المجلس البلدي بالرياض يخطط للإغلاق النهائي لمصنع الأسمنت جنوب الرياض خلال 2022، مع توقف ستة من سبعة خطوط.",
+    "src": "Sabq",
+    "url": "https://sabq.org/article/7bDmc3a"
+   }
+  ],
+  "method": {
+   "en": "Images: Copernicus Sentinel-2 true colour at 10 m per pixel, read from the public AWS archive. Each day the site checks for new passes (about every 2–5 days), skips cloudy ones, and compares the newest clear image with the previous one. The change index is the share of pixels inside the outline that changed clearly; normal variation is about 1–6%, and above 10% is flagged for a closer look. The outline is approximate (about 6.2 km²) and drawn from imagery: the deed boundary is not public.",
+   "ar": "الصور: Copernicus Sentinel-2 بالألوان الطبيعية بدقة 10 أمتار للبكسل، من الأرشيف العام على AWS. يفحص الموقع يومياً وجود مرور جديد (كل 2–5 أيام تقريباً)، ويتجاهل الصور الغائمة، ويقارن أحدث صورة صافية بالسابقة. مؤشر التغير هو نسبة البكسلات داخل الحدود التي تغيرت بوضوح؛ التباين الطبيعي نحو 1–6%، وما فوق 10% يُعلَّم للمراجعة. الحدود تقريبية (نحو 6.2 كم²) ومرسومة من الصور، فحدود الصك غير منشورة."
+  }
  }
 }

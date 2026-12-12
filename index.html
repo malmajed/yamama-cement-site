@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yamama Cement investor site</title>
-<meta name="claude:search" content="A bilingual Arabic and English investor website about Yamama Cement, Saudi Exchange ticker 3020. Pages cover an overview, latest news, annual and quarterly financials, technical analysis computed from daily prices, company history, construction projects, the Saudi cement sector and a forensic audit with verification notes. A dropdown menu switches between pages. Dark charcoal hero with an illustrated cement plant, white pages, vermilion and sand charts.">
+<meta name="claude:search" content="A bilingual Arabic and English investor website about Yamama Cement, Saudi Exchange ticker 3020. Pages cover an overview, latest news, annual and quarterly financials, technical analysis computed from daily prices, company history, construction projects, satellite monitoring of the old plant land, the Saudi cement sector and a forensic audit with verification notes. A dropdown menu switches between pages. Dark charcoal hero with an illustrated cement plant, white pages, vermilion and sand charts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap">
 <style>
@@ -91,6 +91,10 @@ td.n,th.n{text-align:end;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .tl div::before{content:"";position:absolute;inset-inline-start:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--ver)}
 .tl b{font:800 26px/1 "Sofia Sans Condensed",sans-serif;display:block;margin-bottom:4px}
 .card{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.sat{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:1;direction:ltr}
+.sat img{width:100%;height:100%;display:block;object-fit:cover}
+.sat svg{position:absolute;inset:0;width:100%;height:100%}
+.sat text{font:600 13px 'Instrument Sans','IBM Plex Sans Arabic',sans-serif;fill:#fff;paint-order:stroke;stroke:#000;stroke-width:3px}
 .pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:10px;color:#fff;white-space:nowrap}
 .kpi{border-top:4px solid var(--ver);padding-top:10px}
 .kpi .big{font-size:44px}
@@ -127,6 +131,7 @@ footer a{color:#fff}
       <a href="#technical"><span lang="en">Technical analysis</span><span lang="ar">التحليل الفني</span></a>
       <a href="#sector"><span lang="en">Cement sector</span><span lang="ar">قطاع الأسمنت</span></a>
       <a href="#projects"><span lang="en">Projects</span><span lang="ar">المشاريع</span></a>
+      <a href="#land"><span lang="en">Old plant land</span><span lang="ar">أرض المصنع القديم</span></a>
       <a href="#history"><span lang="en">History</span><span lang="ar">التاريخ</span></a>
       <a href="#audit"><span lang="en">Forensic audit</span><span lang="ar">المراجعة الجنائية</span></a>
       <a href="#sources"><span lang="en">Sources and updates</span><span lang="ar">المصادر والتحديث</span></a>
@@ -299,6 +304,38 @@ footer a{color:#fff}
   </div></div>
 </section>
 
+<!-- LAND -->
+<section data-page="land">
+  <div class="band"><div class="wrap">
+    <h2><span lang="en">Old plant land, south Riyadh: satellite watch</span><span lang="ar">أرض المصنع القديم جنوب الرياض: متابعة بالأقمار الصناعية</span></h2>
+    <p id="landintro"></p>
+    <div class="grid2">
+      <div>
+        <div class="seg" role="group" id="yrs"></div>
+        <div class="sat"><img id="satimg" alt="Sentinel-2 satellite image of the old plant site" width="800" height="800"><svg id="satsvg" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg></div>
+        <p class="note" id="satcap"></p>
+      </div>
+      <div>
+        <div class="grid3" id="landfacts"></div>
+        <h3 style="margin-top:20px"><span lang="en">What the images show</span><span lang="ar">ما تُظهره الصور</span></h3>
+        <div class="tl" id="landobs"></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="wrap grid2">
+    <div>
+      <h3><span lang="en">Daily monitoring log</span><span lang="ar">سجل المتابعة اليومية</span></h3>
+      <p class="note" id="landchecked"></p>
+      <div class="scroll"><table id="t-land"></table></div>
+    </div>
+    <div>
+      <h3><span lang="en">News about the land</span><span lang="ar">أخبار الأرض</span></h3>
+      <ul class="news" id="landnews"></ul>
+      <p class="note" id="landmethod" style="margin-top:16px"></p>
+    </div>
+  </div></div>
+</section>
+
 <!-- HISTORY -->
 <section data-page="history">
   <div class="band"><div class="wrap grid2">
@@ -437,7 +474,7 @@ const ema=(a,n)=>{const k=2/(n+1);const o=[];a.forEach((v,i)=>o.push(i?v*k+o[i-1
 const rsiF=(a,n=14)=>{const o=a.map(()=>null);let g=0,l=0;for(let i=1;i<=n&&i<a.length;i++){const c=a[i]-a[i-1];g+=Math.max(c,0);l+=Math.max(-c,0)}g/=n;l/=n;if(a.length>n)o[n]=100-100/(1+g/(l||1e-9));for(let i=n+1;i<a.length;i++){const c=a[i]-a[i-1];g=(g*(n-1)+Math.max(c,0))/n;l=(l*(n-1)+Math.max(-c,0))/n;o[i]=100-100/(1+g/(l||1e-9))}return o};
 const sd=(a,n)=>a.map((_,i)=>{if(i<n-1)return null;const w=a.slice(i-n+1,i+1);const m=w.reduce((x,y)=>x+y,0)/n;return Math.sqrt(w.reduce((x,y)=>x+(y-m)**2,0)/n)});
 
-let P=null,D=null,T={},range=252;
+let P=null,D=null,T={},range=252,LJ=null;
 
 const fmtDate=(iso,opt={day:'numeric',month:'short',year:'numeric'})=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(iso))return null;const [y,m,d]=iso.split('-').map(Number);const dt=new Date(y,m-1,d);return {en:dt.toLocaleDateString('en-GB',opt),ar:dt.toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',opt)}};
 const dateL=iso=>{const f=fmtDate(iso);if(f)return L(f.en,f.ar);if(/^\d{4}-\d{2}$/.test(iso)){const g=fmtDate(iso+'-01',{month:'short',year:'numeric'});return L(g.en,g.ar)}return esc(iso.replace('-',' '))};
@@ -611,12 +648,31 @@ function rest(){
   $('#stamp').innerHTML=L(`Last refreshed ${D.meta.updated}. Prices through ${D.meta.priceThrough}; financials through ${D.meta.financialsThrough}.`,`آخر تحديث ${D.meta.updated}. الأسعار حتى ${D.meta.priceThrough}، والقوائم حتى ${D.meta.financialsThrough}.`);
 }
 
+function landPage(){
+  const G=D.land,J=LJ;if(!G||!J)return;
+  $('#landintro').innerHTML=L(G.intro.en,G.intro.ar);
+  $('#landfacts').innerHTML=G.facts.map(f=>`<div class="fact"><small>${L(f.en,f.ar)}</small><strong><bdi dir="ltr">${esc(f.v)}</bdi></strong></div>`).join('');
+  $('#landobs').innerHTML=G.obs.map(o=>`<div><b dir="ltr" style="text-align:start">${esc(o.y)}</b>${L(o.en,o.ar)}</div>`).join('');
+  const last=J.log.length?J.log[J.log.length-1]:null;
+  const opts=[...(J.history||[]).filter(h=>!last||String(h.year)!==last.date.slice(0,4)).map(h=>({k:String(h.year),f:'land/'+h.year+'.jpg',d:h.date.slice(0,4)+'-'+h.date.slice(4,6)+'-'+h.date.slice(6)})),...(last?[{k:'latest',f:'land/latest.jpg',d:last.date}]:[])];
+  const pts=(J.polyPx||[]).map(([x,y])=>(x*1000).toFixed(0)+','+(y*1000).toFixed(0)).join(' ');
+  $('#satsvg').innerHTML=`<polygon points="${pts}" fill="rgba(255,74,28,.12)" stroke="#ff4a1c" stroke-width="4" stroke-dasharray="14 8"/>`+G.labels.map(l=>`<text x="${l.x*1000}" y="${l.y*1000}" text-anchor="middle"><tspan lang="en">${esc(l.en)}</tspan></text><text x="${l.x*1000}" y="${l.y*1000+0}" text-anchor="middle" class="ar"><tspan lang="ar">${esc(l.ar)}</tspan></text>`).join('');
+  const show=o=>{$('#satimg').src=o.f;$('#satcap').innerHTML=L(`Sentinel-2, ${o.d}. Dashed line: approximate outline of the site. About 5 × 5 km, north up.`,`Sentinel-2، ${o.d}. الخط المتقطع: حدود تقريبية للموقع. نحو 5 × 5 كم، الشمال للأعلى.`);document.querySelectorAll('#yrs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===o.k))};
+  $('#yrs').innerHTML=opts.map(o=>`<button type="button" data-k="${esc(o.k)}" aria-pressed="false">${o.k==='latest'?L('Latest','الأحدث'):esc(o.k)}</button>`).join('');
+  document.querySelectorAll('#yrs button').forEach(b=>b.addEventListener('click',()=>show(opts.find(o=>o.k===b.dataset.k))));
+  if(opts.length)show(opts[opts.length-1]);
+  $('#landchecked').innerHTML=L('Last checked '+(J.checked||'–').replace('T',' ')+' UTC. Change above 10% is flagged.','آخر فحص '+(J.checked||'–').replace('T',' ')+' UTC. التغير فوق 10% يُعلَّم.');
+  $('#t-land').innerHTML=`<thead><tr><th>${L('Image date','تاريخ الصورة')}</th><th class="n">${L('Clear sky','صفاء')}</th><th class="n">${L('Change','التغير')}</th><th>${L('Reading','القراءة')}</th></tr></thead><tbody>`+J.log.slice(-10).reverse().map(r=>`<tr><td>${esc(r.date)}</td><td class="n">${esc(nf(r.clear,0))}%</td><td class="n">${r.change==null?'–':esc(nf(r.change,1))+'%'}</td><td>${r.change==null?L('Baseline','خط الأساس'):r.change>10?`<b class="down">${L('Flagged: check','مُعلَّم: يحتاج مراجعة')}</b>`:L('No notable change','لا تغير ملحوظ')}</td></tr>`).join('')+'</tbody>';
+  $('#landnews').innerHTML=G.news.map(n=>`<li><time>${dateL(n.d)}</time><div>${L(n.en,n.ar)} <a class="src" href="${esc(n.url)}">${esc(n.src)}</a></div></li>`).join('');
+  $('#landmethod').innerHTML=L(G.method.en,G.method.ar);
+}
 document.querySelectorAll('#rng button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#rng button').forEach(x=>x.setAttribute('aria-pressed',x===b));range=+b.dataset.r;drawTA()}));
 
+fetch('land.json').then(r=>r.json()).then(j=>{LJ=j;if(D)landPage()}).catch(()=>{});
 Promise.all([fetch('data.json').then(r=>r.json()),fetch('prices.csv').then(r=>r.text())]).then(([d,csv])=>{
   D=d;
   P=csv.trim().split('\n').slice(1).map(l=>{const [dt,o,h,lw,c,a,v]=l.split(',');return {d:dt,o:+o,h:+h,l:+lw,c:+c,a:+a||+c,v:+v}}).filter(r=>r.c>0).sort((x,y)=>x.d<y.d?-1:1);
-  computeTA();overview();financials();taTable();rest();route();
+  computeTA();overview();financials();taTable();rest();if(LJ)landPage();route();
   const sp=new ResizeObserver(()=>{spark();if(location.hash==='#technical')drawTA()});sp.observe($('#spark').parentElement);
   const tp=new ResizeObserver(()=>{if(location.hash==='#technical')drawTA()});tp.observe($('#pc').parentElement);
 }).catch(e=>{$('#finding').textContent='Data could not be loaded: '+e.message});

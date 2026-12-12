@@ -17,3 +17,13 @@ Independent summary of public information. Not affiliated with Yamama Cement. No
 3. Commit and push to `main`. GitHub Pages republishes automatically.
 
 To preview locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
+
+## Old plant land monitoring
+
+`tools/land_monitor.py` checks the public Sentinel-2 archive for new clear images of the old Riyadh plant site,
+saves them under `land/`, and logs a change index in `land.json`. Run it daily:
+
+    pip install rasterio pillow numpy
+    python3 tools/land_monitor.py
+
+Imagery: contains modified Copernicus Sentinel data (ESA), via the AWS Open Data Sentinel-2 COG archive.
