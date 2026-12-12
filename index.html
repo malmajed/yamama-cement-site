@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yamama Cement investor site</title>
-<meta name="claude:search" content="A bilingual Arabic and English investor website about Yamama Cement, Saudi Exchange ticker 3020. Pages cover an overview, latest news, annual and quarterly financials, technical analysis computed from daily prices, company history, construction projects, satellite monitoring of the old plant land, the Saudi cement sector and a forensic audit with verification notes. A dropdown menu switches between pages. Dark charcoal hero with an illustrated cement plant, white pages, vermilion and sand charts.">
+<meta name="claude:search" content="A bilingual Arabic and English investor website about Yamama Cement, Saudi Exchange ticker 3020. Pages cover an overview, latest news, annual and quarterly financials, technical analysis computed from daily prices, company history, construction projects, satellite monitoring of the old plant land with a zoomable map, the Saudi cement sector and a forensic audit with verification notes. A dropdown menu switches between pages. Dark charcoal hero with an illustrated cement plant, white pages, vermilion and sand charts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap">
 <style>
@@ -309,6 +309,11 @@ footer a{color:#fff}
   <div class="band"><div class="wrap">
     <h2><span lang="en">Old plant land, south Riyadh: satellite watch</span><span lang="ar">أرض المصنع القديم جنوب الرياض: متابعة بالأقمار الصناعية</span></h2>
     <p id="landintro"></p>
+    <div id="lmapwrap" style="margin:8px 0 28px">
+      <div class="seg"><button type="button" id="lfull"><span lang="en">Full screen</span><span lang="ar">ملء الشاشة</span></button></div>
+      <div id="lmap" style="height:min(72vh,600px);border-radius:12px;background:var(--panel);direction:ltr"></div>
+      <p class="note" id="lmapnote"></p>
+    </div>
     <div class="grid2">
       <div>
         <div class="seg" role="group" id="yrs"></div>
@@ -460,6 +465,7 @@ const route=()=>{
   document.querySelector('.hero').hidden=p!=='overview';
   if(location.hash&&p!=='overview')scrollTo(0,0);
   if(p==='technical')drawTA();
+  if(p==='land')lmap();
 };
 addEventListener('hashchange',route);
 const menu=o=>{$('#nav').hidden=!o;$('#mbtn').setAttribute('aria-expanded',o)};
@@ -648,6 +654,36 @@ function rest(){
   $('#stamp').innerHTML=L(`Last refreshed ${D.meta.updated}. Prices through ${D.meta.priceThrough}; financials through ${D.meta.financialsThrough}.`,`آخر تحديث ${D.meta.updated}. الأسعار حتى ${D.meta.priceThrough}، والقوائم حتى ${D.meta.financialsThrough}.`);
 }
 
+const BB=[[24.5904,46.7693],[24.6356,46.8187]];
+let MAP=null;
+function lmap(){
+  if(MAP){if(MAP.invalidateSize)setTimeout(()=>MAP.invalidateSize(),60);return}
+  if(!LJ||!D)return;
+  const onGH=/github\.io$|^localhost$|^127\./.test(location.hostname);
+  if(!onGH){$('#lmap').style.display='none';$('#lfull').hidden=true;$('#lmapnote').innerHTML=L('The zoomable high-resolution map opens on the public site: ','الخريطة عالية الدقة القابلة للتكبير متاحة في الموقع العام: ')+'<a href="https://malmajed.github.io/yamama-cement-site/#land">malmajed.github.io/yamama-cement-site</a>';return}
+  MAP=1;
+  const css=document.createElement('link');css.rel='stylesheet';css.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';document.head.appendChild(css);
+  const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+  sc.onload=()=>{
+    const LF=window.L;
+    MAP=LF.map('lmap',{zoomSnap:.5}).fitBounds(BB);
+    const esri=LF.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imagery © Esri, Maxar, Earthstar Geographics'}).addTo(MAP);
+    const lbl=LF.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:19});
+    const osm=LF.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'});
+    const last=LJ.log.length?LJ.log[LJ.log.length-1].date:'';
+    const s2=LF.imageOverlay('land/latest.jpg',BB,{attribution:'Copernicus Sentinel-2'});
+    const s19=LF.imageOverlay('land/2019.jpg',BB,{attribution:'Copernicus Sentinel-2'});
+    const poly=LF.polygon(LJ.poly,{color:'#ff4a1c',weight:3,dashArray:'10 6',fillOpacity:.08}).addTo(MAP);
+    const lab=LF.layerGroup(D.land.labels.slice(0,3).map(l=>LF.circleMarker([BB[1][0]-(BB[1][0]-BB[0][0])*l.y,BB[0][1]+(BB[1][1]-BB[0][1])*l.x],{radius:5,color:'#fff',fillColor:'#ff4a1c',fillOpacity:1,weight:2}).bindTooltip(lang==='ar'?l.ar:l.en,{permanent:true,direction:'top'}))).addTo(MAP);
+    const t=(en,ar)=>lang==='ar'?ar:en;
+    LF.control.layers({[t('High-resolution satellite (Esri)','قمر صناعي عالي الدقة (Esri)')]:esri,[t('Street map','خريطة الشوارع')]:osm,[t('Sentinel-2 latest ','Sentinel-2 الأحدث ')+last]:s2,[t('Sentinel-2 2019 (plant still standing)','Sentinel-2 لعام 2019 (المصنع قائم)')]:s19},{[t('Land outline','حدود الأرض')]:poly,[t('Labels','التسميات')]:lab,[t('Place names','أسماء الأماكن')]:lbl},{collapsed:false}).addTo(MAP);
+    LF.control.scale({imperial:false}).addTo(MAP);
+  };
+  document.body.appendChild(sc);
+  $('#lmapnote').innerHTML=L('Pinch or scroll to zoom. The high-resolution layer is Esri World Imagery, which is a mosaic of older captures (often 1–3 years old) and may not show the latest state; switch to the Sentinel-2 layer for the newest image. The outline is approximate.','قرّب بإصبعين أو بعجلة الفأرة. الطبقة عالية الدقة من Esri World Imagery، وهي فسيفساء من لقطات أقدم (غالباً عمرها 1–3 سنوات) وقد لا تُظهر الوضع الحالي؛ اختر طبقة Sentinel-2 لأحدث صورة. الحدود تقريبية.');
+  $('#lfull').onclick=()=>{const w=$('#lmapwrap');(w.requestFullscreen?w.requestFullscreen():Promise.reject()).then(()=>{$('#lmap').style.height='100vh';setTimeout(()=>MAP&&MAP.invalidateSize&&MAP.invalidateSize(),200)}).catch(()=>{})};
+  document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement){$('#lmap').style.height='min(72vh,600px)';setTimeout(()=>MAP&&MAP.invalidateSize&&MAP.invalidateSize(),200)}});
+}
 function landPage(){
   const G=D.land,J=LJ;if(!G||!J)return;
   $('#landintro').innerHTML=L(G.intro.en,G.intro.ar);
@@ -665,6 +701,7 @@ function landPage(){
   $('#t-land').innerHTML=`<thead><tr><th>${L('Image date','تاريخ الصورة')}</th><th class="n">${L('Clear sky','صفاء')}</th><th class="n">${L('Change','التغير')}</th><th>${L('Reading','القراءة')}</th></tr></thead><tbody>`+J.log.slice(-10).reverse().map(r=>`<tr><td>${esc(r.date)}</td><td class="n">${esc(nf(r.clear,0))}%</td><td class="n">${r.change==null?'–':esc(nf(r.change,1))+'%'}</td><td>${r.change==null?L('Baseline','خط الأساس'):r.change>10?`<b class="down">${L('Flagged: check','مُعلَّم: يحتاج مراجعة')}</b>`:L('No notable change','لا تغير ملحوظ')}</td></tr>`).join('')+'</tbody>';
   $('#landnews').innerHTML=G.news.map(n=>`<li><time>${dateL(n.d)}</time><div>${L(n.en,n.ar)} <a class="src" href="${esc(n.url)}">${esc(n.src)}</a></div></li>`).join('');
   $('#landmethod').innerHTML=L(G.method.en,G.method.ar);
+  if(location.hash==='#land')lmap();
 }
 document.querySelectorAll('#rng button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#rng button').forEach(x=>x.setAttribute('aria-pressed',x===b));range=+b.dataset.r;drawTA()}));
 
