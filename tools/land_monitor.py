@@ -17,7 +17,7 @@ import numpy as np, rasterio
 from rasterio.windows import from_bounds
 from rasterio.warp import transform as wt
 from rasterio.features import rasterize
-from PIL import Image
+from PIL import Image, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TILE = ("38", "R", "PN")
@@ -57,8 +57,14 @@ def clear_fraction(sid):
     return 1 - bad.mean()
 
 def image(sid):
-    a = read(sid, "TCI", 500)
-    return Image.fromarray(a.transpose(1, 2, 0)).resize((PX, PX), Image.LANCZOS)
+    # True colour from the raw 10 m bands with a contrast stretch. The ready-made TCI
+    # preview clips bright desert ground to white, which washes the site out.
+    a = np.stack([read(sid, b, 500)[0] for b in ("B04", "B03", "B02")]).astype("float32")
+    a = np.clip((a - 1000) / 10000, 0, None)            # L2A offset (baseline 04.00+), to reflectance
+    lo, hi = np.percentile(a, 1, axis=(1, 2), keepdims=True), np.percentile(a, 99.5, axis=(1, 2), keepdims=True)
+    a = np.clip((a - lo.mean()) / (hi.max() - lo.mean()), 0, 1) ** 0.9   # one stretch for all bands keeps colours true
+    im = Image.fromarray((a * 255).astype("uint8").transpose(1, 2, 0)).resize((PX, PX), Image.LANCZOS)
+    return im.filter(ImageFilter.UnsharpMask(radius=1.5, percent=80, threshold=2))
 
 def change(a, b):
     m = mask(PX)
