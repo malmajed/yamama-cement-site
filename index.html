@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-l="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yamama Cement investor site</title>
+<meta name="claude:search" content="A bilingual Arabic and English investor website about Yamama Cement, Saudi Exchange ticker 3020. Pages cover an overview, latest news, annual and quarterly financials, technical analysis computed from daily prices, company history, construction projects, the Saudi cement sector and a forensic audit with verification notes. A dropdown menu switches between pages. Dark charcoal hero with an illustrated cement plant, white pages, vermilion and sand charts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121416);--ink:light-dark(#121212,#ecebe8);--mute:light-dark(#5b5f66,#a4a8ae);--line:light-dark(#e4e2de,#2a2d31);--panel:light-dark(#f4f2ee,#1b1e21);--hero:#1c1f23;--ver:#ff4a1c;--sand:#d9a441;--teal:#1f8a8a;--blue:#3a6fc4;--up:light-dark(#137a43,#4cc38a);--down:light-dark(#c62a1f,#ff7a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans","IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+:root[data-l=ar] body{font-family:"IBM Plex Sans Arabic","Instrument Sans",system-ui,sans-serif}
+:root[data-l=ar] body [lang=en],:root[data-l=en] body [lang=ar]{display:none}
+h1,h2,h3{line-height:1.1;margin:0 0 .4em}
+h1{font:800 clamp(36px,6vw,56px)/1.02 "Sofia Sans Condensed","IBM Plex Sans Arabic",sans-serif}
+h2{font:800 clamp(28px,4vw,40px)/1.05 "Sofia Sans Condensed","IBM Plex Sans Arabic",sans-serif}
+h3{font-size:18px}
+:root[data-l=ar] h1,:root[data-l=ar] h2{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700}
+a{color:inherit}
+p{margin:0 0 1em;max-width:70ch}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+header{position:sticky;top:0;z-index:5;background:var(--hero);color:#fff;border-bottom:1px solid #2e3237}
+.top{display:flex;align-items:center;gap:12px;min-height:56px}
+.brand{font:800 clamp(18px,3vw,22px)/1 "Sofia Sans Condensed","IBM Plex Sans Arabic",sans-serif;display:flex;gap:8px;align-items:center;flex:none}
+.brand b{background:var(--ver);color:#fff;padding:3px 7px;border-radius:4px;font-size:15px}
+.menu{position:relative;flex:1;display:flex}
+#mbtn{min-height:44px;padding:0 16px;border-radius:8px;background:#2a2e33;color:#fff;border:1px solid #444a51;font-weight:600;display:flex;gap:10px;align-items:center}
+#mbtn svg{width:18px;height:18px;flex:none}
+#mbtn[aria-expanded=true] .chev{transform:rotate(180deg)}
+nav{position:absolute;top:calc(100% + 8px);inset-inline-start:0;background:#23272c;border:1px solid #3a3f45;border-radius:12px;padding:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;width:min(460px,calc(100vw - 32px));box-shadow:0 14px 34px rgba(0,0,0,.4);z-index:9}
+nav a{text-decoration:none;color:#d6d8db;padding:0 14px;min-height:46px;display:flex;align-items:center;border-radius:8px;font-size:16px}
+nav a:hover{color:#fff;background:#2a2e33}
+nav a[aria-current=page]{color:#fff;background:var(--ver)}
+button{font:inherit;cursor:pointer}
+.lang{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid #4a4f56;background:transparent;color:#fff}
+:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+.hero{background:var(--hero);color:#f2f1ee;padding-block:clamp(24px,4vw,48px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(16px,3vw,40px);align-items:center}
+.hero .sub{color:#b9bcc1;font-size:17px}
+.price{font:800 clamp(52px,8vw,84px)/1 "Sofia Sans Condensed",sans-serif;margin:.2em 0 0;direction:ltr;unicode-bidi:isolate}
+.chg{font-size:18px;font-weight:600}
+.kf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px;margin-top:20px}
+.kf div{border-top:1px solid #3a3f45;padding-top:8px}
+.kf small{display:block;color:#a9adb3;font-size:13px}
+.kf strong{font-size:20px;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.art{direction:ltr}.art svg{width:100%;height:auto;display:block}
+.band{padding-block:clamp(28px,4vw,56px)}
+.band.alt{background:var(--panel)}
+section[data-page]{display:none}
+section[data-page].on{display:block}
+.note{font-size:14px;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.fact{background:var(--panel);border-radius:10px;padding:14px 16px}
+.band.alt .fact{background:var(--bg)}
+.fact small{display:block;color:var(--mute);font-size:13px}
+.fact strong{font-size:19px}
+.big{font:800 40px/1 "Sofia Sans Condensed",sans-serif;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.up{color:var(--up)}.down{color:var(--down)}
+.chart{direction:ltr;position:relative}
+.chart svg{width:100%;display:block;overflow:visible}
+.chart text{font:12px "Instrument Sans",sans-serif;fill:var(--mute)}
+.tip{font-size:14px;min-height:22px;color:var(--mute);direction:ltr;text-align:left}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.seg button{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:64px minmax(0,1fr) 112px;gap:10px;align-items:center;font-size:14px}
+.bar .t{display:grid;gap:3px;direction:ltr}
+.bar .t i{display:block;height:20px;border-radius:3px;min-width:2px}
+.bar .t i:not(:only-child){height:11px}
+.bar b{direction:ltr;unicode-bidi:isolate;text-align:end}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-bottom:10px}
+[hidden]{display:none!important}
+.legend>span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--c);margin-inline-end:6px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n,th.n{text-align:end;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.news{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.news li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.news time{font-weight:600;color:var(--ver);direction:ltr;unicode-bidi:isolate}
+.src{font-size:14px;color:var(--mute)}
+.tl{display:grid;gap:0;border-inline-start:3px solid var(--sand);margin-inline-start:8px}
+.tl div{padding:0 0 22px 0;padding-inline-start:22px;position:relative}
+.tl div::before{content:"";position:absolute;inset-inline-start:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--ver)}
+.tl b{font:800 26px/1 "Sofia Sans Condensed",sans-serif;display:block;margin-bottom:4px}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:10px;color:#fff;white-space:nowrap}
+.kpi{border-top:4px solid var(--ver);padding-top:10px}
+.kpi .big{font-size:44px}
+.kpi small{display:block;color:var(--mute);font-size:13px}
+ol.q{padding-inline-start:1.4em;display:grid;gap:14px;margin:0}
+ol.q b{display:block}
+.info{background:light-dark(#eaf3fb,#13212e);border-inline-start:4px solid var(--blue);padding:14px 18px;border-radius:6px;margin:18px 0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:12px;margin-bottom:8px;color:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:12px;font-size:13px}
+.steps div{border-top:5px solid var(--teal);padding-top:6px}
+.steps div.late{border-color:var(--ver)}
+.steps span{display:block;color:var(--mute);direction:ltr;unicode-bidi:isolate}
+.warn{background:light-dark(#fff3e6,#2a1d12);border-inline-start:4px solid var(--ver);padding:12px 16px;border-radius:6px;font-size:15px}
+.sig{font-weight:600}
+footer{background:var(--hero);color:#b9bcc1;font-size:14px;padding-block:24px}
+footer a{color:#fff}
+@media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}.art{order:-1}.kf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}.news li{grid-template-columns:minmax(0,1fr);gap:2px}.bar{grid-template-columns:48px minmax(0,1fr) 96px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){nav a,.seg button{transition:background .15s}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div class="brand"><span lang="en">Yamama Cement</span><span lang="ar">أسمنت اليمامة</span><b>3020</b></div>
+    <div class="menu">
+      <button id="mbtn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="mcur"></span><svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <nav id="nav" aria-label="Pages" hidden>
+      <a href="#overview"><span lang="en">Overview</span><span lang="ar">نظرة عامة</span></a>
+      <a href="#news"><span lang="en">News</span><span lang="ar">الأخبار</span></a>
+      <a href="#financials"><span lang="en">Financials</span><span lang="ar">القوائم المالية</span></a>
+      <a href="#technical"><span lang="en">Technical analysis</span><span lang="ar">التحليل الفني</span></a>
+      <a href="#sector"><span lang="en">Cement sector</span><span lang="ar">قطاع الأسمنت</span></a>
+      <a href="#projects"><span lang="en">Projects</span><span lang="ar">المشاريع</span></a>
+      <a href="#history"><span lang="en">History</span><span lang="ar">التاريخ</span></a>
+      <a href="#audit"><span lang="en">Forensic audit</span><span lang="ar">المراجعة الجنائية</span></a>
+      <a href="#sources"><span lang="en">Sources and updates</span><span lang="ar">المصادر والتحديث</span></a>
+      </nav>
+    </div>
+    <button class="lang" id="lang" type="button"><span lang="ar">English</span><span lang="en">العربية</span></button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hgrid">
+    <div>
+      <h1><span lang="en">Yamama Cement</span><span lang="ar">شركة أسمنت اليمامة</span></h1>
+      <p class="sub" id="finding"><span lang="en">Loading the latest data…</span><span lang="ar">جارٍ تحميل أحدث البيانات…</span></p>
+      <div class="price" id="px">–</div>
+      <div class="chg" id="pxchg"></div>
+      <div class="kf" id="kf"></div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 600 340" role="img">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3540"/><stop offset="1" stop-color="#c98b4a"/></linearGradient>
+          <linearGradient id="silo" x1="0" x2="1"><stop offset="0" stop-color="#d7d4cf"/><stop offset=".6" stop-color="#b3afa8"/><stop offset="1" stop-color="#7f7b75"/></linearGradient>
+          <linearGradient id="kiln" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a52"/><stop offset="1" stop-color="#b8300f"/></linearGradient>
+          <clipPath id="frame"><rect width="600" height="340" rx="14"/></clipPath>
+        </defs>
+        <g clip-path="url(#frame)">
+          <rect width="600" height="340" fill="url(#sky)"/>
+          <circle cx="470" cy="120" r="46" fill="#f5c46a"/>
+          <path d="M0 230 Q120 190 240 222 T480 210 T600 218 V340 H0Z" fill="#a8743e" opacity=".55"/>
+          <path d="M0 255 Q150 225 300 250 T600 240 V340 H0Z" fill="#c58f52"/>
+          <rect y="282" width="600" height="58" fill="#8a5f33"/>
+          <!-- stack + plume -->
+          <path d="M108 40 q-30 -12 -10 -30 q30 -10 40 8 q26 -4 24 18 q-8 18 -34 10z" fill="#e8e4dd" opacity=".55"/>
+          <rect x="112" y="52" width="16" height="190" fill="#9a958e"/><rect x="112" y="52" width="5" height="190" fill="#c8c4bd"/>
+          <rect x="110" y="70" width="20" height="6" fill="var(--ver)"/><rect x="110" y="90" width="20" height="6" fill="#fff"/>
+          <!-- preheater tower -->
+          <rect x="160" y="80" width="78" height="190" fill="#5b6068"/>
+          <rect x="160" y="80" width="14" height="190" fill="#727881"/>
+          <g fill="none" stroke="#3b3f45" stroke-width="3"><path d="M160 120 H238 M160 160 H238 M160 200 H238 M160 240 H238 M160 80 L238 120 M238 120 L160 160 M160 160 L238 200 M238 200 L160 240"/></g>
+          <g fill="#cfcac2"><path d="M172 96 h22 v12 l-11 12 l-11 -12z"/><path d="M204 136 h22 v12 l-11 12 l-11 -12z"/><path d="M172 176 h22 v12 l-11 12 l-11 -12z"/><path d="M204 216 h22 v12 l-11 12 l-11 -12z"/></g>
+          <rect x="156" y="72" width="86" height="10" fill="var(--ver)"/>
+          <!-- kiln -->
+          <g transform="rotate(4 240 252)">
+            <rect x="236" y="240" width="250" height="26" rx="13" fill="url(#kiln)"/>
+            <rect x="236" y="240" width="250" height="7" rx="3" fill="#ffb08f" opacity=".6"/>
+            <rect x="300" y="236" width="10" height="34" fill="#3b3f45"/><rect x="390" y="236" width="10" height="34" fill="#3b3f45"/>
+          </g>
+          <path d="M298 284 l8 -14 h16 l8 14z M392 290 l8 -14 h16 l8 14z" fill="#4a4e55"/>
+          <!-- silos -->
+          <g>
+            <rect x="420" y="150" width="44" height="132" fill="url(#silo)"/><ellipse cx="442" cy="150" rx="22" ry="7" fill="#e9e6e1"/>
+            <rect x="470" y="130" width="44" height="152" fill="url(#silo)"/><ellipse cx="492" cy="130" rx="22" ry="7" fill="#e9e6e1"/>
+            <rect x="520" y="160" width="44" height="122" fill="url(#silo)"/><ellipse cx="542" cy="160" rx="22" ry="7" fill="#e9e6e1"/>
+            <rect x="420" y="200" width="144" height="6" fill="var(--ver)"/>
+          </g>
+          <!-- conveyor -->
+          <path d="M20 282 L150 200" stroke="#3b3f45" stroke-width="7"/><path d="M20 282 L150 200" stroke="#d9a441" stroke-width="2"/>
+          <path d="M0 282 H600" stroke="#5e4022" stroke-width="2"/>
+          <ellipse cx="335" cy="300" rx="170" ry="7" fill="#000" opacity=".18"/>
+          <text x="20" y="324" fill="#f3e6d3" font-size="13" font-family="Instrument Sans,sans-serif">Al-Kharj plant · ~30,000 t/day clinker</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<main>
+<!-- OVERVIEW -->
+<section data-page="overview">
+  <div class="band"><div class="wrap grid2">
+    <div>
+      <h2><span lang="en">The company at a glance</span><span lang="ar">الشركة في لمحة</span></h2>
+      <p><span lang="en">Yamama Cement is one of the oldest cement producers in Saudi Arabia, serving mainly the Riyadh region. In 2024 it moved production to a new plant at Al-Kharj and in July 2026 added a relocated, upgraded 12,500 t/day kiln line there.</span><span lang="ar">أسمنت اليمامة من أقدم منتجي الأسمنت في المملكة وتخدم منطقة الرياض بشكل رئيسي. نقلت إنتاجها في 2024 إلى مصنع جديد في الخرج، وأضافت في يوليو 2026 خطاً منقولاً ومطوّراً بطاقة 12,500 طن يومياً.</span></p>
+      <div class="grid3" id="facts"></div>
+    </div>
+    <div>
+      <h3><span lang="en">Share price, last 12 months (SAR)</span><span lang="ar">سعر السهم خلال 12 شهراً (ريال)</span></h3>
+      <div class="chart"><svg id="spark" height="220"></svg></div>
+      <h3 style="margin-top:20px"><span lang="en">What analysts expect</span><span lang="ar">توقعات المحللين</span></h3>
+      <div class="scroll"><table id="est"></table></div>
+      <p class="note" id="estsrc"></p>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <h2><span lang="en">Latest three headlines</span><span lang="ar">آخر ثلاثة أخبار</span></h2>
+    <ul class="news" id="news3"></ul>
+  </div></div>
+</section>
+
+<!-- NEWS -->
+<section data-page="news">
+  <div class="band"><div class="wrap">
+    <h2><span lang="en">News and disclosures</span><span lang="ar">الأخبار والإفصاحات</span></h2>
+    <p class="note"><span lang="en">Newest first. Each item links to its source. Official disclosures are on the Saudi Exchange website.</span><span lang="ar">الأحدث أولاً، وكل خبر مرتبط بمصدره. الإفصاحات الرسمية على موقع تداول السعودية.</span></p>
+    <ul class="news" id="newsall"></ul>
+  </div></div>
+</section>
+
+<!-- FINANCIALS -->
+<section data-page="financials">
+  <div class="band"><div class="wrap">
+    <h2><span lang="en">Financials</span><span lang="ar">القوائم المالية</span></h2>
+    <p class="note" id="finnote"></p>
+    <div class="seg" id="finseg" role="group">
+      <button type="button" data-v="inc" aria-pressed="true"><span lang="en">Annual income</span><span lang="ar">الدخل السنوي</span></button>
+      <button type="button" data-v="qtr" aria-pressed="false"><span lang="en">Quarters</span><span lang="ar">الأرباع</span></button>
+      <button type="button" data-v="cash" aria-pressed="false"><span lang="en">Cash and debt</span><span lang="ar">النقد والدين</span></button>
+    </div>
+    <div id="fin-inc" class="grid2">
+      <div>
+        <h3><span lang="en">Revenue and net profit (SAR m)</span><span lang="ar">الإيرادات وصافي الربح (مليون ريال)</span></h3>
+        <div class="legend"><span style="--c:var(--sand)"><span lang="en">Revenue</span><span lang="ar">الإيرادات</span></span><span style="--c:var(--ver)"><span lang="en">Net profit</span><span lang="ar">صافي الربح</span></span></div>
+        <div class="bars" id="b-rev"></div>
+      </div>
+      <div>
+        <h3><span lang="en">Margins and per-share data</span><span lang="ar">الهوامش وبيانات السهم</span></h3>
+        <div class="scroll"><table id="t-marg"></table></div>
+      </div>
+    </div>
+    <div id="fin-qtr" class="grid2" hidden>
+      <div>
+        <h3><span lang="en">Quarterly net profit (SAR m)</span><span lang="ar">صافي الربح الربعي (مليون ريال)</span></h3>
+        <div class="bars" id="b-q"></div>
+      </div>
+      <div>
+        <h3><span lang="en">Days to collect receivables</span><span lang="ar">أيام تحصيل الذمم المدينة</span></h3>
+        <p class="note"><span lang="en">Receivables at quarter end ÷ (quarter revenue × 4) × 365.</span><span lang="ar">الذمم في نهاية الربع ÷ (إيرادات الربع × 4) × 365.</span></p>
+        <div class="bars" id="b-dso"></div>
+      </div>
+    </div>
+    <div id="fin-cash" class="grid2" hidden>
+      <div>
+        <h3><span lang="en">Operating cash flow and capex (SAR m)</span><span lang="ar">التدفق التشغيلي والإنفاق الرأسمالي (مليون ريال)</span></h3>
+        <div class="legend"><span style="--c:var(--teal)"><span lang="en">Operating cash flow</span><span lang="ar">التدفق النقدي التشغيلي</span></span><span style="--c:var(--ver)"><span lang="en">Capex</span><span lang="ar">الإنفاق الرأسمالي</span></span></div>
+        <div class="bars" id="b-cf"></div>
+      </div>
+      <div>
+        <h3><span lang="en">Debt, cash and dividends</span><span lang="ar">الدين والنقد والتوزيعات</span></h3>
+        <div class="scroll"><table id="t-debt"></table></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- TECHNICAL -->
+<section data-page="technical">
+  <div class="band"><div class="wrap">
+    <h2 id="tahead"><span lang="en">Technical analysis</span><span lang="ar">التحليل الفني</span></h2>
+    <p class="warn"><span lang="en">Computed automatically from daily closing prices. Educational only, not investment advice. Past prices do not predict future returns.</span><span lang="ar">محسوب آلياً من أسعار الإغلاق اليومية. لأغراض تعليمية فقط وليس توصية استثمارية، والأسعار السابقة لا تتنبأ بالعوائد المستقبلية.</span></p>
+    <p class="note" id="tadate"></p>
+    <div class="seg" id="rng" role="group">
+      <button type="button" data-r="63" aria-pressed="false">3M</button>
+      <button type="button" data-r="126" aria-pressed="false">6M</button>
+      <button type="button" data-r="252" aria-pressed="true">1Y</button>
+      <button type="button" data-r="504" aria-pressed="false">2Y</button>
+      <button type="button" data-r="0" aria-pressed="false"><span lang="en">All</span><span lang="ar">الكل</span></button>
+    </div>
+    <div class="legend"><span style="--c:var(--ink)"><span lang="en">Close</span><span lang="ar">الإغلاق</span></span><span style="--c:var(--ver)">SMA 50</span><span style="--c:var(--blue)">SMA 200</span><span style="--c:var(--sand)"><span lang="en">Bollinger (20, 2)</span><span lang="ar">بولنجر (20، 2)</span></span></div>
+    <div class="tip" id="tip"></div>
+    <div class="chart"><svg id="pc" height="340"></svg></div>
+    <div class="grid2" style="margin-top:18px">
+      <div><h3>RSI (14)</h3><div class="chart"><svg id="rsi" height="120"></svg></div></div>
+      <div><h3>MACD (12, 26, 9)</h3><div class="chart"><svg id="macd" height="120"></svg></div></div>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <h2><span lang="en">Indicator readings</span><span lang="ar">قراءات المؤشرات</span></h2>
+    <div class="scroll"><table id="tind"></table></div>
+  </div></div>
+</section>
+
+<!-- HISTORY -->
+<section data-page="history">
+  <div class="band"><div class="wrap grid2">
+    <div>
+      <h2><span lang="en">Seven decades in Riyadh</span><span lang="ar">سبعة عقود في الرياض</span></h2>
+      <div class="tl" id="tl"></div>
+    </div>
+    <div>
+      <h3><span lang="en">Net profit over the long run (SAR m)</span><span lang="ar">صافي الربح على المدى الطويل (مليون ريال)</span></h3>
+      <div class="bars" id="b-long"></div>
+      <p class="note" id="longnote"></p>
+    </div>
+  </div></div>
+</section>
+
+<!-- PROJECTS -->
+<section data-page="projects">
+  <div class="band"><div class="wrap">
+    <h2><span lang="en">Construction and growth projects</span><span lang="ar">مشاريع الإنشاء والنمو</span></h2>
+    <div class="grid2" id="proj"></div>
+  </div></div>
+</section>
+
+<!-- SECTOR -->
+<section data-page="sector">
+  <div class="band"><div class="wrap">
+    <h2><span lang="en">Saudi cement sector: sales, prices and projects</span><span lang="ar">قطاع الأسمنت السعودي: المبيعات والأسعار والمشاريع</span></h2>
+    <p id="secintro"></p>
+    <div class="seg" role="group" data-g="sec">
+      <button type="button" data-v="share" aria-pressed="true"><span lang="en">Market share</span><span lang="ar">الحصة السوقية</span></button>
+      <button type="button" data-v="themes" aria-pressed="false"><span lang="en">Prices, stock, exports</span><span lang="ar">الأسعار والمخزون والصادرات</span></button>
+      <button type="button" data-v="cap" aria-pressed="false"><span lang="en">New capacity</span><span lang="ar">الطاقات الجديدة</span></button>
+    </div>
+    <div id="sec-share" class="grid2">
+      <div><h3><span lang="en">Sales January to October 2026 (kt) and market share</span><span lang="ar">المبيعات يناير–أكتوبر 2026 (ألف طن) والحصة السوقية</span></h3><div class="scroll"><table id="t-firms"></table></div></div>
+      <div><h3><span lang="en">Sales by region, January to October 2026 (kt)</span><span lang="ar">المبيعات حسب المنطقة يناير–أكتوبر 2026 (ألف طن)</span></h3><div class="bars" id="b-reg"></div><div class="info" id="secdisc"></div></div>
+    </div>
+    <div id="sec-themes" hidden><div class="scroll"><table id="t-themes"></table></div></div>
+    <div id="sec-cap" hidden><div class="scroll"><table id="t-cap"></table></div></div>
+    <p class="note" id="secsrc"></p>
+  </div></div>
+</section>
+
+<!-- AUDIT -->
+<section data-page="audit">
+  <div class="band"><div class="wrap">
+    <h2 id="audtitle"></h2>
+    <p class="note" id="auddate"></p>
+    <div class="seg" role="group" data-g="aud">
+      <button type="button" data-v="sum" aria-pressed="true"><span lang="en">Verdict</span><span lang="ar">الخلاصة والحكم</span></button>
+      <button type="button" data-v="flags" aria-pressed="false"><span lang="en">Red-flag scorecard</span><span lang="ar">بطاقة المؤشرات التحذيرية</span></button>
+      <button type="button" data-v="con" aria-pressed="false"><span lang="en">Contracts and related parties</span><span lang="ar">العقود والأطراف ذات العلاقة</span></button>
+      <button type="button" data-v="q" aria-pressed="false"><span lang="en">Questions for the AGM</span><span lang="ar">أسئلة للجمعية العامة</span></button>
+    </div>
+    <div id="aud-sum">
+      <p id="audverdict"></p>
+      <div class="grid3" id="audkpi"></div>
+      <div class="info" id="audland"></div>
+    </div>
+    <div id="aud-flags" hidden>
+      <p class="note"><span lang="en">"Our check" shows what this site confirmed independently from public sources. "From the review" means the figure comes from the audit and was not re-checked here.</span><span lang="ar">عمود «تحققنا» يبيّن ما أكده الموقع بشكل مستقل من مصادر عامة. «من المراجعة» يعني أن الرقم من المراجعة ولم نُعِد فحصه.</span></p>
+      <div class="scroll"><table id="t-flags" class="stack"></table></div>
+    </div>
+    <div id="aud-con" hidden>
+      <h3><span lang="en">Main disclosed contracts</span><span lang="ar">أهم العقود المُفصح عنها</span></h3>
+      <p class="note"><span lang="en">None was classed as a related-party contract, and no link between board members and the contractors was found.</span><span lang="ar">لم يُصنَّف أي منها عقداً مع طرف ذي علاقة، ولم توجد صلة لأعضاء المجلس بالمقاولين.</span></p>
+      <div class="scroll"><table id="t-con" class="stack"></table></div>
+      <p id="connote" style="margin-top:14px"></p>
+      <h3 style="margin-top:22px"><span lang="en">Related-party transactions (SAR thousand)</span><span lang="ar">تعاملات الأطراف ذات العلاقة (ألف ريال)</span></h3>
+      <div class="scroll"><table id="t-rpt" class="stack"></table></div>
+    </div>
+    <div id="aud-q" hidden><ol class="q" id="audq"></ol></div>
+    <p class="note" style="margin-top:20px"><span lang="en">This review reports what public records show and makes no allegation of wrongdoing.</span><span lang="ar">تعرض هذه المراجعة ما تُظهره السجلات العامة ولا تتضمن أي اتهام.</span></p>
+  </div></div>
+</section>
+
+<!-- SOURCES -->
+<section data-page="sources">
+  <div class="band"><div class="wrap grid2">
+    <div>
+      <h2><span lang="en">Sources</span><span lang="ar">المصادر</span></h2>
+      <ul id="srcs"></ul>
+    </div>
+    <div>
+      <h2><span lang="en">How this site stays current</span><span lang="ar">كيف يتم تحديث الموقع</span></h2>
+      <p><span lang="en">All content lives in two files beside this page: prices.csv (daily prices) and data.json (financials, news, projects, checks). Technical indicators are recalculated from prices.csv every time the page opens, so a refresh only needs new rows and new facts. A scheduled Claude task can update both files and republish the site.</span><span lang="ar">كل المحتوى موجود في ملفين بجانب الصفحة: prices.csv (الأسعار اليومية) وdata.json (القوائم والأخبار والمشاريع والفحوص). تُعاد حسابات المؤشرات الفنية من ملف الأسعار عند كل فتح للصفحة، لذا يكفي التحديث بإضافة أسطر وحقائق جديدة. يمكن لمهمة Claude مجدولة تحديث الملفين وإعادة نشر الموقع.</span></p>
+      <p class="note" id="stamp"></p>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span lang="en">Independent summary of public information. Not affiliated with Yamama Cement. Not investment advice.</span><span lang="ar">ملخص مستقل لمعلومات عامة، غير تابع لشركة أسمنت اليمامة، وليس توصية استثمارية.</span>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=(en,ar)=>`<span lang="en">${esc(en)}</span><span lang="ar">${esc(ar)}</span>`;
+const nf=(v,d=1)=>v==null||isNaN(v)?'–':Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=(v,d=1)=>v==null||isNaN(v)?'–':(v>0?'+':'')+nf(v,d)+'%';
+const cls=v=>v>0?'up':v<0?'down':'';
+const root=document.documentElement;
+
+/* language */
+let lang='ar';
+try{lang=localStorage.getItem('ym-lang')||'ar'}catch(e){}
+const setLang=l=>{lang=l;root.dataset.l=l;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('ym-lang',l)}catch(e){}};
+setLang(lang);
+$('#lang').addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
+
+/* routing */
+const pages=[...document.querySelectorAll('section[data-page]')].map(s=>s.dataset.page);
+const route=()=>{
+  let h=location.hash.slice(1);if(h==='checks')h='audit';const p=pages.includes(h)?h:'overview';
+  document.querySelectorAll('section[data-page]').forEach(s=>s.classList.toggle('on',s.dataset.page===p));
+  document.querySelectorAll('#nav a').forEach(a=>{if(a.getAttribute('href')==='#'+p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  const cur=document.querySelector('#nav a[href="#'+p+'"]');if(cur)$('#mcur').innerHTML=cur.innerHTML;
+  menu(false);
+  document.querySelector('.hero').hidden=p!=='overview';
+  if(location.hash&&p!=='overview')scrollTo(0,0);
+  if(p==='technical')drawTA();
+};
+addEventListener('hashchange',route);
+const menu=o=>{$('#nav').hidden=!o;$('#mbtn').setAttribute('aria-expanded',o)};
+$('#mbtn').addEventListener('click',e=>{e.stopPropagation();menu($('#nav').hidden)});
+document.addEventListener('click',e=>{if(!e.target.closest('.menu'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){menu(false);$('#mbtn').focus()}});
+document.querySelectorAll('.seg[data-g]').forEach(g=>{const bs=[...g.querySelectorAll('button')];bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>{x.setAttribute('aria-pressed',x===b);const el=document.getElementById(g.dataset.g+'-'+x.dataset.v);if(el)el.hidden=x!==b})}))});
+
+/* indicators */
+const sma=(a,n)=>a.map((_,i)=>{if(i<n-1)return null;let s=0;for(let j=i-n+1;j<=i;j++)s+=a[j];return s/n});
+const ema=(a,n)=>{const k=2/(n+1);const o=[];a.forEach((v,i)=>o.push(i?v*k+o[i-1]*(1-k):v));return o};
+const rsiF=(a,n=14)=>{const o=a.map(()=>null);let g=0,l=0;for(let i=1;i<=n&&i<a.length;i++){const c=a[i]-a[i-1];g+=Math.max(c,0);l+=Math.max(-c,0)}g/=n;l/=n;if(a.length>n)o[n]=100-100/(1+g/(l||1e-9));for(let i=n+1;i<a.length;i++){const c=a[i]-a[i-1];g=(g*(n-1)+Math.max(c,0))/n;l=(l*(n-1)+Math.max(-c,0))/n;o[i]=100-100/(1+g/(l||1e-9))}return o};
+const sd=(a,n)=>a.map((_,i)=>{if(i<n-1)return null;const w=a.slice(i-n+1,i+1);const m=w.reduce((x,y)=>x+y,0)/n;return Math.sqrt(w.reduce((x,y)=>x+(y-m)**2,0)/n)});
+
+let P=null,D=null,T={},range=252;
+
+const fmtDate=(iso,opt={day:'numeric',month:'short',year:'numeric'})=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(iso))return null;const [y,m,d]=iso.split('-').map(Number);const dt=new Date(y,m-1,d);return {en:dt.toLocaleDateString('en-GB',opt),ar:dt.toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',opt)}};
+const dateL=iso=>{const f=fmtDate(iso);if(f)return L(f.en,f.ar);if(/^\d{4}-\d{2}$/.test(iso)){const g=fmtDate(iso+'-01',{month:'short',year:'numeric'});return L(g.en,g.ar)}return esc(iso.replace('-',' '))};
+
+/* SVG line chart helper */
+function lineChart(svg,series,opt={}){
+  const W=svg.clientWidth||600,H=+svg.getAttribute('height'),pad={l:8,r:44,t:8,b:opt.xlab?22:6};
+  const n=series[0].v.length;let lo=Infinity,hi=-Infinity;
+  series.forEach(s=>s.v.forEach(v=>{if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));
+  if(opt.min!=null)lo=opt.min;if(opt.max!=null)hi=opt.max;
+  const sp=(hi-lo)||1;if(opt.min==null){lo-=sp*.05;hi+=sp*.05}
+  const vh=opt.vol?H*.18:0;
+  const x=i=>pad.l+(W-pad.l-pad.r)*(n<2?0:i/(n-1)),y=v=>pad.t+(H-pad.t-pad.b-vh)*(1-(v-lo)/(hi-lo));
+  let g='';
+  const ticks=opt.ticks||[lo+(hi-lo)*.1,lo+(hi-lo)*.5,lo+(hi-lo)*.9];
+  ticks.forEach(t=>{g+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${W-pad.r+6}" y="${y(t)+4}">${esc(nf(t,opt.dec??2))}</text>`});
+  if(opt.vol){const mv=Math.max(...opt.vol);opt.vol.forEach((v,i)=>{const h=v/mv*vh;g+=`<rect x="${x(i)-.5}" y="${H-pad.b-h}" width="${Math.max(1,(W-pad.l-pad.r)/n-0.5)}" height="${h}" fill="var(--mute)" opacity=".35"/>`})}
+  if(opt.band){let up='',dn='';opt.band[0].forEach((v,i)=>{if(v!=null)up+=(up?'L':'M')+x(i)+' '+y(v)});for(let i=n-1;i>=0;i--){const v=opt.band[1][i];if(v!=null)dn+='L'+x(i)+' '+y(v)}if(up)g+=`<path d="${up}${dn}Z" fill="var(--sand)" opacity=".18"/>`}
+  if(opt.area){let d='';series[0].v.forEach((v,i)=>{d+=(d?'L':'M')+x(i)+' '+y(v)});g+=`<path d="${d}L${x(n-1)} ${H-pad.b}L${x(0)} ${H-pad.b}Z" fill="var(--ver)" opacity=".12"/>`}
+  series.forEach(s=>{let d='';s.v.forEach((v,i)=>{if(v==null)return;d+=(d&&s.v[i-1]!=null?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)});g+=`<path d="${d}" fill="none" stroke="${s.c}" stroke-width="${s.w||1.6}"/>`});
+  if(opt.xlab){const k=Math.max(1,Math.floor(n/5));for(let i=0;i<n;i+=k){g+=`<text x="${x(i)}" y="${H-4}">${esc(opt.xlab[i].slice(0,7))}</text>`}}
+  g+=`<line id="${svg.id}-x" y1="${pad.t}" y2="${H-pad.b}" stroke="var(--ink)" opacity="0"/>`;
+  svg.innerHTML=g;
+  return {x,n,W,pad};
+}
+
+/* overview */
+function overview(){
+  const c=P.map(r=>r.c),last=P[P.length-1],prev=P[P.length-2];
+  const ch=(last.c/prev.c-1)*100;
+  const y0=[...P].reverse().find(r=>r.d.slice(0,4)<last.d.slice(0,4));
+  const ytd=y0?(last.a/y0.a-1)*100:null;
+  const yr=P.slice(-252),hi=Math.max(...yr.map(r=>r.h)),lo=Math.min(...yr.map(r=>r.l));
+  const ttm=D.annual.rows.find(r=>r.p==='TTM'),fy=D.annual.rows.find(r=>r.p==='2025');
+  const mcap=last.c*D.meta.shares/1000;
+  $('#px').textContent='SAR '+nf(last.c,2);
+  const fd=fmtDate(last.d);
+  $('#pxchg').innerHTML=`<span class="${cls(ch)}" style="direction:ltr;unicode-bidi:isolate;display:inline-block">${esc(pct(ch,2))}</span> · ${L('close '+fd.en,'إغلاق '+fd.ar)}`;
+  const k=[
+    [L('Year to date','منذ بداية العام'),`<span class="${cls(ytd)}">${esc(pct(ytd))}</span>`],
+    [L('Market cap','القيمة السوقية'),esc('SAR '+nf(mcap,2)+'bn')],
+    [L('P/E (trailing)','مكرر الربحية'),esc(nf(last.c/ttm.eps,1)+'x')],
+    [L('Dividend yield','عائد التوزيع'),esc(nf(ttm.dps/last.c*100,1)+'%')],
+    [L('52-week range','نطاق 52 أسبوعاً'),esc(nf(lo,2)+' – '+nf(hi,2))],
+    [L('TTM net profit','ربح آخر 12 شهراً'),esc('SAR '+nf(ttm.ni,0)+'m')]
+  ];
+  $('#kf').innerHTML=k.map(([a,b])=>`<div><small>${a}</small><strong>${b}</strong></div>`).join('');
+  const ng=(ttm.ni/fy.ni-1)*100;
+  $('#finding').innerHTML=ytd<0&&ng>0?L(`Profit is growing (trailing net profit ${pct(ng,0)} on 2025) while the share price is ${pct(ytd,0)} this year.`,`الأرباح في نمو (ربح آخر 12 شهراً ${pct(ng,0)} مقارنة بـ2025) بينما السهم ${pct(ytd,0)} منذ بداية العام.`):L(`Trailing net profit ${pct(ng,0)} on 2025; share price ${pct(ytd,0)} this year.`,`ربح آخر 12 شهراً ${pct(ng,0)} مقارنة بـ2025، والسهم ${pct(ytd,0)} منذ بداية العام.`);
+  const C=D.company;
+  const f=[
+    [L('Founded','التأسيس'),esc(C.founded)],
+    [L('Paid-up capital','رأس المال'),esc('SAR '+nf(C.capital,0)+'m')],
+    [L('Shares','عدد الأسهم'),esc(nf(D.meta.shares,1)+'m')],
+    [L('Headquarters','المقر'),L(C.hq.en,C.hq.ar)],
+    [L('Plant','المصنع'),L(C.plant.en,C.plant.ar)],
+    [L('Clinker capacity','طاقة الكلنكر'),L('~'+nf(C.clinkerTpd,0)+' t/day','~'+nf(C.clinkerTpd,0)+' طن/يوم')],
+    [L('Chairman','رئيس المجلس'),L(C.chair.en,C.chair.ar)],
+    [L('CEO','الرئيس التنفيذي'),L(C.ceo.en,C.ceo.ar)]
+  ];
+  $('#facts').innerHTML=f.map(([a,b])=>`<div class="fact"><small>${a}</small><strong>${b}</strong></div>`).join('');
+  const E=D.estimates;
+  $('#est').innerHTML=`<thead><tr><th>${L('Year','السنة')}</th><th class="n">${L('Revenue','الإيرادات')}</th><th class="n">${L('Net profit','صافي الربح')}</th><th class="n">${L('Net debt','صافي الدين')}</th></tr></thead><tbody>`+E.rows.map(r=>`<tr><td>${esc(r.y)}</td><td class="n">${esc(nf(r.rev,0))}</td><td class="n">${esc(nf(r.ni,0))}</td><td class="n">${esc(nf(r.netDebt,0))}</td></tr>`).join('')+'</tbody>';
+  $('#estsrc').innerHTML=L('SAR m. ','مليون ريال. ')+`<a href="${esc(E.url)}">${esc(E.source)}</a>, ${dateL(E.asOf)}`;
+  newsList('#news3',D.news.slice(0,3));newsList('#newsall',D.news);
+}
+function spark(){const yr=P.slice(-252);lineChart($('#spark'),[{v:yr.map(r=>r.c),c:'var(--ver)',w:2}],{area:true,xlab:yr.map(r=>r.d)})}
+function newsList(sel,items){$(sel).innerHTML=items.map(n=>`<li><time>${dateL(n.d)}</time><div>${L(n.en,n.ar)} <a class="src" href="${esc(n.url)}">${esc(n.src)}</a></div></li>`).join('')}
+
+/* financials */
+function bars(sel,rows,keys,cols,dec=0){
+  const mx=Math.max(...rows.flatMap(r=>keys.map(k=>Math.abs(r[k]??0))));
+  $(sel).innerHTML=rows.map(r=>`<div class="bar"><span>${r.lh||esc(r.label)}</span><div class="t">${keys.map((k,i)=>r[k]==null?'':`<i style="width:${Math.abs(r[k])/mx*100}%;background:${r[k]<0?'var(--mute)':cols[i]}"></i>`).join('')}</div><b>${esc(keys.map(k=>nf(r[k],dec)).join(' / '))}</b></div>`).join('');
+}
+function financials(){
+  const A=D.annual.rows.map(r=>({...r,label:r.p}));
+  $('#finnote').innerHTML=L(`SAR millions. Data through ${D.meta.financialsThrough}. TTM = last 12 months.`,`بالمليون ريال. البيانات حتى ${D.meta.financialsThrough}. TTM = آخر 12 شهراً.`)+` <a href="${esc(D.annual.url)}">${esc(D.annual.source)}</a>`;
+  bars('#b-rev',A,['rev','ni'],['var(--sand)','var(--ver)']);
+  $('#t-marg').innerHTML=`<thead><tr><th></th>${A.map(r=>`<th class="n">${esc(r.p)}</th>`).join('')}</tr></thead><tbody>`+
+    [[L('Gross margin','الهامش الإجمالي'),r=>nf(r.gp/r.rev*100,0)+'%'],[L('Operating margin','الهامش التشغيلي'),r=>nf(r.op/r.rev*100,0)+'%'],[L('Net margin','الهامش الصافي'),r=>nf(r.ni/r.rev*100,0)+'%'],[L('EPS (SAR)','ربحية السهم'),r=>nf(r.eps,2)],[L('Dividend (SAR)','التوزيع للسهم'),r=>r.dps==null?'–':nf(r.dps,2)]]
+    .map(([h,f])=>`<tr><th>${h}</th>${A.map(r=>`<td class="n">${esc(f(r))}</td>`).join('')}</tr>`).join('')+'</tbody>';
+  const Q=D.quarters.rows.map(r=>({...r,label:r.q}));
+  bars('#b-q',Q,['ni'],['var(--ver)'],1);
+  const S=Q.filter(r=>r.ar&&r.rev).map(r=>({label:r.q,dso:r.ar/(r.rev*4)*365}));
+  bars('#b-dso',S,['dso'],['var(--teal)']);
+  bars('#b-cf',A,['ocf','capex'],['var(--teal)','var(--ver)']);
+  $('#t-debt').innerHTML=`<thead><tr><th></th>${A.map(r=>`<th class="n">${esc(r.p)}</th>`).join('')}</tr></thead><tbody>`+
+    [[L('Total debt','إجمالي الدين'),r=>nf(r.debt,0)],[L('Cash','النقد'),r=>nf(r.cash,0)],[L('Net debt','صافي الدين'),r=>nf(r.debt-r.cash,0)],[L('Free cash flow','التدفق الحر'),r=>nf(r.fcf,0)],[L('Dividends paid*','التوزيعات*'),r=>r.dps==null?'–':nf(r.dps*D.meta.shares,0)]]
+    .map(([h,f])=>`<tr><th>${h}</th>${A.map(r=>`<td class="n">${esc(f(r))}</td>`).join('')}</tr>`).join('')+'</tbody>';
+  $('#t-debt').insertAdjacentHTML('afterend',`<p class="note">${L('* SAR 1 per share × 202.5m shares. TTM column is the balance at 30 Sep 2026.','* ريال للسهم × 202.5 مليون سهم. عمود TTM يمثل الرصيد في 30 سبتمبر 2026.')}</p>`);
+  document.querySelectorAll('#finseg button').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('#finseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    ['inc','qtr','cash'].forEach(v=>$('#fin-'+v).hidden=v!==b.dataset.v);
+  }));
+}
+
+/* technical */
+function computeTA(){
+  const c=P.map(r=>r.c);
+  T.s20=sma(c,20);T.s50=sma(c,50);T.s200=sma(c,200);
+  const s=sd(c,20);T.bu=T.s20.map((m,i)=>m==null?null:m+2*s[i]);T.bl=T.s20.map((m,i)=>m==null?null:m-2*s[i]);
+  T.rsi=rsiF(c);const e12=ema(c,12),e26=ema(c,26);T.macd=e12.map((v,i)=>v-e26[i]);T.sig=ema(T.macd,9);
+}
+function drawTA(){
+  if(!P)return;
+  const st=range?Math.max(0,P.length-range):0,sl=a=>a.slice(st);
+  const R=sl(P);
+  const m=lineChart($('#pc'),[{v:sl(T.s200),c:'var(--blue)',w:1.8},{v:sl(T.s50),c:'var(--ver)',w:1.8},{v:R.map(r=>r.c),c:'var(--ink)',w:1.5}],{band:[sl(T.bu),sl(T.bl)],vol:R.map(r=>r.v),xlab:R.map(r=>r.d)});
+  lineChart($('#rsi'),[{v:sl(T.rsi),c:'var(--teal)',w:1.6}],{min:0,max:100,ticks:[30,50,70],dec:0});
+  lineChart($('#macd'),[{v:sl(T.macd),c:'var(--ink)'},{v:sl(T.sig),c:'var(--ver)'}],{dec:2});
+  const svg=$('#pc'),xl=$('#pc-x');
+  svg.onpointermove=e=>{const b=svg.getBoundingClientRect();const fr=(e.clientX-b.left-m.pad.l)/(m.W-m.pad.l-m.pad.r);const i=Math.max(0,Math.min(m.n-1,Math.round(fr*(m.n-1))));const r=R[i];xl.setAttribute('x1',m.x(i));xl.setAttribute('x2',m.x(i));xl.setAttribute('opacity',.4);
+    $('#tip').textContent=`${r.d}  O ${nf(r.o,2)}  H ${nf(r.h,2)}  L ${nf(r.l,2)}  C ${nf(r.c,2)}  Vol ${nf(r.v,0)}  SMA50 ${nf(T.s50[st+i],2)}  SMA200 ${nf(T.s200[st+i],2)}`};
+  svg.onpointerleave=()=>{xl.setAttribute('opacity',0)};
+}
+function taTable(){
+  const i=P.length-1,c=P[i].c,last=P[i];
+  const ret=n=>P.length>n?(last.a/P[i-n].a-1)*100:null;
+  const q=P.slice(-63),sup=Math.min(...q.map(r=>r.l)),res=Math.max(...q.map(r=>r.h));
+  const v20=P.slice(-20).reduce((s,r)=>s+r.v,0)/20,v90=P.slice(-90).reduce((s,r)=>s+r.v,0)/90;
+  const pos=(v,n)=>c>v?L(`Above ${n}: bullish`,`فوق ${n}: إيجابي`):L(`Below ${n}: bearish`,`تحت ${n}: سلبي`);
+  const r=T.rsi[i],mc=T.macd[i],sg=T.sig[i],bu=T.bu[i],bl=T.bl[i];
+  const rows=[
+    [L('Close','الإغلاق'),nf(c,2),L('Latest session','آخر جلسة')],
+    ['SMA 20',nf(T.s20[i],2),pos(T.s20[i],'SMA20')],
+    ['SMA 50',nf(T.s50[i],2),pos(T.s50[i],'SMA50')],
+    ['SMA 200',nf(T.s200[i],2),pos(T.s200[i],'SMA200')],
+    [L('50 vs 200-day','المتوسط 50 مقابل 200'),nf(T.s50[i]-T.s200[i],2),T.s50[i]>T.s200[i]?L('50 above 200: uptrend','50 فوق 200: اتجاه صاعد'):L('50 below 200: downtrend','50 تحت 200: اتجاه هابط')],
+    ['RSI 14',nf(r,1),r>70?L('Overbought (>70)','تشبع شرائي (>70)'):r<30?L('Oversold (<30)','تشبع بيعي (<30)'):L('Neutral (30–70)','محايد (30–70)')],
+    ['MACD',nf(mc,3)+' / '+nf(sg,3),mc>sg?L('Above signal: momentum improving','فوق خط الإشارة: زخم متحسن'):L('Below signal: momentum weak','تحت خط الإشارة: زخم ضعيف')],
+    [L('Bollinger band','نطاق بولنجر'),nf(bl,2)+' – '+nf(bu,2),L(`Price at ${nf((c-bl)/(bu-bl)*100,0)}% of band`,`السعر عند ${nf((c-bl)/(bu-bl)*100,0)}% من النطاق`)],
+    [L('3-month support / resistance','دعم / مقاومة 3 أشهر'),nf(sup,2)+' / '+nf(res,2),L('Lowest low and highest high, 63 sessions','أدنى قاع وأعلى قمة في 63 جلسة')],
+    [L('Returns 1M / 3M / 6M / 1Y','العائد 1ش / 3ش / 6ش / سنة'),[21,63,126,252].map(n=>pct(ret(n),1)).join('  '),L('Dividend-adjusted','معدّل بالتوزيعات')],
+    [L('Volume 20d vs 90d avg','حجم التداول 20 مقابل 90 يوماً'),nf(v20,0)+' / '+nf(v90,0),v20>v90?L('Activity above normal','نشاط أعلى من المعتاد'):L('Activity below normal','نشاط أقل من المعتاد')]
+  ];
+  $('#tind').innerHTML=`<thead><tr><th>${L('Indicator','المؤشر')}</th><th class="n">${L('Value','القيمة')}</th><th>${L('Reading','القراءة')}</th></tr></thead><tbody>`+rows.map(([a,b,c2])=>`<tr><td>${a}</td><td class="n">${esc(b)}</td><td class="sig">${c2}</td></tr>`).join('')+'</tbody>';
+  const fd=fmtDate(last.d);
+  $('#tadate').innerHTML=L(`Prices to the close of ${fd.en} (${P.length} sessions since ${P[0].d}).`,`الأسعار حتى إغلاق ${fd.ar} (${P.length} جلسة منذ ${P[0].d}).`);
+}
+
+/* history, projects, checks, sources */
+function rest(){
+  $('#tl').innerHTML=D.history.map(h=>`<div><b>${esc(h.y)}</b>${L(h.en,h.ar)} <a class="src" href="${esc(h.url)}">${L('source','المصدر')}</a></div>`).join('');
+  bars('#b-long',D.longRun.rows.map(r=>({...r,label:r.y})),['ni'],['var(--sand)']);
+  $('#longnote').innerHTML=L(D.longRun.note.en,D.longRun.note.ar)+` <a href="${esc(D.longRun.url)}">${esc(D.longRun.source)}</a>`;
+  const SC={done:['var(--teal)','Operating','قيد التشغيل'],plan:['var(--sand)','Under study','قيد الدراسة'],ended:['var(--mute)','Ended','منتهٍ']};
+  $('#proj').innerHTML=D.projects.map(p=>{const s=SC[p.status];return `<article class="card"><span class="tag" style="background:${s[0]}">${L(s[1],s[2])}</span><h3>${L(p.en.t,p.ar.t)}</h3><p>${L(p.en.b,p.ar.b)}</p>${p.steps?`<div class="steps">${p.steps.map(x=>`<div class="${x.d==='2025-H2'?'':x.d>'2025-12'?'late':''}"><span>${esc(x.d)}</span>${L(x.en,x.ar)}</div>`).join('')}</div>`:''}<p class="src" style="margin-top:10px"><a href="${esc(p.url)}">${L('Source','المصدر')}</a></p></article>`}).join('');
+  const A=D.audit,V={yes:['var(--up)','Confirmed','مؤكد'],part:['var(--sand)','Partly confirmed','مؤكد جزئياً'],no:['var(--mute)','Not re-checked','لم يُتحقق'],src:['#6b7280','From the review','من المراجعة']},
+    RT={conf:['var(--down)','Confirmed finding','مخالفة/ملاحظة موثقة'],ask:['#c77d0a','Worth asking','يستحق السؤال'],low:['#6b7280','Disclosed, low risk','مُفصح عنه، خطر منخفض'],none:['var(--up)','No evidence','لا يوجد دليل']};
+  const pill=(m,k)=>`<span class="pill" style="background:${m[k][0]}">${L(m[k][1],m[k][2])}</span>`;
+  $('#audtitle').innerHTML=L(A.title.en,A.title.ar);
+  $('#auddate').innerHTML=L('Prepared '+A.date+' (Riyadh time) from statements, board reports, Tadawul disclosures and news.','أُعدّت في '+A.date+' (بتوقيت الرياض) من القوائم وتقارير المجلس وإفصاحات تداول والأخبار.');
+  $('#audverdict').innerHTML=L(A.verdict.en,A.verdict.ar);
+  $('#audkpi').innerHTML=A.kpis.map(k=>`<div class="kpi"><span class="big">${esc(k.v)}</span><strong style="display:block">${L(k.en,k.ar)}</strong><small>${L(k.s.en,k.s.ar)}</small></div>`).join('');
+  $('#audland').innerHTML=L(A.land.en,A.land.ar);
+  $('#t-flags').innerHTML=`<thead><tr><th>${L('Item','البند')}</th><th>${L('Finding','الخلاصة')}</th><th>${L('Rating','التقييم')}</th><th>${L('Our check','تحققنا')}</th></tr></thead><tbody>`+A.flags.map(f=>`<tr><td><b>${L(f.en[0],f.ar[0])}</b></td><td>${L(f.en[1],f.ar[1])}</td><td>${pill(RT,f.r)}</td><td>${pill(V,f.chk)}<div class="src">${L(f.cn.en,f.cn.ar)}${f.url?` <a href="${esc(f.url)}">${L('source','المصدر')}</a>`:''}</div></td></tr>`).join('')+'</tbody>';
+  $('#t-con').innerHTML=`<thead><tr><th>${L('Project','المشروع')}</th><th>${L('Counterparty','الطرف المتعاقد')}</th><th>${L('Announced value','القيمة المعلنة')}</th></tr></thead><tbody>`+A.contracts.map(c=>`<tr>${c.en.map((x,i)=>`<td>${L(x,c.ar[i])}</td>`).join('')}</tr>`).join('')+'</tbody>';
+  $('#connote').innerHTML=L(A.contractNote.en,A.contractNote.ar);
+  $('#t-rpt').innerHTML=`<thead><tr><th>${L('Related party','الطرف ذو العلاقة')}</th><th>${L('Link','الصلة')}</th><th>${L('Nature','طبيعة التعامل')}</th><th class="n">2025</th><th class="n">2024</th></tr></thead><tbody>`+A.rpt.map(r=>`<tr>${r.en.map((x,i)=>`<td>${L(x,r.ar[i])}</td>`).join('')}<td class="n">${esc(r.y25==null?'–':nf(r.y25,0))}</td><td class="n">${esc(r.y24==null?'–':nf(r.y24,0))}</td></tr>`).join('')+'</tbody>';
+  $('#audq').innerHTML=A.questions.map(q=>`<li><b>${L(q.en[0],q.ar[0])}</b>${L(q.en[1],q.ar[1])}</li>`).join('');
+  const S=D.sector;
+  $('#secintro').innerHTML=L(S.intro.en,S.intro.ar);
+  $('#t-firms').innerHTML=`<thead><tr><th>${L('Company','الشركة')}</th><th class="n">${L('Oct','أكتوبر')}</th><th class="n">${L('YoY','سنوي')}</th><th class="n">${L('Jan–Oct','حتى أكتوبر')}</th><th class="n">${L('YoY','سنوي')}</th><th class="n">${L('Share','الحصة')}</th></tr></thead><tbody>`+S.firms.map((f,i)=>`<tr${i?'':' style="font-weight:700"'}><td>${L(f.en,f.ar)}</td><td class="n">${esc(nf(f.oct,0))}</td><td class="n ${cls(f.octc)}">${esc(pct(f.octc))}</td><td class="n">${esc(nf(f.ytd,0))}</td><td class="n ${cls(f.ytdc)}">${esc(pct(f.ytdc))}</td><td class="n">${esc(nf(f.sh,1))}%</td></tr>`).join('')+'</tbody>';
+  bars('#b-reg',S.regions.map(r=>({lh:L(r.en,r.ar),v:r.v})),['v'],['var(--teal)']);
+  $('#b-reg').insertAdjacentHTML('afterend',`<p class="note">${L('Total','الإجمالي')} ${esc(nf(S.regionTotal.v,0))} kt (${esc(pct(S.regionTotal.c))}). ${S.regions.map(r=>L(r.en,r.ar)+' '+esc(pct(r.c))).join(' · ')}</p>`);
+  $('#secdisc').innerHTML=L(S.discrepancy.en,S.discrepancy.ar);
+  $('#t-themes').innerHTML=`<thead><tr><th>${L('Topic','المحور')}</th><th>${L('What sources say','ما تقوله المصادر')}</th><th>${L('Source','المصدر')}</th></tr></thead><tbody>`+S.themes.map(t=>`<tr>${t.en.map((x,i)=>`<td>${i?'':'<b>'}${L(x,t.ar[i])}${i?'':'</b>'}</td>`).join('')}</tr>`).join('')+'</tbody>';
+  $('#t-cap').innerHTML=`<thead><tr><th>${L('Company','الشركة')}</th><th>${L('New capacity','الطاقة الجديدة')}</th><th>${L('Details','التفاصيل')}</th></tr></thead><tbody>`+S.capacity.map(t=>`<tr>${t.en.map((x,i)=>`<td>${L(x,t.ar[i])}</td>`).join('')}</tr>`).join('')+'</tbody>';
+  $('#secsrc').innerHTML=L(S.src.en,S.src.ar);
+  $('#srcs').innerHTML=D.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.n)}</a></li>`).join('');
+  $('#stamp').innerHTML=L(`Last refreshed ${D.meta.updated}. Prices through ${D.meta.priceThrough}; financials through ${D.meta.financialsThrough}.`,`آخر تحديث ${D.meta.updated}. الأسعار حتى ${D.meta.priceThrough}، والقوائم حتى ${D.meta.financialsThrough}.`);
+}
+
+document.querySelectorAll('#rng button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#rng button').forEach(x=>x.setAttribute('aria-pressed',x===b));range=+b.dataset.r;drawTA()}));
+
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('prices.csv').then(r=>r.text())]).then(([d,csv])=>{
+  D=d;
+  P=csv.trim().split('\n').slice(1).map(l=>{const [dt,o,h,lw,c,a,v]=l.split(',');return {d:dt,o:+o,h:+h,l:+lw,c:+c,a:+a||+c,v:+v}}).filter(r=>r.c>0).sort((x,y)=>x.d<y.d?-1:1);
+  computeTA();overview();financials();taTable();rest();route();
+  const sp=new ResizeObserver(()=>{spark();if(location.hash==='#technical')drawTA()});sp.observe($('#spark').parentElement);
+  const tp=new ResizeObserver(()=>{if(location.hash==='#technical')drawTA()});tp.observe($('#pc').parentElement);
+}).catch(e=>{$('#finding').textContent='Data could not be loaded: '+e.message});
+route();
+}
+</script>
+</body>
+</html>

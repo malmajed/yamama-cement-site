@@ -1,0 +1,1380 @@
+{
+ "meta": {
+  "updated": "2026-12-12",
+  "priceThrough": "2026-12-10",
+  "financialsThrough": "Q3 2026 (30 Sep 2026)",
+  "ticker": "3020",
+  "exchange": "Saudi Exchange (Tadawul)",
+  "shares": 202.5,
+  "currency": "SAR"
+ },
+ "company": {
+  "founded": 1956,
+  "capital": 2025,
+  "hq": {
+   "en": "Riyadh",
+   "ar": "الرياض"
+  },
+  "plant": {
+   "en": "Al-Halal North, Al-Kharj (Riyadh region)",
+   "ar": "الحلال الشمالي، الخرج (منطقة الرياض)"
+  },
+  "clinkerTpd": 30000,
+  "chair": {
+   "en": "Prince Naif bin Sultan Al-Kabeer",
+   "ar": "الأمير نايف بن سلطان الكبير"
+  },
+  "ceo": {
+   "en": "Jehad Al-Rasheed",
+   "ar": "جهاد الرشيد"
+  }
+ },
+ "estimates": {
+  "asOf": "2026-10-25",
+  "source": "MarketScreener consensus",
+  "url": "https://www.marketscreener.com/quote/stock/YAMAMA-CEMENT-COMPANY-6498215/",
+  "rows": [
+   {
+    "y": 2026,
+    "rev": 1530,
+    "ni": 466,
+    "netDebt": 1590
+   },
+   {
+    "y": 2027,
+    "rev": 1590,
+    "ni": 474,
+    "netDebt": 1360
+   }
+  ]
+ },
+ "annual": {
+  "source": "S&P Global Market Intelligence via StockAnalysis (net income attributable to shareholders)",
+  "url": "https://stockanalysis.com/quote/tadawul/3020/financials/",
+  "rows": [
+   {
+    "p": "2021",
+    "rev": 735.84,
+    "gp": 218.77,
+    "op": 156.85,
+    "ni": 153.67,
+    "eps": 0.76,
+    "ocf": 469.57,
+    "capex": 344.11,
+    "fcf": 125.46,
+    "debt": 1181,
+    "cash": 106.43,
+    "dps": null
+   },
+   {
+    "p": "2022",
+    "rev": 1008,
+    "gp": 407.31,
+    "op": 332.04,
+    "ni": 355.8,
+    "eps": 1.76,
+    "ocf": 518.27,
+    "capex": 270.46,
+    "fcf": 247.81,
+    "debt": 1109,
+    "cash": 300.9,
+    "dps": 1
+   },
+   {
+    "p": "2023",
+    "rev": 935.19,
+    "gp": 333.36,
+    "op": 263.56,
+    "ni": 304.25,
+    "eps": 1.5,
+    "ocf": 86.65,
+    "capex": 280.99,
+    "fcf": -194.34,
+    "debt": 1324,
+    "cash": 160.16,
+    "dps": 1
+   },
+   {
+    "p": "2024",
+    "rev": 1173,
+    "gp": 533.16,
+    "op": 448.76,
+    "ni": 420.71,
+    "eps": 2.08,
+    "ocf": 583.82,
+    "capex": 983.77,
+    "fcf": -399.95,
+    "debt": 1793,
+    "cash": 61.03,
+    "dps": 1
+   },
+   {
+    "p": "2025",
+    "rev": 1423,
+    "gp": 533.34,
+    "op": 418.69,
+    "ni": 482.88,
+    "eps": 2.38,
+    "ocf": 599.21,
+    "capex": 415.98,
+    "fcf": 183.22,
+    "debt": 1837,
+    "cash": 279.3,
+    "dps": 1
+   },
+   {
+    "p": "TTM",
+    "rev": 1461,
+    "gp": 575.46,
+    "op": 457.16,
+    "ni": 524.02,
+    "eps": 2.59,
+    "ocf": 261.89,
+    "capex": 185.71,
+    "fcf": 76.18,
+    "debt": 1918,
+    "cash": 234.78,
+    "dps": 1
+   }
+  ]
+ },
+ "longRun": {
+  "source": "Argaam results headlines",
+  "url": "https://www.argaam.com/en/company-results-summary/listing/59/1",
+  "note": {
+   "en": "2016 and 2017 figures were not given as amounts (profit fell 40% and 70%). 2018 was a loss.",
+   "ar": "لم تُذكر أرقام 2016 و2017 كمبالغ (انخفض الربح 40% ثم 70%). سجلت 2018 خسارة."
+  },
+  "rows": [
+   {
+    "y": 2014,
+    "ni": 671
+   },
+   {
+    "y": 2015,
+    "ni": 642
+   },
+   {
+    "y": 2018,
+    "ni": -52
+   },
+   {
+    "y": 2019,
+    "ni": 256
+   },
+   {
+    "y": 2020,
+    "ni": 363.3
+   },
+   {
+    "y": 2021,
+    "ni": 160.6
+   },
+   {
+    "y": 2022,
+    "ni": 355.8
+   },
+   {
+    "y": 2023,
+    "ni": 304.3
+   },
+   {
+    "y": 2024,
+    "ni": 420.7
+   },
+   {
+    "y": 2025,
+    "ni": 482.9
+   }
+  ]
+ },
+ "quarters": {
+  "source": "Argaam (net profit, revenue); S&P via StockAnalysis (receivables, inventory)",
+  "url": "https://www.argaam.com/en/financial-reports/company-report/59/2026/72",
+  "rows": [
+   {
+    "q": "Q1 24",
+    "ni": 115.0
+   },
+   {
+    "q": "Q2 24",
+    "ni": 84.6
+   },
+   {
+    "q": "Q3 24",
+    "ni": 97.9
+   },
+   {
+    "q": "Q4 24",
+    "ni": 123.1
+   },
+   {
+    "q": "Q1 25",
+    "ni": 142.1,
+    "rev": 349.03
+   },
+   {
+    "q": "Q2 25",
+    "ni": 120.9,
+    "rev": 362.39,
+    "ar": 268.48,
+    "inv": 606.2
+   },
+   {
+    "q": "Q3 25",
+    "ni": 35.9,
+    "rev": 311.77,
+    "ar": 265.31,
+    "inv": 588.96
+   },
+   {
+    "q": "Q4 25",
+    "ni": 183.9,
+    "rev": 400.03,
+    "ar": 280.3,
+    "inv": 577.32
+   },
+   {
+    "q": "Q1 26",
+    "ni": 143.9,
+    "rev": 339.8,
+    "ar": 292.92,
+    "inv": 634.27
+   },
+   {
+    "q": "Q2 26",
+    "ni": 121.5,
+    "rev": 354.96,
+    "ar": 320.71,
+    "inv": 668.31
+   },
+   {
+    "q": "Q3 26",
+    "ni": 74.7,
+    "rev": 366.41,
+    "ar": 372.81,
+    "inv": 668.65
+   }
+  ]
+ },
+ "news": [
+  {
+   "d": "2026-12-06",
+   "en": "November sales figures published. Saudi domestic cement deliveries across all 17 producers fell 7.1% year on year to 4.71 Mt.",
+   "ar": "نشر أرقام مبيعات نوفمبر. انخفضت مبيعات الأسمنت المحلية لجميع المنتجين الـ17 بنسبة 7.1% على أساس سنوي إلى 4.71 مليون طن.",
+   "src": "CemNet",
+   "url": "https://www.cemnet.com/News/story/182581/saudi-domestic-cement-deliveries-fall-7-1-per-cent-in-november.html"
+  },
+  {
+   "d": "2026-12-01",
+   "en": "Yamama is gold sponsor of the Localization and Export Forum.",
+   "ar": "اليمامة راعٍ ذهبي لملتقى «توطين وتصدير».",
+   "src": "Yamama Cement",
+   "url": "https://yamamacement.com/"
+  },
+  {
+   "d": "2026-11-27",
+   "en": "Yamama hosts customers in Diriyah; the company says its cement helped build the city.",
+   "ar": "اليمامة تستضيف عملاءها في الدرعية، وتقول إن أسمنتها أسهم في بناء المدينة.",
+   "src": "Yamama Cement",
+   "url": "https://yamamacement.com/"
+  },
+  {
+   "d": "2026-10-20",
+   "en": "Q3 2026 net profit SAR 74.7m, up 108% year on year on higher prices and volumes; down 38.5% from Q2 on lower prices and higher finance costs. Nine-month profit SAR 340.1m (+14%).",
+   "ar": "صافي ربح الربع الثالث 2026 بلغ 74.7 مليون ريال بارتفاع 108% سنوياً بفضل الأسعار والكميات، وبانخفاض 38.5% عن الربع الثاني بسبب تراجع الأسعار وارتفاع تكاليف التمويل. أرباح تسعة أشهر 340.1 مليون ريال (+14%).",
+   "src": "Argaam",
+   "url": "https://www.argaam.com/en/financial-reports/company-report/59/2026/72"
+  },
+  {
+   "d": "2026-09-07",
+   "en": "BSF Capital trims its price target and keeps a Buy rating.",
+   "ar": "السعودي الفرنسي كابيتال تخفض السعر المستهدف وتبقي توصية الشراء.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/quote/stock/YAMAMA-CEMENT-COMPANY-6498215/"
+  },
+  {
+   "d": "2026-09",
+   "en": "Alinma Investment starts coverage with a Buy rating and SAR 35 target (price then SAR 23.2), citing cost advantages, a 16% market share and land value.",
+   "ar": "الإنماء للاستثمار تبدأ التغطية بتوصية شراء وسعر مستهدف 35 ريالاً (السعر حينها 23.2)، مستندة إلى ميزة التكلفة وحصة سوقية 16% والأراضي.",
+   "src": "Argaam",
+   "url": "https://www.argaam.com/en/tadawul/tasi/yc"
+  },
+  {
+   "d": "2026-08-05",
+   "en": "Analysts split on targets after H1: Ubhar Capital raises its target, Riyad Capital cuts it (4 Aug); both keep Buy.",
+   "ar": "تباين المحللين بعد النصف الأول: أوبار كابيتال ترفع السعر المستهدف والرياض المالية تخفضه (4 أغسطس)، وكلاهما يبقي توصية الشراء.",
+   "src": "MarketScreener",
+   "url": "https://www.marketscreener.com/quote/stock/YAMAMA-CEMENT-COMPANY-6498215/"
+  },
+  {
+   "d": "2026-06-14",
+   "en": "Third production line (former Line 7) to start commercial operation on 1 July 2026, with no change in costs announced.",
+   "ar": "خط الإنتاج الثالث (الخط السابع سابقاً) يبدأ التشغيل التجاري في 1 يوليو 2026 دون تغيير معلن في التكاليف.",
+   "src": "Saudi Exchange",
+   "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details?locale=en&anCat=1&anId=96066"
+  },
+  {
+   "d": "2026-05-03",
+   "en": "SAR 1 per share cash dividend for 2025 paid (SAR 202.5m), approved by shareholders on 13 April.",
+   "ar": "صرف توزيعات نقدية بواقع ريال واحد للسهم عن 2025 (202.5 مليون ريال) بعد موافقة الجمعية في 13 أبريل.",
+   "src": "Argaam",
+   "url": "https://www.argaam.com/en/reports/company-dividend/57483"
+  },
+  {
+   "d": "2026-04-28",
+   "en": "Q1 2026 net profit SAR 143.9m (+1.3%). Revenue fell 2.6% on lower prices; other income from selling old-plant line accessories helped.",
+   "ar": "صافي ربح الربع الأول 2026 بلغ 143.9 مليون ريال (+1.3%). تراجعت الإيرادات 2.6% بسبب الأسعار، وساهمت إيرادات بيع ملحقات خطوط المصنع القديم.",
+   "src": "CemNet",
+   "url": "https://www.cemnet.com/News/story/181248/yamama-cement-reports-drop-in-3q-sales-but-uptick-in-net-profit.html"
+  },
+  {
+   "d": "2026-03-12",
+   "en": "Three-month trial operation of the 12,500 t/day third line begins at the Al-Kharj plant.",
+   "ar": "بدء التشغيل التجريبي لمدة ثلاثة أشهر للخط الثالث بطاقة 12,500 طن يومياً في مصنع الخرج.",
+   "src": "Argaam",
+   "url": "https://www.argaam.com/en/article/articledetail/id/1887592"
+  },
+  {
+   "d": "2026-02-16",
+   "en": "FY2025 net profit SAR 482.9m (+14.8%). About SAR 132m was unusual items; the company cited sales of line accessories and gas turbines.",
+   "ar": "صافي ربح 2025 بلغ 482.9 مليون ريال (+14.8%)، منها نحو 132 مليون ريال بنود غير متكررة، وأشارت الشركة إلى بيع ملحقات خطوط وتوربينات غاز.",
+   "src": "Argaam",
+   "url": "https://www.argaam.com/sa-en/financial-reports/company-report/59/2025/1"
+  }
+ ],
+ "history": [
+  {
+   "y": "1956",
+   "en": "Founded by Prince Mohammed bin Saud Al-Kabeer and a group of founders; headquartered in Riyadh.",
+   "ar": "تأسست على يد الأمير محمد بن سعود الكبير ومجموعة من المؤسسين، ومقرها الرياض.",
+   "url": "https://www.yamamacement.com/en/About/CompanyHistory"
+  },
+  {
+   "y": "2015",
+   "en": "Net profit SAR 642m, the high point of the last decade before a downturn that led to a loss in 2018.",
+   "ar": "صافي ربح 642 مليون ريال، وهو الأعلى في العقد الأخير قبل تراجع انتهى بخسارة في 2018.",
+   "url": "https://www.argaam.com/en/company-results-summary/listing/59/1"
+  },
+  {
+   "y": "2015",
+   "en": "ThyssenKrupp contract to build the new Al-Kharj plant: SAR 2.7bn for the lines, SAR 4.2bn total.",
+   "ar": "عقد تيسنكروب لبناء مصنع الخرج الجديد: 2.7 مليار ريال للخطوط و4.2 مليار إجمالي المشروع.",
+   "url": "https://www.argaam.com/en/tadawul/tasi/yc"
+  },
+  {
+   "y": "2017",
+   "en": "Old Riyadh lines 1 to 5 stopped in January; a plan to sell them followed in 2019.",
+   "ar": "إيقاف الخطوط 1–5 في المصنع القديم في يناير، ثم خطة لبيعها في 2019.",
+   "url": "https://www.argaam.com/en/tadawul/tasi/yc"
+  },
+  {
+   "y": "2022",
+   "en": "SNB financing of SAR 1,663m (March). New plant completed at ~SAR 4.7bn and commercial from 1 Nov. SAR 830m Sinoma contract to move Line 7 (Nov).",
+   "ar": "تمويل من الأهلي السعودي بـ1,663 مليون ريال (مارس). اكتمال المصنع الجديد بنحو 4.7 مليار وتشغيله تجارياً من 1 نوفمبر. عقد سينوما بـ830 مليون ريال لنقل الخط السابع (نوفمبر).",
+   "url": "https://www.argaam.com/en/article/articledetail/id/1600228"
+  },
+  {
+   "y": "2023",
+   "en": "Fined SAR 10m by the General Authority for Competition, one of 14 cement firms found to have colluded on prices.",
+   "ar": "غرامة 10 ملايين ريال من الهيئة العامة للمنافسة ضمن 14 شركة أسمنت ثبت تواطؤها في الأسعار.",
+   "url": "https://www.argaam.com/en/article/articledetail/id/1635538"
+  },
+  {
+   "y": "2024",
+   "en": "New plant officially inaugurated in March (Riyadh governor). Prince Naif bin Sultan Al-Kabeer named chairman in April. Alinma facilities of SAR 800m.",
+   "ar": "التدشين الرسمي للمصنع الجديد في مارس. تعيين الأمير نايف بن سلطان الكبير رئيساً للمجلس في أبريل. تسهيلات من مصرف الإنماء بـ800 مليون ريال.",
+   "url": "https://www.argaam.com/en/article/articledetail/id/1710684"
+  },
+  {
+   "y": "2025",
+   "en": "Metals holding-company MoU with Obeikan and Sultan Holding expires without agreement. Net profit SAR 482.9m, best since 2015.",
+   "ar": "انتهاء مذكرة التفاهم لشركة المعادن مع العبيكان وسلطان القابضة دون اتفاق. صافي ربح 482.9 مليون ريال، الأعلى منذ 2015.",
+   "url": "https://www.argaam.com/en/article/articledetail/id/1824796"
+  },
+  {
+   "y": "2026",
+   "en": "Relocated third line (12,500 t/day) enters trial in March and commercial operation on 1 July.",
+   "ar": "الخط الثالث المنقول (12,500 طن يومياً) يدخل التشغيل التجريبي في مارس والتجاري في 1 يوليو.",
+   "url": "https://www.globalcement.com/news/20881-yamama-cement-to-commission-third-production-line"
+  }
+ ],
+ "projects": [
+  {
+   "status": "done",
+   "en": {
+    "t": "Third line relocation (former Line 7)",
+    "b": "Moves the 10,000 t/day kiln line from the old south-Riyadh plant to Al-Kharj and upgrades it to 12,500 t/day (+25%). Contractor: Sinoma Overseas. Contract SAR 830m (Nov 2022); Argaam cited an estimated project cost of SAR 1.2bn in March 2026."
+   },
+   "ar": {
+    "t": "نقل الخط الثالث (السابع سابقاً)",
+    "b": "نقل خط الأفران بطاقة 10,000 طن يومياً من المصنع القديم جنوب الرياض إلى الخرج ورفعه إلى 12,500 طن (+25%). المقاول: سينوما. قيمة العقد 830 مليون ريال (نوفمبر 2022)، وذكرت أرقام في مارس 2026 تكلفة تقديرية للمشروع 1.2 مليار ريال."
+   },
+   "steps": [
+    {
+     "d": "2022-11",
+     "en": "Contract signed",
+     "ar": "توقيع العقد"
+    },
+    {
+     "d": "2025-H2",
+     "en": "Original target",
+     "ar": "الموعد الأصلي"
+    },
+    {
+     "d": "2026-03",
+     "en": "Trial run",
+     "ar": "تشغيل تجريبي"
+    },
+    {
+     "d": "2026-07",
+     "en": "Commercial",
+     "ar": "تشغيل تجاري"
+    }
+   ],
+   "url": "https://www.argaam.com/en/article/articledetail/id/1912440"
+  },
+  {
+   "status": "done",
+   "en": {
+    "t": "New Al-Kharj plant",
+    "b": "ThyssenKrupp contract signed Nov 2015 (SAR 2.7bn for the lines, SAR 4.2bn total budget). Completed Oct 2022 at about SAR 4.7bn (+12%) and roughly 39 months late; commercial operation from 1 Nov 2022; official inauguration March 2024. About 10 km² at Al-Halal North."
+   },
+   "ar": {
+    "t": "مصنع الخرج الجديد",
+    "b": "عقد تيسنكروب في نوفمبر 2015 (2.7 مليار ريال للخطوط و4.2 مليار إجمالي المشروع). اكتمل في أكتوبر 2022 بنحو 4.7 مليار ريال (+12%) وبتأخر نحو 39 شهراً، وبدأ التشغيل التجاري في 1 نوفمبر 2022 والتدشين الرسمي في مارس 2024. المساحة نحو 10 كم² في الحلال الشمالي."
+   },
+   "url": "https://www.argaam.com/en/article/articledetail/id/1710684"
+  },
+  {
+   "status": "plan",
+   "en": {
+    "t": "Old Riyadh factory land",
+    "b": "The company is exploring turning its 4.71 million m² south-Riyadh site into a clean-industry and logistics city. Details await regulatory approvals; the land is carried at SAR 1 per m²."
+   },
+   "ar": {
+    "t": "أرض المصنع القديم بالرياض",
+    "b": "تدرس الشركة تحويل موقعها جنوب الرياض بمساحة 4.71 مليون م² إلى مدينة للصناعات النظيفة والخدمات اللوجستية، والتفاصيل بانتظار الموافقات النظامية. الأرض مقيدة دفترياً بريال واحد للمتر."
+   },
+   "url": "https://www.zawya.com/en/projects/industry/saudis-yamama-cement-plans-to-transform-old-factory-land-into-clean-industry-city-report-awh3n1wp"
+  },
+  {
+   "status": "ended",
+   "en": {
+    "t": "Metals joint venture",
+    "b": "A non-binding MoU (Dec 2024) with Obeikan Investment and Sultan Holding for a lithium, graphite and silica company expired in 2025 without agreement and with no financial impact."
+   },
+   "ar": {
+    "t": "مشروع المعادن المشترك",
+    "b": "انتهت في 2025 مذكرة تفاهم غير ملزمة (ديسمبر 2024) مع العبيكان للاستثمار وسلطان القابضة لإنشاء شركة لليثيوم والجرافيت والسيليكا، دون اتفاق ودون أثر مالي."
+   },
+   "url": "https://www.argaam.com/en/article/articledetail/id/1824796"
+  }
+ ],
+ "checks": [
+  {
+   "v": "yes",
+   "en": {
+    "c": "2023 competition fine of SAR 10m for cement price fixing",
+    "f": "Confirmed. On 10 April 2023 the General Authority for Competition fined 14 cement companies SAR 10m each, Yamama among them, for colluding to control prices."
+   },
+   "ar": {
+    "c": "غرامة المنافسة 2023 بقيمة 10 ملايين ريال لتثبيت الأسعار",
+    "f": "مؤكد. في 10 أبريل 2023 غرّمت الهيئة العامة للمنافسة 14 شركة أسمنت 10 ملايين ريال لكل منها، ومنها اليمامة، بسبب التواطؤ على الأسعار."
+   },
+   "url": "https://www.argaam.com/en/article/articledetail/id/1635538"
+  },
+  {
+   "v": "part",
+   "en": {
+    "c": "Sinoma line-3 contract rose from SAR 830m to 1,250m and ran about a year late",
+    "f": "Partly confirmed. The contract was SAR 830m (Nov 2022), due H2 2025; commercial operation began 1 July 2026, so 6 to 12 months late. Argaam cited a SAR 1.2bn project estimate in March 2026, but the 1,250m figure and whether it is the same scope were not found. Tadawul filings in 2026 said costs had not changed."
+   },
+   "ar": {
+    "c": "ارتفاع عقد سينوما للخط الثالث من 830 إلى 1,250 مليون ريال وتأخره نحو سنة",
+    "f": "مؤكد جزئياً. العقد 830 مليون ريال (نوفمبر 2022) وموعده النصف الثاني 2025، وبدأ التشغيل التجاري في 1 يوليو 2026 أي بتأخر 6 إلى 12 شهراً. ذكرت أرقام تكلفة تقديرية 1.2 مليار ريال في مارس 2026، ولم نجد رقم 1,250 ولا ما إذا كان النطاق نفسه. إفصاحات تداول 2026 ذكرت عدم تغير التكاليف."
+   },
+   "url": "https://www.argaam.com/en/article/articledetail/id/1887592"
+  },
+  {
+   "v": "part",
+   "en": {
+    "c": "A third of 2025 profit came from selling old-plant equipment; buyers undisclosed",
+    "f": "Close. Argaam shows SAR 131.8m of unusual items in 2025 net profit of SAR 482.9m (27%), and the company credited sales of line accessories and gas turbines. No buyer was named in the sources reviewed. The same income continued into Q1 2026."
+   },
+   "ar": {
+    "c": "ثلث أرباح 2025 من بيع معدات المصنع القديم مع عدم الإفصاح عن المشترين",
+    "f": "قريب. تُظهر أرقام بنوداً غير متكررة بقيمة 131.8 مليون ريال من صافي ربح 482.9 مليون (27%)، وعزت الشركة ذلك لبيع ملحقات خطوط وتوربينات غاز. لم يُذكر اسم أي مشترٍ في المصادر التي راجعناها، واستمر هذا الدخل في الربع الأول 2026."
+   },
+   "url": "https://www.argaam.com/sa-en/financial-reports/company-report/59/2025/1"
+  },
+  {
+   "v": "yes",
+   "en": {
+    "c": "Weak 2026 cash flow; receivables at 93 days",
+    "f": "Confirmed. Trailing operating cash flow to Sep 2026 was SAR 262m against SAR 599m for 2025. Receivables of SAR 372.8m equal 93 days of Q3 2026 sales, up from 78 days a year earlier."
+   },
+   "ar": {
+    "c": "ضعف التدفق النقدي في 2026 وأيام التحصيل 93 يوماً",
+    "f": "مؤكد. التدفق النقدي التشغيلي لآخر 12 شهراً حتى سبتمبر 2026 بلغ 262 مليون ريال مقابل 599 مليوناً في 2025. الذمم المدينة 372.8 مليون ريال تعادل 93 يوماً من مبيعات الربع الثالث، مقابل 78 يوماً قبل عام."
+   },
+   "url": "https://stockanalysis.com/quote/tadawul/3020/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "v": "no",
+   "en": {
+    "c": "Audit committee chair runs the board chair's holding company",
+    "f": "Not verified. The chairman also chairs Sultan Holding, but the audit committee's members were not listed in the public pages reviewed. Check the latest board report before relying on this."
+   },
+   "ar": {
+    "c": "رئيس لجنة المراجعة يدير الشركة القابضة لرئيس المجلس",
+    "f": "غير مُتحقق منه. رئيس المجلس يرأس أيضاً شركة سلطان القابضة، لكن أعضاء لجنة المراجعة غير مذكورين في الصفحات العامة التي راجعناها. يُنصح بمراجعة أحدث تقرير لمجلس الإدارة."
+   },
+   "url": "https://www.yamamacement.com/en/AboutUS/Pages/CompanyBoardNew.aspx"
+  }
+ ],
+ "sources": [
+  {
+   "n": "StockAnalysis: price history (S&P Global data)",
+   "url": "https://stockanalysis.com/quote/tadawul/3020/history/"
+  },
+  {
+   "n": "StockAnalysis: financial statements",
+   "url": "https://stockanalysis.com/quote/tadawul/3020/financials/"
+  },
+  {
+   "n": "Argaam: results summary",
+   "url": "https://www.argaam.com/en/company-results-summary/listing/59/1"
+  },
+  {
+   "n": "Argaam: Q3 2026 results",
+   "url": "https://www.argaam.com/en/financial-reports/company-report/59/2026/72"
+  },
+  {
+   "n": "Argaam: FY2025 results",
+   "url": "https://www.argaam.com/sa-en/financial-reports/company-report/59/2025/1"
+  },
+  {
+   "n": "Saudi Exchange: Line 3 announcement",
+   "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details?locale=en&anCat=1&anId=96066"
+  },
+  {
+   "n": "Yamama Cement: company history",
+   "url": "https://www.yamamacement.com/en/About/CompanyHistory"
+  },
+  {
+   "n": "Yamama Cement: board of directors",
+   "url": "https://www.yamamacement.com/en/AboutUS/Pages/CompanyBoardNew.aspx"
+  },
+  {
+   "n": "MarketScreener: consensus and analyst news",
+   "url": "https://www.marketscreener.com/quote/stock/YAMAMA-CEMENT-COMPANY-6498215/"
+  },
+  {
+   "n": "CemNet: industry and company news",
+   "url": "https://www.cemnet.com/News/story/182581/saudi-domestic-cement-deliveries-fall-7-1-per-cent-in-november.html"
+  }
+ ],
+ "audit": {
+  "title": {
+   "en": "Forensic review of statements, contracts and news",
+   "ar": "مراجعة جنائية للقوائم والعقود وأخبار القطاع"
+  },
+  "date": "2026-12-12",
+  "verdict": {
+   "en": "No evidence of fraud, embezzlement or hidden related-party contracts in anything Yamama published from 2021 to Q3 2026. Every auditor opinion was clean, with no qualification or emphasis-of-matter paragraph. The Beneish M-score stayed outside the 'likely manipulator' zone for 2023 to 2025. Related-party dealings were small (about SAR 49m in 2025) and approved by shareholders. The only confirmed violation is unrelated to contracting: the 2023 SAR 10m competition fine, upheld on appeal. Four points deserve questions to management.",
+   "ar": "لم أجد دليلاً على احتيال أو اختلاس أو عقد مخفي مع طرف ذي علاقة في كل ما نشرته اليمامة من 2021 حتى الربع الثالث 2026. كل آراء المراجعين نظيفة بلا تحفظ أو فقرة لفت انتباه. مؤشر بينيش خارج منطقة «تلاعب مرجّح» في 2023–2025. تعاملات الأطراف ذات العلاقة صغيرة (نحو 49 مليون ريال في 2025) ووافق عليها المساهمون. المخالفة الموثقة الوحيدة لا تتعلق بالتعاقد: غرامة المنافسة 10 ملايين ريال في 2023 وأيدتها محكمة الاستئناف. وهناك أربعة مؤشرات تستحق سؤال الإدارة."
+  },
+  "kpis": [
+   {
+    "v": "+51%",
+    "en": "Line-3 cost vs announced",
+    "ar": "تكلفة الخط الثالث مقابل المعلن",
+    "s": {
+     "en": "SAR 830m (2022) vs 1,250m capitalised (Q3 2026)",
+     "ar": "830 مليون (2022) مقابل 1,250 مليون مرسملة (الربع الثالث 2026)"
+    }
+   },
+   {
+    "v": "33%",
+    "en": "Share of 2025 pre-zakat profit from asset sales",
+    "ar": "حصة ربح بيع الأصول من ربح 2025 قبل الزكاة",
+    "s": {
+     "en": "SAR 163.6m of 495.9m",
+     "ar": "163.6 من 495.9 مليون ريال"
+    }
+   },
+   {
+    "v": "0.37x",
+    "en": "Operating cash flow ÷ net income, H1 2026",
+    "ar": "التدفق التشغيلي ÷ صافي الدخل، النصف الأول 2026",
+    "s": {
+     "en": "SAR 97.4m vs 265.4m",
+     "ar": "97.4 مقابل 265.4 مليون ريال"
+    }
+   },
+   {
+    "v": "93",
+    "en": "Days to collect receivables (TTM, Sep 2026)",
+    "ar": "أيام التحصيل (آخر 12 شهراً، سبتمبر 2026)",
+    "s": {
+     "en": "45 days in 2021",
+     "ar": "45 يوماً في 2021"
+    }
+   }
+  ],
+  "land": {
+   "en": "For shareholders: the questions concern governance, disclosure quality and the durability of 2025–2026 profits, not fake accounts. If the 4,710,234 m² old-plant land were worth SAR 1,500 per m² (the review's assumption), it would be about SAR 7.07bn, or about SAR 34.9 per share against a price of SAR 19.08; it is carried at about SAR 1 per m². No sale or joint venture of the land with a related party was found.",
+   "ar": "بالنسبة للمساهمين: الأسئلة تتعلق بالحوكمة وجودة الإفصاح واستدامة أرباح 2025–2026، وليس بحسابات مزيفة. وبافتراض 1,500 ريال للمتر (افتراض المراجعة) تساوي أرض المصنع القديم (4,710,234 م²) نحو 7.07 مليار ريال، أي نحو 34.9 ريال للسهم مقابل سعر 19.08 ريال، بينما قيمتها الدفترية نحو ريال للمتر. لم يُعثر على بيع أو مشروع مشترك للأرض مع طرف ذي علاقة."
+  },
+  "flags": [
+   {
+    "r": "conf",
+    "en": [
+     "Price fixing (Competition Law)",
+     "SAR 10m fine became final."
+    ],
+    "ar": [
+     "تثبيت الأسعار (نظام المنافسة)",
+     "غرامة 10 ملايين ريال أصبحت نهائية."
+    ],
+    "chk": "yes",
+    "cn": {
+     "en": "Confirmed: GAC fined 14 firms SAR 10m each, 10 Apr 2023.",
+     "ar": "مؤكد: الهيئة غرّمت 14 شركة 10 ملايين لكل منها، 10 أبريل 2023."
+    },
+    "url": "https://www.argaam.com/en/article/articledetail/id/1635538"
+   },
+   {
+    "r": "ask",
+    "en": [
+     "Sinoma line-3 contract",
+     "Announced at SAR 830m, capitalised at 1,250m (+51%), about a year late."
+    ],
+    "ar": [
+     "عقد الخط الثالث مع سينوما",
+     "أُعلن بـ830 مليون وتمت رسملته بـ1,250 مليون (+51%) وتأخر نحو سنة."
+    ],
+    "chk": "part",
+    "cn": {
+     "en": "Partly: 830m contract and a ~1.2bn project estimate confirmed; delay 6–12 months vs H2 2025 target. The 1,250m capitalised figure was not re-checked here. June 2026 filing said costs unchanged.",
+     "ar": "جزئياً: تأكد العقد 830 مليون وتقدير المشروع ~1.2 مليار، والتأخر 6–12 شهراً عن النصف الثاني 2025. لم نُعِد فحص رقم 1,250 المرسمل. إفصاح يونيو 2026 ذكر عدم تغير التكلفة."
+    },
+    "url": "https://www.argaam.com/en/article/articledetail/id/1887592"
+   },
+   {
+    "r": "ask",
+    "en": [
+     "Sale of old lines and gas turbines",
+     "A third of 2025 pre-zakat profit came from asset sales; buyers not disclosed."
+    ],
+    "ar": [
+     "بيع الخطوط القديمة والتوربينات الغازية",
+     "ثلث ربح 2025 قبل الزكاة من بيع أصول، والمشترون غير مُفصح عنهم."
+    ],
+    "chk": "part",
+    "cn": {
+     "en": "Consistent: Argaam shows SAR 131.8m of unusual items (27% of net profit). No buyer named in the sources we checked.",
+     "ar": "متسق: أرقام تُظهر بنوداً غير متكررة 131.8 مليون (27% من صافي الربح). لم يُذكر أي مشترٍ في المصادر التي راجعناها."
+    },
+    "url": "https://www.argaam.com/sa-en/financial-reports/company-report/59/2025/1"
+   },
+   {
+    "r": "ask",
+    "en": [
+     "Cash conversion and receivables",
+     "Operating cash flow fell to SAR 97m in H1 2026; receivables reached 93 days."
+    ],
+    "ar": [
+     "التحويل النقدي والذمم المدينة",
+     "التدفق التشغيلي هبط إلى 97 مليوناً في النصف الأول 2026 وأيام التحصيل بلغت 93 يوماً."
+    ],
+    "chk": "yes",
+    "cn": {
+     "en": "Confirmed: receivables SAR 372.8m at 30 Sep 2026 = 93 days of Q3 sales; TTM operating cash flow SAR 262m.",
+     "ar": "مؤكد: الذمم 372.8 مليون في 30 سبتمبر 2026 = 93 يوماً من مبيعات الربع الثالث، والتدفق التشغيلي لآخر 12 شهراً 262 مليوناً."
+    },
+    "url": "https://stockanalysis.com/quote/tadawul/3020/financials/balance-sheet/?p=quarterly"
+   },
+   {
+    "r": "ask",
+    "en": [
+     "Clinker inventory",
+     "Rose from SAR 244m to 421m in two years."
+    ],
+    "ar": [
+     "مخزون الكلنكر",
+     "ارتفع من 244 إلى 421 مليون ريال في عامين."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "Total inventory SAR 668.7m at Sep 2026 confirmed; clinker split from the review.",
+     "ar": "إجمالي المخزون 668.7 مليون في سبتمبر 2026 مؤكد؛ تفصيل الكلنكر من المراجعة."
+    },
+    "url": "https://stockanalysis.com/quote/tadawul/3020/financials/balance-sheet/?p=quarterly"
+   },
+   {
+    "r": "ask",
+    "en": [
+     "Audit committee independence",
+     "The audit committee chair is CEO of a company chaired by Yamama's chairman."
+    ],
+    "ar": [
+     "استقلالية لجنة المراجعة",
+     "رئيس لجنة المراجعة هو الرئيس التنفيذي لشركة يرأسها رئيس مجلس اليمامة."
+    ],
+    "chk": "no",
+    "cn": {
+     "en": "Not re-checked: committee members are not on the public board page. The chairman does chair Sultan Holding.",
+     "ar": "لم نُعِد فحصه: أعضاء اللجنة غير مذكورين في صفحة المجلس العامة. رئيس المجلس يرأس فعلاً سلطان القابضة."
+    },
+    "url": "https://www.yamamacement.com/en/AboutUS/Pages/CompanyBoardNew.aspx"
+   },
+   {
+    "r": "conf",
+    "en": [
+     "Restated statements",
+     "2021 and 2022 figures were restated."
+    ],
+    "ar": [
+     "إعادة عرض القوائم",
+     "أُعيد عرض أرقام 2021 و2022."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "From the review (board report, five-year summary).",
+     "ar": "من المراجعة (تقرير المجلس، ملخص خمس سنوات)."
+    }
+   },
+   {
+    "r": "low",
+    "en": [
+     "Related-party dealings",
+     "About SAR 49m in 2025; shareholders approved most."
+    ],
+    "ar": [
+     "تعاملات الأطراف ذات العلاقة",
+     "نحو 49 مليون ريال في 2025، ووافقت الجمعية على معظمها."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "From the review; see the table in Contracts.",
+     "ar": "من المراجعة؛ انظر جدول العقود."
+    }
+   },
+   {
+    "r": "none",
+    "en": [
+     "Metals MoU with related parties",
+     "Ended without agreement or financial impact."
+    ],
+    "ar": [
+     "مذكرة المعادن مع أطراف ذات علاقة",
+     "انتهت دون اتفاق ودون أثر مالي."
+    ],
+    "chk": "yes",
+    "cn": {
+     "en": "Confirmed (Argaam).",
+     "ar": "مؤكد (أرقام)."
+    },
+    "url": "https://www.argaam.com/en/article/articledetail/id/1824796"
+   },
+   {
+    "r": "ask",
+    "en": [
+     "External auditor change",
+     "Three auditor names in two years; all opinions clean."
+    ],
+    "ar": [
+     "تغيير المراجع الخارجي",
+     "ثلاثة مسميات للمراجع خلال عامين، وكل الآراء نظيفة."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "From the review: Al-Kharashi (AGM Apr 2025), then Dr. Mohammed Al-Omari & Co (AGM Apr 2026).",
+     "ar": "من المراجعة: الخراشي (جمعية أبريل 2025) ثم د. محمد العمري وشركاه (جمعية أبريل 2026)."
+    }
+   },
+   {
+    "r": "none",
+    "en": [
+     "CMA, Nazaha, courts",
+     "No announced penalties."
+    ],
+    "ar": [
+     "هيئة السوق / نزاهة / المحاكم",
+     "لا عقوبات مُعلنة."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "From the review.",
+     "ar": "من المراجعة."
+    }
+   },
+   {
+    "r": "none",
+    "en": [
+     "Zakat",
+     "Final assessments up to 2023."
+    ],
+    "ar": [
+     "الزكاة",
+     "ربوط نهائية حتى 2023."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "From the review.",
+     "ar": "من المراجعة."
+    }
+   },
+   {
+    "r": "none",
+    "en": [
+     "Earnings manipulation indicators",
+     "Beneish M-score below the warning line, 2023–2025."
+    ],
+    "ar": [
+     "مؤشرات التلاعب بالأرباح",
+     "مؤشر بينيش دون خط التحذير في 2023–2025."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "From the review.",
+     "ar": "من المراجعة."
+    }
+   },
+   {
+    "r": "ask",
+    "en": [
+     "New plant project (ThyssenKrupp, 2015)",
+     "SAR 4.2bn to 4.7bn (+12%) and 39 months late."
+    ],
+    "ar": [
+     "مشروع المصنع الجديد (تيسنكروب 2015)",
+     "من 4.2 إلى 4.7 مليار ريال (+12%) وتأخر 39 شهراً."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "From the review.",
+     "ar": "من المراجعة."
+    }
+   },
+   {
+    "r": "low",
+    "en": [
+     "Statement quality",
+     "Minor typographical errors."
+    ],
+    "ar": [
+     "جودة القوائم",
+     "أخطاء تحريرية صغيرة."
+    ],
+    "chk": "src",
+    "cn": {
+     "en": "From the review.",
+     "ar": "من المراجعة."
+    }
+   }
+  ],
+  "contracts": [
+   {
+    "en": [
+     "New plant, Al-Halal North (2 lines, 20k t/day)",
+     "ThyssenKrupp Industrial Solutions (design, supply, build)",
+     "SAR 2.7bn for lines; 4.2bn total (Nov 2015)"
+    ],
+    "ar": [
+     "المصنع الجديد في الحلال الشمالي (خطان، 20 ألف طن/يوم)",
+     "تيسنكروب للحلول الصناعية (تصميم وتوريد وإنشاء)",
+     "2.7 مليار للخطوط؛ 4.2 مليار إجمالي (نوفمبر 2015)"
+    ]
+   },
+   {
+    "en": [
+     "Line 3 (relocated Line 7, upgraded to 12.5k t/day)",
+     "Sinoma Overseas Development (China)",
+     "SAR 830m (Nov 2022)"
+    ],
+    "ar": [
+     "الخط الثالث (السابع المنقول، رُفع إلى 12.5 ألف طن/يوم)",
+     "سينوما أوفرسيز للتطوير (الصين)",
+     "830 مليون ريال (نوفمبر 2022)"
+    ]
+   },
+   {
+    "en": [
+     "Power plant expansion",
+     "Wärtsilä",
+     "SAR 312m"
+    ],
+    "ar": [
+     "توسعة محطة الكهرباء",
+     "فارتسيلا",
+     "312 مليون ريال"
+    ]
+   },
+   {
+    "en": [
+     "Fuel supply for Line 3",
+     "Gas Arabian",
+     "SAR 68.1m"
+    ],
+    "ar": [
+     "توريد الوقود للخط الثالث",
+     "جاز العربية",
+     "68.1 مليون ريال"
+    ]
+   },
+   {
+    "en": [
+     "Financing",
+     "SNB 1,663m (2022); Alinma 800m (2024); SIDF 900m (2016, fully repaid by Sep 2026)",
+     "–"
+    ],
+    "ar": [
+     "التمويل",
+     "الأهلي السعودي 1,663 مليون (2022)؛ الإنماء 800 مليون (2024)؛ صندوق التنمية الصناعية 900 مليون (2016، سُدد بالكامل بحلول سبتمبر 2026)",
+     "–"
+    ]
+   }
+  ],
+  "contractNote": {
+   "en": "Points worth following: Sinoma's cost rose from SAR 830m to about 1.25bn (+51%), which the company attributes to extra scope (upgrading 10,000 to 12,500 t/day). No change-order schedule or award mechanism was published, and no delay penalties were disclosed. The company booked SAR 15.0m of contractor penalties as other income in 2023. Capital commitments rose from SAR 207m (Dec 2025) to 332m (Sep 2026), and guarantees from 88m to 198m, even though Line 3 is complete.",
+   "ar": "نقاط تستحق المتابعة: ارتفعت تكلفة سينوما من 830 مليون إلى نحو 1.25 مليار (+51%)، وتعزوها الشركة إلى نطاق إضافي (رفع الطاقة من 10,000 إلى 12,500 طن). لم يُنشر جدول أوامر التغيير ولا آلية الترسية ولا غرامات تأخير. سجلت الشركة في 2023 غرامات مقاولين بـ15.0 مليون كإيرادات أخرى. وارتفعت الالتزامات الرأسمالية من 207 ملايين (ديسمبر 2025) إلى 332 مليوناً (سبتمبر 2026)، والضمانات من 88 إلى 198 مليوناً، رغم اكتمال الخط الثالث."
+  },
+  "rpt": [
+   {
+    "en": [
+     "Cement Products Industry Co (33.3% associate)",
+     "CEO Jehad Al-Rasheed sits on its board",
+     "Cement bags (open contract)"
+    ],
+    "ar": [
+     "شركة منتجات صناعة الأسمنت (زميلة 33.3%)",
+     "الرئيس التنفيذي جهاد الرشيد عضو في مجلسها",
+     "أكياس التعبئة (عقد مفتوح)"
+    ],
+    "y25": 25174,
+    "y24": 25028
+   },
+   {
+    "en": [
+     "Arabian Shield Cooperative Insurance",
+     "Chaired by Yamama's chairman; vice chair is a member",
+     "Medical and property insurance (tendered)"
+    ],
+    "ar": [
+     "الدرع العربي للتأمين التعاوني",
+     "يرأسها رئيس مجلس اليمامة؛ ونائبه عضو فيها",
+     "تأمين طبي وممتلكات (بالمنافسة)"
+    ],
+    "y25": 18807,
+    "y24": 17381
+   },
+   {
+    "en": [
+     "Sahl Al-Madar Trading",
+     "Vice chair Al-Obeikan on its board",
+     "Logistics development"
+    ],
+    "ar": [
+     "سهل المدار التجارية",
+     "نائب الرئيس العبيكان عضو في مجلسها",
+     "تطوير خدمات لوجستية"
+    ],
+    "y25": 3874,
+    "y24": 5129
+   },
+   {
+    "en": [
+     "Zain KSA",
+     "Chaired by Yamama's chairman",
+     "Telecoms"
+    ],
+    "ar": [
+     "زين السعودية",
+     "يرأسها رئيس مجلس اليمامة",
+     "اتصالات"
+    ],
+    "y25": 597,
+    "y24": 1833
+   },
+   {
+    "en": [
+     "Yemen Saudi Cement (20% associate)",
+     "Chairman's family owns 16%",
+     "Guard costs (SAR 75m investment fully impaired)"
+    ],
+    "ar": [
+     "الشركة اليمنية السعودية للأسمنت (زميلة 20%)",
+     "عائلة رئيس المجلس تملك 16%",
+     "تكاليف حراسة (استثمار 75 مليون مخفّض بالكامل)"
+    ],
+    "y25": 376,
+    "y24": 57
+   },
+   {
+    "en": [
+     "Obeikan Digital Solutions",
+     "Vice chair",
+     "Services"
+    ],
+    "ar": [
+     "العبيكان للحلول الرقمية",
+     "نائب الرئيس",
+     "تطوير خدمات"
+    ],
+    "y25": null,
+    "y24": 748
+   }
+  ],
+  "questions": [
+   {
+    "en": [
+     "Line-3 cost path",
+     "Publish the path from SAR 830m to ~1.2bn then 1.25bn: each change order, its value, approval date and approver; whether the capacity upgrade was tendered; and any delay penalties claimed from Sinoma."
+    ],
+    "ar": [
+     "مسار تكلفة الخط الثالث",
+     "نرجو نشر المسار من 830 مليون إلى نحو مليار ثم 1.25 مليار: كل أمر تغيير بقيمته وتاريخ اعتماده والجهة المعتمدة، وهل طُرح رفع الطاقة في منافسة، وأي غرامات تأخير طولبت بها سينوما."
+    ]
+   },
+   {
+    "en": [
+     "June 2026 Tadawul filing",
+     "Why did it say 'no change in cost' and 'delay not applicable' when the line started about a year late and roughly 50% over cost?"
+    ],
+    "ar": [
+     "إعلان تداول في يونيو 2026",
+     "لماذا ذكر «لا تغيير في التكلفة» و«التأخير لا ينطبق» رغم بدء الخط بعد الموعد الأصلي بنحو سنة وبتكلفة أعلى بنحو 50%؟"
+    ]
+   },
+   {
+    "en": [
+     "Asset sales 2025–2026",
+     "Who bought the old-line accessories and gas turbines? How were they valued and sold (auction or tender)? Is any buyer linked to a board member? Why were they described as fully depreciated while SAR 22.9m of book value was derecognised?"
+    ],
+    "ar": [
+     "بيع الأصول 2025–2026",
+     "من اشترى ملحقات الخطوط القديمة والتوربينات الغازية؟ كيف قُيّمت وبيعت (مزاد أم منافسة)؟ هل لأي مشترٍ صلة بعضو مجلس؟ ولماذا وُصفت بأنها مستهلكة بالكامل بينما استُبعدت قيمة دفترية 22.9 مليون؟"
+    ]
+   },
+   {
+    "en": [
+     "Receivables and cash",
+     "What is the ageing of receivables and the customer concentration behind SAR 393m of overdue balances? Why is the credit-loss provision still SAR 20.2m? What caused operating cash flow to fall to SAR 97m in H1 2026?"
+    ],
+    "ar": [
+     "الذمم والنقد",
+     "ما أعمار الذمم وتركّز العملاء خلف 393 مليون ريال متأخرة؟ لماذا بقي مخصص الخسائر الائتمانية 20.2 مليون؟ وما سبب هبوط التدفق التشغيلي إلى 97 مليوناً في النصف الأول 2026؟"
+    ]
+   },
+   {
+    "en": [
+     "Audit committee independence",
+     "How does a committee chair who is CEO of the chairman's holding company meet the independence requirement in the governance regulations?"
+    ],
+    "ar": [
+     "استقلالية لجنة المراجعة",
+     "كيف يحقق رئيس لجنة هو الرئيس التنفيذي للشركة القابضة لرئيس المجلس متطلب الاستقلالية في لائحة الحوكمة؟"
+    ]
+   },
+   {
+    "en": [
+     "Auditor change",
+     "Why move from Al-Kharashi (signing as Professional Consultants for 2025) to Al-Omari after about two years? Were there disagreements?"
+    ],
+    "ar": [
+     "تغيير المراجع",
+     "لماذا الانتقال من الخراشي (الموقّع باسم الاستشاريون المهنيون لعام 2025) إلى العمري بعد نحو عامين؟ هل كانت هناك خلافات؟"
+    ]
+   },
+   {
+    "en": [
+     "Bag supply contract",
+     "The open-ended ~SAR 25m a year contract is with an associate whose board includes the CEO: how are prices benchmarked, and why was it not put to the AGM?"
+    ],
+    "ar": [
+     "عقد توريد الأكياس",
+     "العقد المفتوح بنحو 25 مليون سنوياً مع شركة زميلة يجلس الرئيس التنفيذي في مجلسها: كيف تُقارن أسعاره بالسوق، ولماذا لم يُعرض على الجمعية؟"
+    ]
+   },
+   {
+    "en": [
+     "Capitalised interest and restatements",
+     "How much financing cost was capitalised into Line 3 in 2023–2026 (SAR 15.5m in H1 2026 alone)? Why were 2021 and 2022 restated?"
+    ],
+    "ar": [
+     "رسملة الفوائد وإعادة العرض",
+     "كم من تكاليف التمويل رُسمل في الخط الثالث خلال 2023–2026 (15.5 مليون في النصف الأول 2026 وحده)؟ وما أسباب إعادة عرض 2021 و2022؟"
+    ]
+   },
+   {
+    "en": [
+     "Old plant land (4.71m m²)",
+     "Is there an independent valuation? What is the timeline? How will partners or buyers be chosen, and will parties related to board members be excluded?"
+    ],
+    "ar": [
+     "أرض المصنع القديم (4.71 مليون م²)",
+     "هل يوجد تقييم مستقل؟ ما الجدول الزمني؟ كيف سيُختار الشركاء أو المشترون؟ وهل ستُستبعد الأطراف المرتبطة بأعضاء المجلس؟"
+    ]
+   },
+   {
+    "en": [
+     "New commitments",
+     "Which projects explain SAR 332m of capital commitments and SAR 198m of guarantees at Sep 2026?"
+    ],
+    "ar": [
+     "الالتزامات الجديدة",
+     "ما المشاريع التي تفسر التزامات رأسمالية بـ332 مليوناً وضمانات واعتمادات بـ198 مليوناً في سبتمبر 2026؟"
+    ]
+   },
+   {
+    "en": [
+     "Clinker stock vs falling demand",
+     "With sector clinker stocks at 46.1 Mt and Yamama's own stock rising since Jan 2026, what is the production policy and the impairment test for clinker inventory?"
+    ],
+    "ar": [
+     "مخزون الكلنكر وسط تراجع الطلب",
+     "مع وصول مخزون القطاع إلى 46.1 مليون طن وزيادة مخزون اليمامة منذ يناير 2026: ما سياسة الإنتاج، وما اختبار انخفاض القيمة على مخزون الكلنكر؟"
+    ]
+   }
+  ]
+ },
+ "sector": {
+  "src": {
+   "en": "Company figures from Yamama's monthly statistics as published by Al Rajhi Capital (October 2026 sector update), as compiled in the forensic review.",
+   "ar": "أرقام الشركات من إحصاءات اليمامة الشهرية كما نشرتها الراجحي المالية (تحديث أكتوبر 2026)، كما جمعتها المراجعة الجنائية."
+  },
+  "intro": {
+   "en": "Domestic demand has been falling since mid-2026: deliveries were 4.683 Mt in October (-7.4%) and 4.709 Mt in November (-7.07%). Over the first ten months demand fell 3.2% to 43.07 Mt. Yamama meanwhile lifted its market share from 13.6% in H1 2025 to 16.3% by October 2026, the largest in the sector.",
+   "ar": "الطلب المحلي يتراجع منذ منتصف 2026: التسليمات 4.683 مليون طن في أكتوبر (-7.4%) و4.709 مليون طن في نوفمبر (-7.07%). وفي العشرة أشهر الأولى انخفض الطلب 3.2% إلى 43.07 مليون طن. في المقابل رفعت اليمامة حصتها السوقية من 13.6% في النصف الأول 2025 إلى 16.3% حتى أكتوبر 2026، وهي الأكبر في القطاع."
+  },
+  "firms": [
+   {
+    "en": "Yamama Cement",
+    "ar": "أسمنت اليمامة",
+    "oct": 861,
+    "octc": -1.0,
+    "ytd": 7210,
+    "ytdc": 2.4,
+    "sh": 16.3
+   },
+   {
+    "en": "Saudi Cement",
+    "ar": "أسمنت السعودية",
+    "oct": 576,
+    "octc": -27.5,
+    "ytd": 5884,
+    "ytdc": -1.5,
+    "sh": 13.3
+   },
+   {
+    "en": "Qassim Cement",
+    "ar": "أسمنت القصيم",
+    "oct": 463,
+    "octc": -21.5,
+    "ytd": 5014,
+    "ytdc": -10.3,
+    "sh": 11.3
+   },
+   {
+    "en": "Yanbu Cement",
+    "ar": "أسمنت ينبع",
+    "oct": 297,
+    "octc": -17.7,
+    "ytd": 3193,
+    "ytdc": -4.7,
+    "sh": 7.2
+   },
+   {
+    "en": "Southern Cement",
+    "ar": "أسمنت الجنوبية",
+    "oct": 337,
+    "octc": -8.4,
+    "ytd": 3019,
+    "ytdc": -9.7,
+    "sh": 6.8
+   },
+   {
+    "en": "Riyadh Cement",
+    "ar": "أسمنت الرياض",
+    "oct": 338,
+    "octc": 13.0,
+    "ytd": 2820,
+    "ytdc": 1.1,
+    "sh": 6.4
+   },
+   {
+    "en": "Arabian Cement",
+    "ar": "الأسمنت العربية",
+    "oct": 312,
+    "octc": -3.1,
+    "ytd": 2809,
+    "ytdc": -10.3,
+    "sh": 6.3
+   },
+   {
+    "en": "Najran Cement",
+    "ar": "أسمنت نجران",
+    "oct": 228,
+    "octc": -2.6,
+    "ytd": 2214,
+    "ytdc": 2.0,
+    "sh": 5.0
+   }
+  ],
+  "regions": [
+   {
+    "en": "Central",
+    "ar": "الوسطى",
+    "v": 15569,
+    "c": -4.1
+   },
+   {
+    "en": "Western",
+    "ar": "الغربية",
+    "v": 11545,
+    "c": -1.2
+   },
+   {
+    "en": "Eastern",
+    "ar": "الشرقية",
+    "v": 8570,
+    "c": 5.3
+   },
+   {
+    "en": "Southern",
+    "ar": "الجنوبية",
+    "v": 5233,
+    "c": -5.1
+   },
+   {
+    "en": "Northern",
+    "ar": "الشمالية",
+    "v": 3433,
+    "c": -20.6
+   }
+  ],
+  "regionTotal": {
+   "v": 44350,
+   "c": -3.4
+  },
+  "discrepancy": {
+   "en": "Sources disagree: Al Rajhi Capital shows Yamama's October 2026 sales down only 1.0%, while CapitalSA reported Yamama and Saudi Cement domestic sales down about 17%. The gap may be total versus domestic sales.",
+   "ar": "تباين المصادر: تقرير الراجحي المالية يذكر تراجع مبيعات اليمامة في أكتوبر 2026 بنسبة 1.0% فقط، بينما ذكرت CapitalSA تراجع مبيعات اليمامة والسعودية المحلية نحو 17%. قد يكون الفرق بين إجمالي المبيعات والمبيعات المحلية."
+  },
+  "themes": [
+   {
+    "en": [
+     "Prices",
+     "Average realised price SAR 145/t in Q3 2026 (-20% on Q2) on central-region price pressure, with limited recovery expected in Q4. Riyadh Cement: about SAR 150/t (+10% YoY, -15% QoQ).",
+     "Alinma Investment, Nov 2026"
+    ],
+    "ar": [
+     "الأسعار",
+     "متوسط السعر المحقق 145 ريالاً للطن في الربع الثالث 2026 (-20% عن الربع السابق) بسبب ضغط الأسعار في الوسطى، مع توقع تعافٍ محدود في الربع الرابع. أسمنت الرياض: نحو 150 ريالاً للطن (+10% سنوياً، -15% فصلياً).",
+     "الإنماء للاستثمار، نوفمبر 2026"
+    ]
+   },
+   {
+    "en": [
+     "Inventory",
+     "Record sector clinker stock of 46.1 Mt in Oct 2026, about 10 months of sales. Yamama about 8 months; Yamama and Yanbu had the largest rise since Jan 2026.",
+     "Argaam + Al Rajhi Capital"
+    ],
+    "ar": [
+     "المخزون",
+     "مخزون كلنكر قياسي للقطاع 46.1 مليون طن في أكتوبر 2026 (نحو 10 أشهر مبيعات). اليمامة نحو 8 أشهر، واليمامة وينبع سجلتا أكبر زيادة منذ يناير 2026.",
+     "أرقام + الراجحي المالية"
+    ]
+   },
+   {
+    "en": [
+     "Exports",
+     "10M 2026 cement exports 1.286 Mt (-8.7%) and clinker 1.136 Mt (-61%) on shipping and insurance costs through Hormuz and Yanbu port limits.",
+     "CemNet, 26 Nov 2026"
+    ],
+    "ar": [
+     "الصادرات",
+     "صادرات الأسمنت في 10 أشهر 2026: 1.286 مليون طن (-8.7%)، والكلنكر 1.136 مليون طن (-61%) بسبب تكاليف الشحن والتأمين عبر هرمز وقيود ميناء ينبع.",
+     "CemNet، 26 نوفمبر 2026"
+    ]
+   },
+   {
+    "en": [
+     "Sector profits",
+     "Listed cement companies earned SAR 1.38bn in 9M 2026 (-3%); Q3 SAR 283.09m (-6%).",
+     "Argaam, 15 Nov 2026"
+    ],
+    "ar": [
+     "أرباح القطاع",
+     "أرباح شركات الأسمنت المدرجة 1.38 مليار ريال في 9 أشهر 2026 (-3%)، والربع الثالث 283.09 مليون (-6%).",
+     "أرقام، 15 نوفمبر 2026"
+    ]
+   },
+   {
+    "en": [
+     "Giga-projects",
+     "PIF dropped The Line and Trojena from its 2026–2030 strategy in August, refocusing on fixed-date projects such as Expo 2030 (opens 1 Oct 2030, peak workforce 40–50k).",
+     "AGBI, 14 Oct 2026"
+    ],
+    "ar": [
+     "المشاريع العملاقة",
+     "أسقط صندوق الاستثمارات العامة «ذا لاين» و«تروجينا» من استراتيجية 2026–2030 في أغسطس، وتحول إلى مشاريع ذات مواعيد ثابتة مثل إكسبو 2030 (الافتتاح 1 أكتوبر 2030، ذروة العمالة 40–50 ألفاً).",
+     "AGBI، 14 أكتوبر 2026"
+    ]
+   },
+   {
+    "en": [
+     "2025 demand",
+     "Demand rose 11% to 55 Mt, the highest since 2016, led by construction in the central and eastern regions.",
+     "AGBI / EFG Hermes, 22 Jun 2026"
+    ],
+    "ar": [
+     "الطلب في 2025",
+     "ارتفع الطلب 11% إلى 55 مليون طن، الأعلى منذ 2016، بدعم البناء في الوسطى والشرقية.",
+     "AGBI / EFG Hermes، 22 يونيو 2026"
+    ]
+   }
+  ],
+  "capacity": [
+   {
+    "en": [
+     "Yamama Cement",
+     "Line 3, 12,500 t/day",
+     "Commercial from 1 Jul 2026; built by Sinoma"
+    ],
+    "ar": [
+     "أسمنت اليمامة",
+     "الخط الثالث 12,500 طن/يوم",
+     "تشغيل تجاري من 1 يوليو 2026؛ نفذته سينوما"
+    ]
+   },
+   {
+    "en": [
+     "Southern Cement",
+     "New production line",
+     "Partly handed over 21 Sep 2026 (Sinoma); full operation before end-2026"
+    ],
+    "ar": [
+     "أسمنت الجنوبية",
+     "خط إنتاج جديد",
+     "تسلّم جزئي في 21 سبتمبر 2026 (سينوما)؛ التشغيل الكامل قبل نهاية 2026"
+    ]
+   },
+   {
+    "en": [
+     "Qassim Cement",
+     "Line 4, 10,000 t/day",
+     "SAR 400m SIDF financing (13 Aug 2026); replaces existing lines"
+    ],
+    "ar": [
+     "أسمنت القصيم",
+     "الخط الرابع 10,000 طن/يوم",
+     "تمويل 400 مليون من صندوق التنمية الصناعية (13 أغسطس 2026)؛ يحل محل خطوط قائمة"
+    ]
+   }
+  ]
+ }
+}
