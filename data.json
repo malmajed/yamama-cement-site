@@ -1402,6 +1402,16 @@
     "en": "Per share at that value",
     "ar": "للسهم عند تلك القيمة",
     "v": "~SAR 34.9"
+   },
+   {
+    "en": "Ground elevation on the site",
+    "ar": "ارتفاع الأرض في الموقع",
+    "v": "~560–620 m"
+   },
+   {
+    "en": "Old quarry pit: floor / depth",
+    "ar": "حفرة المحجر: القاع / العمق",
+    "v": "~526 m / ~70 m"
    }
   ],
   "obs": [
