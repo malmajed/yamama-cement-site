@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "priceThrough": "2026-12-10",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1487,5 +1487,231 @@
    "en": "Images: Copernicus Sentinel-2 true colour at 10 m per pixel, read from the public AWS archive. Each day the site checks for new passes (about every 2–5 days), skips cloudy ones, and compares the newest clear image with the previous one. The change index is the share of pixels inside the outline that changed clearly; normal variation is about 1–6%, and above 10% is flagged for a closer look. The outline is approximate (about 6.2 km²) and drawn from imagery: the deed boundary is not public.",
    "ar": "الصور: Copernicus Sentinel-2 بالألوان الطبيعية بدقة 10 أمتار للبكسل، من الأرشيف العام على AWS. يفحص الموقع يومياً وجود مرور جديد (كل 2–5 أيام تقريباً)، ويتجاهل الصور الغائمة، ويقارن أحدث صورة صافية بالسابقة. مؤشر التغير هو نسبة البكسلات داخل الحدود التي تغيرت بوضوح؛ التباين الطبيعي نحو 1–6%، وما فوق 10% يُعلَّم للمراجعة. الحدود تقريبية (نحو 6.2 كم²) ومرسومة من الصور، فحدود الصك غير منشورة."
   }
- }
+ },
+ "reports": [
+  {
+   "d": "2026-12-13",
+   "slot": "am",
+   "by": "Mohammed",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الأحد 13 ديسمبر 2026",
+    "en": "Pre-open report: Sunday 13 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة الخميس 10 ديسمبر",
+      "en": "Thursday 10 December session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 19.08 ريال بارتفاع 0.01 (+0.05%)، وتراوحت الجلسة بين 18.96 و19.18.",
+       "en": "Closed at SAR 19.08, up 0.01 (+0.05%). Day range 18.96 to 19.18.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 368,012 سهمًا بقيمة 7.01 مليون ريال في 820 صفقة، أعلى بنحو 11% من متوسط الجلسات العشر السابقة (نحو 332 ألف سهم، محسوب من بيانات StockAnalysis).",
+       "en": "Volume 368,012 shares worth SAR 7.01m in 820 trades, about 11% above the previous 10-session average of ~332k shares (calculated from StockAnalysis data).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        },
+        {
+         "t": "Saudi Exchange",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/hidden/company-profile-main/?companySymbol=3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "خلال الأسبوع نزل السهم من 19.49 إلى 19.08 (−2.1%)، ومنذ بداية السنة نحو −19% (افتتح السنة عند 23.64). أدنى سعر في 52 أسبوعًا 18.25 في 26 أكتوبر.",
+       "en": "Down from 19.49 to 19.08 on the week (−2.1%) and about −19% year to date (opened the year at 23.64). 52-week low 18.25 on 26 October.",
+       "src": [
+        {
+         "t": "Saudi Exchange",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/hidden/company-profile-main/?companySymbol=3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "أغلق تاسي عند 10,145.93 (+0.18%).",
+       "en": "TASI closed at 10,145.93 (+0.18%).",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "لا يوجد مؤشر مستقل للأسمنت، وأغلق قطاع المواد الأساسية عند 4,631.53 (+0.86%).",
+       "en": "There is no separate cement index. The Materials sector closed at 4,631.53 (+0.86%).",
+       "src": [
+        {
+         "t": "Argaam",
+         "u": "https://www.argaam.com/ar"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد منذ الخميس. آخر إعلان مالي كان نتائج الربع الثالث في 20 أكتوبر.",
+       "en": "Nothing new since Thursday. The last financial announcement was Q3 results on 20 October.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "مبيعات نوفمبر: ارتفعت مبيعات اليمامة المحلية 8.16% إلى 888 ألف طن من 821 ألفًا قبل سنة، وهي من أربع شركات فقط زادت مبيعاتها، بينما تراجعت مبيعات القطاع 7.56% والتصدير 24.8%. أي أن اليمامة تكسب حصة سوقية رغم ضعف السوق.",
+       "en": "November sales: Yamama's domestic sales rose 8.16% to 888k tonnes from 821k a year earlier, one of only four producers to grow, while sector sales fell 7.56% and exports fell 24.8%. Yamama is gaining market share in a weak market.",
+       "src": [
+        {
+         "t": "Argaam",
+         "u": "https://www.argaam.com/ar"
+        },
+        {
+         "t": "Yamama Cement",
+         "u": "https://yamamacement.com/"
+        }
+       ]
+      },
+      {
+       "k": "analyst",
+       "ar": "خفّضت EFG-Hermes سعرها المستهدف من 36.80 إلى 29.80 ريال، وأبقت توصية الشراء.",
+       "en": "EFG-Hermes cut its target price from SAR 36.80 to 29.80 and kept its Buy rating.",
+       "src": [
+        {
+         "t": "Webull / MT Newswires",
+         "u": ""
+        }
+       ]
+      },
+      {
+       "k": "analyst",
+       "ar": "متوسط السعر المستهدف لدى 6 محللين 29.54 ريال.",
+       "en": "Average target price of 6 analysts: SAR 29.54.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/"
+        }
+       ]
+      },
+      {
+       "k": "unverified",
+       "ar": "أعلن إعلام الحوثي أن غارات أصابت مصنع أسمنت باجل في الحديدة، ثم نشرت حسابات مجهولة على X كلامًا تحريضيًا يعتبر مصانع الأسمنت السعودية، ومنها اليمامة، أهدافًا. لا يوجد أي تهديد رسمي ولا أي حادثة تخص اليمامة.",
+       "en": "Houthi media said strikes hit the Bajil cement plant in Hodeidah. Anonymous X accounts then called Saudi cement plants, including Yamama, \"targets\". No official threat and no incident involving Yamama was found.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "سياق خارجي لافتتاح اليوم",
+      "en": "Outside context for today's open"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "هبط برنت 6% يوم الجمعة إلى 84.77 دولار، أدنى مستوى منذ أغسطس، بعد آمال التهدئة في حرب إيران.",
+       "en": "Brent fell 6% on Friday to $84.77, its lowest since August, on hopes of de-escalation in the Iran war.",
+       "src": [
+        {
+         "t": "CNBC",
+         "u": ""
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "نزل داو جونز 0.31% يوم الجمعة، وارتفع مؤشر دبي 0.58% في 11 ديسمبر.",
+       "en": "The Dow fell 0.31% on Friday; the Dubai index rose 0.58% on 11 December.",
+       "src": [
+        {
+         "t": "Argaam",
+         "u": "https://www.argaam.com/ar"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "أثر هبوط النفط على تاسي في الافتتاح.",
+       "en": "How the oil drop hits TASI at the open.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "هل يتماسك السهم فوق قاع الخميس 18.96، ثم فوق قاع السنة 18.25.",
+       "en": "Whether the stock holds above Thursday's low of 18.96, then the year low of 18.25.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "هل تستمر كمية التداول فوق المتوسط.",
+       "en": "Whether volume stays above average.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "أي إفصاح عن التوزيعات أو أرض المصنع القديم.",
+       "en": "Any disclosure on dividends or the old plant land.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -91,6 +91,13 @@ td.n,th.n{text-align:end;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .tl div::before{content:"";position:absolute;inset-inline-start:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--ver)}
 .tl b{font:800 26px/1 "Sofia Sans Condensed",sans-serif;display:block;margin-bottom:4px}
 .card{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.rsel{display:inline-flex;gap:8px;align-items:center;margin:4px 0 14px;font-weight:600}.rsel select{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:inherit}
+.rep h3{margin:0 0 4px}.rep .by{color:var(--mut,#777);font-size:13px;margin-bottom:12px}
+.rep section{display:block!important;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;background:var(--bg)}
+.rep h4{margin:0 0 8px;font-size:16px}.rep ul{margin:0;padding:0;list-style:none}.rep li{padding:7px 0;border-top:1px dashed var(--line);line-height:1.7}.rep li:first-child{border-top:0}
+.rk{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:9px;color:#fff;margin-inline-end:6px;vertical-align:1px}
+.rk.fact{background:#2e7d32}.rk.analyst{background:#1565c0}.rk.opinion{background:#8e44ad}.rk.unverified{background:#c62828}
+.rep .src{font-size:13px;margin-inline-start:6px}
 .sat{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:1;direction:ltr}
 .sat img{width:100%;height:100%;display:block;object-fit:cover}
 .sat svg{position:absolute;inset:0;width:100%;height:100%}
@@ -126,6 +133,7 @@ footer a{color:#fff}
       <button id="mbtn" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="mcur"></span><svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
       <nav id="nav" aria-label="Pages" hidden>
       <a href="#overview"><span lang="en">Overview</span><span lang="ar">نظرة عامة</span></a>
+      <a href="#report"><span lang="en">Daily report</span><span lang="ar">التقرير اليومي</span></a>
       <a href="#news"><span lang="en">News</span><span lang="ar">الأخبار</span></a>
       <a href="#financials"><span lang="en">Financials</span><span lang="ar">القوائم المالية</span></a>
       <a href="#technical"><span lang="en">Technical analysis</span><span lang="ar">التحليل الفني</span></a>
@@ -223,6 +231,15 @@ footer a{color:#fff}
 </section>
 
 <!-- NEWS -->
+<section data-page="report">
+  <div class="band"><div class="wrap">
+    <h2><span lang="en">Daily market report</span><span lang="ar">التقرير اليومي للسهم</span></h2>
+    <p class="note"><span lang="en">Twice a day: before the open (9 AM) and after the close (4 PM), Riyadh time. Each line is marked as fact, analyst view, opinion or unverified, with its source. Not investment advice.</span><span lang="ar">مرتين يوميًا: قبل الافتتاح (9 صباحًا) وبعد الإغلاق (4 عصرًا) بتوقيت الرياض. كل سطر مصنّف: حقيقة أو رأي محلل أو رأي أو غير موثق، مع مصدره. ليس توصية استثمارية.</span></p>
+    <label class="rsel"><span lang="en">Report</span><span lang="ar">التقرير</span> <select id="repsel"></select></label>
+    <div id="repbody"></div>
+  </div></div>
+</section>
+
 <section data-page="news">
   <div class="band"><div class="wrap">
     <h2><span lang="en">News and disclosures</span><span lang="ar">الأخبار والإفصاحات</span></h2>
@@ -452,7 +469,7 @@ let lang='ar';
 try{lang=localStorage.getItem('ym-lang')||'ar'}catch(e){}
 const setLang=l=>{lang=l;root.dataset.l=l;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('ym-lang',l)}catch(e){}};
 setLang(lang);
-$('#lang').addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
+$('#lang').addEventListener('click',()=>{setLang(lang==='ar'?'en':'ar');if(D)reportPage()});
 
 /* routing */
 const pages=[...document.querySelectorAll('section[data-page]')].map(s=>s.dataset.page);
@@ -546,8 +563,18 @@ function overview(){
   $('#est').innerHTML=`<thead><tr><th>${L('Year','السنة')}</th><th class="n">${L('Revenue','الإيرادات')}</th><th class="n">${L('Net profit','صافي الربح')}</th><th class="n">${L('Net debt','صافي الدين')}</th></tr></thead><tbody>`+E.rows.map(r=>`<tr><td>${esc(r.y)}</td><td class="n">${esc(nf(r.rev,0))}</td><td class="n">${esc(nf(r.ni,0))}</td><td class="n">${esc(nf(r.netDebt,0))}</td></tr>`).join('')+'</tbody>';
   $('#estsrc').innerHTML=L('SAR m. ','مليون ريال. ')+`<a href="${esc(E.url)}">${esc(E.source)}</a>, ${dateL(E.asOf)}`;
   newsList('#news3',D.news.slice(0,3));newsList('#newsall',D.news);
+  reportPage();$('#repsel').onchange=reportPage;
 }
 function spark(){const yr=P.slice(-252);lineChart($('#spark'),[{v:yr.map(r=>r.c),c:'var(--ver)',w:2}],{area:true,xlab:yr.map(r=>r.d)})}
+const RK={fact:['Fact','حقيقة'],analyst:['Analyst view','رأي محلل'],opinion:['Opinion','رأي'],unverified:['Unverified','غير موثق']};
+function reportPage(){
+  const R=D.reports||[];const sel=$('#repsel');if(!R.length){$('#repbody').innerHTML='';return}
+  const lab=r=>dateL(r.d)+' · '+(r.slot==='am'?(lang==='ar'?'قبل الافتتاح':'Pre-open'):(lang==='ar'?'بعد الإغلاق':'After close'));
+  const v=sel.value||'0';sel.innerHTML=R.map((r,i)=>`<option value="${i}">${esc(lab(r))}</option>`).join('');sel.value=R[+v]?v:'0';
+  const r=R[+sel.value];
+  $('#repbody').innerHTML=`<div class="rep"><h3>${L(r.title.en,r.title.ar)}</h3><div class="by">${r.by==='auto'?L('Compiled automatically from the sources linked','أُعد آليًا من المصادر المرفقة'):L('Prepared by '+r.by,'إعداد '+r.by)}</div>`+
+   r.sections.map(x=>`<section><h4>${L(x.h.en,x.h.ar)}</h4><ul>${x.items.map(i=>`<li><span class="rk ${esc(i.k)}">${L(...(RK[i.k]||[i.k,i.k]))}</span>${L(i.en,i.ar)}${(i.src||[]).map(s=>s.u?` <a class="src" href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`:` <span class="src">${esc(s.t)}</span>`).join('')}</li>`).join('')}</ul></section>`).join('')+'</div>';
+}
 function newsList(sel,items){$(sel).innerHTML=items.map(n=>`<li><time>${dateL(n.d)}</time><div>${L(n.en,n.ar)} <a class="src" href="${esc(n.url)}">${esc(n.src)}</a></div></li>`).join('')}
 
 /* financials */
