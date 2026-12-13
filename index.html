@@ -569,7 +569,7 @@ function spark(){const yr=P.slice(-252);lineChart($('#spark'),[{v:yr.map(r=>r.c)
 const RK={fact:['Fact','حقيقة'],analyst:['Analyst view','رأي محلل'],opinion:['Opinion','رأي'],unverified:['Unverified','غير موثق']};
 function reportPage(){
   const R=D.reports||[];const sel=$('#repsel');if(!R.length){$('#repbody').innerHTML='';return}
-  const lab=r=>dateL(r.d)+' · '+(r.slot==='am'?(lang==='ar'?'قبل الافتتاح':'Pre-open'):(lang==='ar'?'بعد الإغلاق':'After close'));
+  const lab=r=>r.d+' · '+(r.slot==='am'?(lang==='ar'?'قبل الافتتاح':'Pre-open'):(lang==='ar'?'بعد الإغلاق':'After close'));
   const v=sel.value||'0';sel.innerHTML=R.map((r,i)=>`<option value="${i}">${esc(lab(r))}</option>`).join('');sel.value=R[+v]?v:'0';
   const r=R[+sel.value];
   $('#repbody').innerHTML=`<div class="rep"><h3>${L(r.title.en,r.title.ar)}</h3><div class="by">${r.by==='auto'?L('Compiled automatically from the sources linked','أُعد آليًا من المصادر المرفقة'):L('Prepared by '+r.by,'إعداد '+r.by)}</div>`+
