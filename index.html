@@ -671,13 +671,13 @@ function lmap(){
     const lbl=LF.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:19});
     const osm=LF.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'});
     const last=LJ.log.length?LJ.log[LJ.log.length-1].date:'';
-    const s2=LF.imageOverlay('land/latest.jpg',BB,{attribution:'Copernicus Sentinel-2'});
-    const s19=LF.imageOverlay('land/2019.jpg',BB,{attribution:'Copernicus Sentinel-2'});
+    const s2=LF.imageOverlay('land/latest.jpg'+IV(),BB,{attribution:'Copernicus Sentinel-2'});
+    const s19=LF.imageOverlay('land/2019.jpg'+IV(),BB,{attribution:'Copernicus Sentinel-2'});
     const RB=[[24.590417,46.769306],[24.635694,46.81875]];
     const relief=LF.imageOverlay('land/relief.jpg',RB,{opacity:.8,attribution:'Copernicus DEM GLO-30'});
     const cont=LF.layerGroup();let DEM=null;
-    fetch('land/contours.geojson').then(r=>r.json()).then(g=>{LF.geoJSON(g,{style:f=>({color:f.properties.m%25?'#5a3a1a':'#1c1f23',weight:f.properties.m%25?1:2.2,opacity:.85}),onEachFeature:(f,l)=>l.bindTooltip(f.properties.m+' m',{sticky:true})}).addTo(cont)}).catch(()=>{});
-    fetch('land/dem.json').then(r=>r.json()).then(j=>DEM=j).catch(()=>{});
+    fetch('land/contours.geojson',NC).then(r=>r.json()).then(g=>{LF.geoJSON(g,{style:f=>({color:f.properties.m%25?'#5a3a1a':'#1c1f23',weight:f.properties.m%25?1:2.2,opacity:.85}),onEachFeature:(f,l)=>l.bindTooltip(f.properties.m+' m',{sticky:true})}).addTo(cont)}).catch(()=>{});
+    fetch('land/dem.json',NC).then(r=>r.json()).then(j=>DEM=j).catch(()=>{});
     MAP.on('click',e=>{if(!DEM)return;const [S,W,N,E]=DEM.b,{lat,lng}=e.latlng;if(lat<S||lat>N||lng<W||lng>E)return;const r=Math.min(DEM.h-1,Math.floor((N-lat)/(N-S)*DEM.h)),c=Math.min(DEM.w-1,Math.floor((lng-W)/(E-W)*DEM.w));LF.popup().setLatLng(e.latlng).setContent((lang==='ar'?'الارتفاع نحو ':'Elevation about ')+DEM.d[r*DEM.w+c]+(lang==='ar'?' م فوق سطح البحر':' m above sea level')).openOn(MAP)});
     const poly=LF.polygon(LJ.poly,{color:'#ff4a1c',weight:3,dashArray:'10 6',fillOpacity:.08}).addTo(MAP);
     const lab=LF.layerGroup(D.land.labels.slice(0,3).map(l=>LF.circleMarker([BB[1][0]-(BB[1][0]-BB[0][0])*l.y,BB[0][1]+(BB[1][1]-BB[0][1])*l.x],{radius:5,color:'#fff',fillColor:'#ff4a1c',fillOpacity:1,weight:2}).bindTooltip(lang==='ar'?l.ar:l.en,{permanent:true,direction:'top'}))).addTo(MAP);
@@ -697,7 +697,7 @@ function landPage(){
   $('#landfacts').innerHTML=G.facts.map(f=>`<div class="fact"><small>${L(f.en,f.ar)}</small><strong><bdi dir="ltr">${esc(f.v)}</bdi></strong></div>`).join('');
   $('#landobs').innerHTML=G.obs.map(o=>`<div><b dir="ltr" style="text-align:start">${esc(o.y)}</b>${L(o.en,o.ar)}</div>`).join('');
   const last=J.log.length?J.log[J.log.length-1]:null;
-  const opts=[...(J.history||[]).filter(h=>!last||String(h.year)!==last.date.slice(0,4)).map(h=>({k:String(h.year),f:'land/'+h.year+'.jpg',d:h.date.slice(0,4)+'-'+h.date.slice(4,6)+'-'+h.date.slice(6)})),...(last?[{k:'latest',f:'land/latest.jpg',d:last.date}]:[])];
+  const opts=[...(J.history||[]).filter(h=>!last||String(h.year)!==last.date.slice(0,4)).map(h=>({k:String(h.year),f:'land/'+h.year+'.jpg'+IV(),d:h.date.slice(0,4)+'-'+h.date.slice(4,6)+'-'+h.date.slice(6)})),...(last?[{k:'latest',f:'land/latest.jpg'+IV(),d:last.date}]:[])];
   const pts=(J.polyPx||[]).map(([x,y])=>(x*1000).toFixed(0)+','+(y*1000).toFixed(0)).join(' ');
   $('#satsvg').innerHTML=`<polygon points="${pts}" fill="rgba(255,74,28,.12)" stroke="#ff4a1c" stroke-width="4" stroke-dasharray="14 8"/>`+G.labels.map(l=>`<text x="${l.x*1000}" y="${l.y*1000}" text-anchor="middle"><tspan lang="en">${esc(l.en)}</tspan></text><text x="${l.x*1000}" y="${l.y*1000+0}" text-anchor="middle" class="ar"><tspan lang="ar">${esc(l.ar)}</tspan></text>`).join('');
   const show=o=>{$('#satimg').src=o.f;$('#satcap').innerHTML=L(`Sentinel-2, ${o.d}. Dashed line: approximate outline of the site. About 5 × 5 km, north up.`,`Sentinel-2، ${o.d}. الخط المتقطع: حدود تقريبية للموقع. نحو 5 × 5 كم، الشمال للأعلى.`);document.querySelectorAll('#yrs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===o.k))};
@@ -712,8 +712,9 @@ function landPage(){
 }
 document.querySelectorAll('#rng button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#rng button').forEach(x=>x.setAttribute('aria-pressed',x===b));range=+b.dataset.r;drawTA()}));
 
-fetch('land.json').then(r=>r.json()).then(j=>{LJ=j;if(D)landPage()}).catch(()=>{});
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('prices.csv').then(r=>r.text())]).then(([d,csv])=>{
+const NC={cache:'no-cache'},IV=()=>'?v='+encodeURIComponent((LJ&&LJ.checked)||'');
+fetch('land.json',NC).then(r=>r.json()).then(j=>{LJ=j;if(D)landPage()}).catch(()=>{});
+Promise.all([fetch('data.json',NC).then(r=>r.json()),fetch('prices.csv',NC).then(r=>r.text())]).then(([d,csv])=>{
   D=d;
   P=csv.trim().split('\n').slice(1).map(l=>{const [dt,o,h,lw,c,a,v]=l.split(',');return {d:dt,o:+o,h:+h,l:+lw,c:+c,a:+a||+c,v:+v}}).filter(r=>r.c>0).sort((x,y)=>x.d<y.d?-1:1);
   computeTA();overview();financials();taTable();rest();if(LJ)landPage();route();
