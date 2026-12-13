@@ -41,6 +41,7 @@ button{font:inherit;cursor:pointer}
 .hero{background:var(--hero);color:#f2f1ee;padding-block:clamp(24px,4vw,48px)}
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(16px,3vw,40px);align-items:center}
 .hero .sub{color:#b9bcc1;font-size:17px}
+.hero .upd{color:#b9bcc1;font-size:14px;margin-top:16px;line-height:1.8}.hero .upd a{color:#f5c46a}
 .price{font:800 clamp(52px,8vw,84px)/1 "Sofia Sans Condensed",sans-serif;margin:.2em 0 0;direction:ltr;unicode-bidi:isolate}
 .chg{font-size:18px;font-weight:600}
 .kf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px;margin-top:20px}
@@ -157,6 +158,7 @@ footer a{color:#fff}
       <div class="price" id="px">–</div>
       <div class="chg" id="pxchg"></div>
       <div class="kf" id="kf"></div>
+      <p class="upd" id="upd"></p>
     </div>
     <div class="art" aria-hidden="true">
       <svg viewBox="0 0 600 340" role="img">
@@ -529,7 +531,7 @@ function overview(){
   const c=P.map(r=>r.c),last=P[P.length-1],prev=P[P.length-2];
   const ch=(last.c/prev.c-1)*100;
   const y0=[...P].reverse().find(r=>r.d.slice(0,4)<last.d.slice(0,4));
-  const ytd=y0?(last.a/y0.a-1)*100:null;
+  const ytd=y0?(last.c/y0.c-1)*100:null;  // price change vs previous year-end close
   const yr=P.slice(-252),hi=Math.max(...yr.map(r=>r.h)),lo=Math.min(...yr.map(r=>r.l));
   const ttm=D.annual.rows.find(r=>r.p==='TTM'),fy=D.annual.rows.find(r=>r.p==='2025');
   const mcap=last.c*D.meta.shares/1000;
@@ -545,6 +547,10 @@ function overview(){
     [L('TTM net profit','ربح آخر 12 شهراً'),esc('SAR '+nf(ttm.ni,0)+'m')]
   ];
   $('#kf').innerHTML=k.map(([a,b])=>`<div><small>${a}</small><strong>${b}</strong></div>`).join('');
+  {const R=(D.reports||[])[0],N=(D.news||[])[0],u=fmtDate(D.meta.updated);
+   $('#upd').innerHTML=L('Site updated '+u.en,'آخر تحديث للموقع '+u.ar)+
+    (R?' · <a href="#report">'+L('Latest report: '+R.title.en,'أحدث تقرير: '+R.title.ar)+'</a>':'')+
+    (N?'<br>'+L('Latest news ('+fmtDate(N.d).en+'): ','آخر خبر ('+fmtDate(N.d).ar+'): ')+'<a href="#news">'+L(N.en,N.ar)+'</a>':'');}
   const ng=(ttm.ni/fy.ni-1)*100;
   $('#finding').innerHTML=ytd<0&&ng>0?L(`Profit is growing (trailing net profit ${pct(ng,0)} on 2025) while the share price is ${pct(ytd,0)} this year.`,`الأرباح في نمو (ربح آخر 12 شهراً ${pct(ng,0)} مقارنة بـ2025) بينما السهم ${pct(ytd,0)} منذ بداية العام.`):L(`Trailing net profit ${pct(ng,0)} on 2025; share price ${pct(ytd,0)} this year.`,`ربح آخر 12 شهراً ${pct(ng,0)} مقارنة بـ2025، والسهم ${pct(ytd,0)} منذ بداية العام.`);
   const C=D.company;
