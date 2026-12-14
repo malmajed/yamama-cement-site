@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-14",
-  "priceThrough": "2026-12-13",
+  "priceThrough": "2026-12-14",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1489,6 +1489,192 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-14",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الاثنين 14 ديسمبر 2026",
+    "en": "After-close report: Monday 14 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 18.36 ريال بانخفاض 0.42 (−2.24%)، وتراوحت الجلسة بين 18.28 و18.78.",
+       "en": "Closed at SAR 18.36, down 0.42 (−2.24%). Day range 18.28 to 18.78.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        },
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 712,869 سهمًا بقيمة 13.15 مليون ريال في 1,604 صفقات، أي نحو 2.4 ضعف متوسط الجلسات العشر السابقة (نحو 294 ألف سهم، محسوب من بيانات StockAnalysis).",
+       "en": "Volume 712,869 shares worth SAR 13.15m in 1,604 trades, about 2.4 times the previous 10-session average (~294k shares, calculated from StockAnalysis data).",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "أدنى إغلاق في 52 أسبوعًا (السابق 18.46 في 2026-11-26). أدنى سعر اليوم 18.28، فوق قاع 52 أسبوعًا 18.25 (26 أكتوبر) بثلاث هللات فقط.",
+       "en": "Lowest close in 52 weeks (previous 18.46 on 2026-11-26). Today's low of 18.28 is just 3 halalas above the 52-week low of 18.25 (26 October).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        },
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "خلال يومي الأسبوع: من 19.08 إلى 18.36 (−3.8%). منذ بداية السنة −21.3% مقارنة بإغلاق 2025 عند 23.32.",
+       "en": "Week so far: 19.08 to 18.36 (−3.8%). Year to date −21.3% against the 2025 close of 23.32.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تراجع تاسي 1.16% إلى 9,992.91 نقطة، دون مستوى 10 آلاف.",
+       "en": "TASI fell 1.16% to 9,992.91, below the 10,000 mark.",
+       "src": [
+        {
+         "t": "Mubasher (TASI)",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تصحيح: نطاق جلسة الأحد كان 18.70–19.00 بافتتاح 19.00 (اكتمل من StockAnalysis).",
+       "en": "Correction: Sunday's range was 18.70–19.00 with an open of 19.00 (completed from StockAnalysis).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة اليوم.",
+       "en": "No new disclosures today.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة اليوم، ولا تقارير جديدة من بيوت الخبرة على صفحة السهم في مباشر.",
+       "en": "No new Yamama news today and no new broker reports on Mubasher's stock page.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "النزول جاء مع هبوط عام في السوق (تاسي −1.16%)، لكن ارتفاع الكمية إلى 2.4 ضعف المتوسط يعني أن البيع اليوم أقوى من أمس.",
+       "en": "The drop came with a broad market fall (TASI −1.16%), but volume at 2.4 times average means today's selling was heavier than yesterday's.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد. لا توجد صورة قمر صناعي جديدة صافية لأرض المصنع القديم منذ 12 ديسمبر.",
+       "en": "Nothing new. No new clear satellite image of the old plant land since 12 December.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة غدًا",
+      "en": "What to watch tomorrow"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "قاع السنة 18.25: الإغلاق دونه يعني مستوى جديدًا هو الأدنى في 52 أسبوعًا.",
+       "en": "The 18.25 year low: a close below it would be a new 52-week low.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "هل تبقى الكمية مرتفعة، فاستمرارها مع النزول يعني ضغط بيع مستمر.",
+       "en": "Whether volume stays high; heavy volume on further falls would mean continued selling pressure.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "اتجاه تاسي بعد كسر 10 آلاف نقطة.",
+       "en": "TASI's direction after breaking 10,000.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-14",
    "slot": "am",
