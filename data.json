@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "priceThrough": "2026-12-14",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1489,6 +1489,156 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-15",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الثلاثاء 15 ديسمبر 2026",
+    "en": "Pre-open report: Tuesday 15 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة الاثنين 14 ديسمبر",
+      "en": "Monday 14 December session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 18.36 ريال بانخفاض 0.42 (−2.24%)، وتراوحت الجلسة بين 18.28 و18.78. هذا أدنى إغلاق في 52 أسبوعًا (السابق 18.46 في 26 نوفمبر).",
+       "en": "Closed at SAR 18.36, down 0.42 (−2.24%), range 18.28 to 18.78. Lowest close in 52 weeks (previous 18.46 on 26 November).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 712,869 سهمًا بقيمة 13.15 مليون ريال في 1,604 صفقات، نحو 2.4 ضعف متوسط الجلسات العشر السابقة.",
+       "en": "Volume 712,869 shares worth SAR 13.15m in 1,604 trades, about 2.4 times the previous 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −3.8% (من 19.08)، ومنذ بداية السنة −21.3% مقارنة بإغلاق 2025 عند 23.32. قاع 52 أسبوعًا 18.25 (26 أكتوبر).",
+       "en": "Week to date −3.8% (from 19.08); year to date −21.3% against the 2025 close of 23.32. 52-week low 18.25 (26 October).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تراجع تاسي 1.16% إلى 9,992.91 نقطة.",
+       "en": "TASI fell 1.16% to 9,992.91.",
+       "src": [
+        {
+         "t": "Mubasher (TASI)",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد. آخر إعلان مالي كان نتائج الربع الثالث في 20 أكتوبر.",
+       "en": "Nothing new. The last financial announcement was Q3 results on 20 October.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة منذ تقرير الأمس، وآخر خبر في صفحة السهم على مباشر عن مبيعات القطاع لـ11 شهرًا.",
+       "en": "No new Yamama news since yesterday's report; the latest item on Mubasher's stock page covers sector sales for 11 months.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "قاع السنة 18.25 على بعد 0.6% فقط: الإغلاق دونه قاع جديد في 52 أسبوعًا.",
+       "en": "The 18.25 year low is only 0.6% away; a close below it would be a new 52-week low.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "هل تهدأ الكمية بعد جلسة أمس المرتفعة، أم يستمر البيع.",
+       "en": "Whether volume calms after yesterday's heavy session, or selling continues.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "اتجاه تاسي بعد إغلاقه دون 10 آلاف نقطة.",
+       "en": "TASI's direction after closing below 10,000.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-14",
    "slot": "pm",
