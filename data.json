@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "priceThrough": "2026-12-15",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1489,6 +1489,162 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-16",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الأربعاء 16 ديسمبر 2026",
+    "en": "Pre-open report: Wednesday 16 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة الثلاثاء 15 ديسمبر",
+      "en": "Tuesday 15 December session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 18.39 ريال بارتفاع 0.03 (+0.16%)، وتراوحت الجلسة بين 18.33 و18.52.",
+       "en": "Closed at SAR 18.39, up 0.03 (+0.16%), range 18.33 to 18.52.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 174,709 سهمًا بقيمة 3.22 مليون ريال في 628 صفقة، أقل بنحو 34% من متوسط الجلسات العشر السابقة.",
+       "en": "Volume 174,709 shares worth SAR 3.22m in 628 trades, about 34% below the previous 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −3.6% (من 19.08)، ومنذ بداية السنة −21.1%. قاع 52 أسبوعًا 18.25.",
+       "en": "Week to date −3.6% (from 19.08); year to date −21.1%. 52-week low 18.25.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تراجع تاسي 0.86% إلى 9,906.55 نقطة، بينما ارتفع سهم اليمامة قليلًا.",
+       "en": "TASI fell 0.86% to 9,906.55 while Yamama edged up.",
+       "src": [
+        {
+         "t": "Mubasher (TASI)",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة.",
+       "en": "No new Yamama news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "تماسك السهم في يوم هبط فيه السوق إشارة إيجابية صغيرة، لكن الكمية الضعيفة لا تؤكدها.",
+       "en": "Holding up on a down day for the market is a small positive sign, though light volume does not confirm it.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد. صورة 15 ديسمبر لأرض المصنع القديم لا تظهر تغيرًا يُذكر (مؤشر التغير 2.2%).",
+       "en": "Nothing new. The 15 December image of the old plant land shows no notable change (change index 2.2%).",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "الدعم عند قاع السنة 18.25.",
+       "en": "Support at the 18.25 year low.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "اتجاه تاسي بعد يومين من التراجع دون 10 آلاف نقطة.",
+       "en": "TASI's direction after two down days below 10,000.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "هل تعود الكمية للمتوسط.",
+       "en": "Whether volume returns to average.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-15",
    "slot": "pm",
