@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-17",
-  "priceThrough": "2026-12-16",
+  "priceThrough": "2026-12-17",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1489,6 +1489,162 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-17",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الخميس 17 ديسمبر 2026",
+    "en": "After-close report: Thursday 17 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.87 ريال بانخفاض 0.03 (−0.17%)، وتراوحت الجلسة بين 17.74 و18.01. القاع الجديد في 52 أسبوعًا 17.74.",
+       "en": "Closed at SAR 17.87, down 0.03 (−0.17%). Range 17.74 to 18.01; new 52-week low of 17.74.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 294,924 سهمًا بقيمة 5.27 مليون ريال في 864 صفقة، قريبة من متوسط الجلسات العشر السابقة (نحو 292 ألف سهم).",
+       "en": "Volume 294,924 shares worth SAR 5.27m in 864 trades, close to the previous 10-session average (~292k shares).",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "حصيلة الأسبوع: من 19.08 إلى 17.87 (−6.3%). منذ بداية السنة −23.4% (إغلاق 2025: 23.32).",
+       "en": "Week: 19.08 to 17.87 (−6.3%). Year to date −23.4% (2025 close 23.32).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "لم تُحدَّث بيانات إغلاق تاسي لليوم في المصدر المجاني وقت إعداد التقرير.",
+       "en": "TASI's closing figure for today was not yet updated in the free source when this report was compiled.",
+       "src": [
+        {
+         "t": "Mubasher (TASI)",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة هذا الأسبوع.",
+       "en": "No new disclosures this week.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة.",
+       "en": "No new Yamama news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "هدأ البيع اليوم بكمية عادية بعد كسر القاع، لكن السهم لم يستعد 18.25.",
+       "en": "Selling eased today on normal volume after the break of the low, but the stock did not regain 18.25.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة الأحد",
+      "en": "What to watch on Sunday"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "مستوى 18.25 أصبح مقاومة، و17.74 أقرب دعم.",
+       "en": "18.25 is now resistance and 17.74 the nearest support.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "أي إفصاح عن التوزيعات أو أرض المصنع القديم قبل نهاية السنة.",
+       "en": "Any year-end disclosure on dividends or the old plant land.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "مبيعات ديسمبر تصدر عادة في الأسبوع الأول من يناير.",
+       "en": "December sales usually come out in the first week of January.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-17",
    "slot": "am",
