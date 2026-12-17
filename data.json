@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "priceThrough": "2026-12-16",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1489,6 +1489,167 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-17",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الخميس 17 ديسمبر 2026",
+    "en": "Pre-open report: Thursday 17 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة الأربعاء 16 ديسمبر",
+      "en": "Wednesday 16 December session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.90 ريال بانخفاض 0.49 (−2.66%)، وتراوحت الجلسة بين 17.78 و18.49.",
+       "en": "Closed at SAR 17.90, down 0.49 (−2.66%), range 17.78 to 18.49.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كسر قاع 52 أسبوعًا السابق 18.25؛ القاع الجديد 17.78، والإغلاق هو الأدنى في بيانات الموقع منذ أغسطس 2022.",
+       "en": "Broke the previous 52-week low of 18.25; the new low is 17.78, and the close is the lowest in the site's data since August 2022.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 576,391 سهمًا بقيمة 10.38 مليون ريال في 1,397 صفقة، نحو 2.2 ضعف متوسط الجلسات العشر السابقة.",
+       "en": "Volume 576,391 shares worth SAR 10.38m in 1,397 trades, about 2.2 times the previous 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −6.2% (من 19.08)، ومنذ بداية السنة −23.2%.",
+       "en": "Week to date −6.2% (from 19.08); year to date −23.2%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تراجع تاسي 1.58% إلى 9,750.13 نقطة، ثالث يوم هبوط على التوالي.",
+       "en": "TASI fell 1.58% to 9,750.13, a third straight down day.",
+       "src": [
+        {
+         "t": "Mubasher (TASI)",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة.",
+       "en": "No new Yamama news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم (آخر جلسة في الأسبوع)",
+      "en": "What to watch today (last session of the week)"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "هل يعود السهم فوق 18.25 أم يغلق الأسبوع دونه.",
+       "en": "Whether the stock regains 18.25 or ends the week below it.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "هل يتوقف هبوط تاسي بعد ثلاثة أيام.",
+       "en": "Whether TASI's three-day slide stops.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "الكمية: استمرارها فوق ضعف المتوسط مع النزول يعني بيعًا مستمرًا.",
+       "en": "Volume: staying above twice average on falls would mean continued selling.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-16",
    "slot": "pm",
