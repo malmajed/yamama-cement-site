@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-20",
-  "priceThrough": "2026-12-17",
+  "priceThrough": "2026-12-20",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1489,6 +1489,152 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-20",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الأحد 20 ديسمبر 2026",
+    "en": "After-close report: Sunday 20 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 18.49 ريال بارتفاع 0.62 (+3.47%)، وتراوحت الجلسة بين 18.14 و18.51. أكبر ارتفاع يومي منذ أسابيع.",
+       "en": "Closed at SAR 18.49, up 0.62 (+3.47%). Range 18.14 to 18.51. The biggest daily gain in weeks.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 195,812 سهمًا بقيمة 3.60 مليون ريال في 862 صفقة، أقل بنحو 37% من متوسط الجلسات العشر السابقة.",
+       "en": "Volume 195,812 shares worth SAR 3.60m in 862 trades, about 37% below the previous 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "عاد السهم فوق مستوى 18.25 (القاع السابق). منذ بداية السنة −20.7% (إغلاق 2025: 23.32).",
+       "en": "The stock is back above 18.25 (the previous low). Year to date −20.7% (2025 close 23.32).",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "لم تُحدَّث بيانات إغلاق تاسي لليوم في المصدر المجاني وقت إعداد التقرير.",
+       "en": "TASI's close for today was not yet updated in the free source when this report was compiled.",
+       "src": [
+        {
+         "t": "Mubasher (TASI)",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة اليوم.",
+       "en": "No new disclosures today.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لم أجد خبرًا عن اليمامة يفسر ارتفاع اليوم.",
+       "en": "No Yamama news was found to explain today's rise.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "ارتداد من القاع بكمية أقل من المتوسط؛ يحتاج تأكيدًا بكمية أعلى.",
+       "en": "A bounce off the low on below-average volume; it needs heavier volume to be confirmed.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة غدًا",
+      "en": "What to watch tomorrow"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "هل يثبت السهم فوق 18.25.",
+       "en": "Whether the stock holds above 18.25.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "المقاومة التالية قرب 19.08 (إغلاق 10 ديسمبر).",
+       "en": "Next resistance near 19.08 (10 December close).",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-20",
    "slot": "am",
