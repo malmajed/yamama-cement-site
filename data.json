@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "priceThrough": "2026-12-17",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1489,6 +1489,156 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-20",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الأحد 20 ديسمبر 2026",
+    "en": "Pre-open report: Sunday 20 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة الخميس 17 ديسمبر",
+      "en": "Thursday 17 December session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.87 ريال (−0.17%)، وتراوحت الجلسة بين 17.74 و18.01. قاع 52 أسبوعًا الجديد 17.74.",
+       "en": "Closed at SAR 17.87 (−0.17%), range 17.74 to 18.01. New 52-week low 17.74.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 294,924 سهمًا بقيمة 5.27 مليون ريال، قريبة من متوسط الجلسات العشر.",
+       "en": "Volume 294,924 shares worth SAR 5.27m, close to the 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الأسبوع الماضي −6.3% (من 19.08)، ومنذ بداية السنة −23.4%.",
+       "en": "Last week −6.3% (from 19.08); year to date −23.4%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "ارتفع تاسي الخميس 0.83% إلى 9,831.03 بعد ثلاثة أيام هبوط.",
+       "en": "TASI rose 0.83% on Thursday to 9,831.03 after three down days.",
+       "src": [
+        {
+         "t": "Mubasher (TASI)",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد منذ الخميس.",
+       "en": "Nothing new since Thursday.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة خلال عطلة نهاية الأسبوع.",
+       "en": "No new Yamama news over the weekend.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد. لا توجد صورة قمر صناعي صافية جديدة منذ 15 ديسمبر.",
+       "en": "Nothing new. No new clear satellite image since 15 December.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "17.74 أقرب دعم، و18.25 مقاومة.",
+       "en": "17.74 is the nearest support and 18.25 resistance.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "هل يتابع تاسي ارتداد الخميس في أول جلسات الأسبوع.",
+       "en": "Whether TASI builds on Thursday's bounce at the start of the week.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "آخر أسبوعين في السنة: أي إفصاح عن التوزيعات أو أرض المصنع القديم.",
+       "en": "Last two weeks of the year: any disclosure on dividends or the old plant land.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-18",
    "slot": "am",
