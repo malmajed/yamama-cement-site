@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-21",
-  "priceThrough": "2026-12-20",
+  "priceThrough": "2026-12-21",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1489,6 +1489,156 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-21",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الاثنين 21 ديسمبر 2026",
+    "en": "After-close report: Monday 21 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 18.19 ريال بانخفاض 0.30 (−1.62%)، بعد افتتاح عند 18.71 وتراوح بين 18.07 و18.72.",
+       "en": "Closed at SAR 18.19, down 0.30 (−1.62%), after opening at 18.71; range 18.07 to 18.72.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 412,103 سهمًا بقيمة 7.57 مليون ريال في 867 صفقة، أعلى بنحو 28% من متوسط الجلسات العشر السابقة.",
+       "en": "Volume 412,103 shares worth SAR 7.57m in 867 trades, about 28% above the previous 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "عاد السهم دون 18.25. منذ بداية الأسبوع +1.8% (من 17.87)، ومنذ بداية السنة −22.0%.",
+       "en": "The stock slipped back below 18.25. Week to date +1.8% (from 17.87); year to date −22.0%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تصحيح بيانات الأحد: الافتتاح كان 18.20 (اكتمل من StockAnalysis).",
+       "en": "Correction to Sunday's data: the open was 18.20 (completed from StockAnalysis).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة اليوم.",
+       "en": "No new disclosures today.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة.",
+       "en": "No new Yamama news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "السهم فقد معظم ارتداد الأحد بكمية أعلى من المتوسط؛ البيع عند الارتفاعات ما زال حاضرًا.",
+       "en": "The stock gave back most of Sunday's bounce on above-average volume; selling into rises is still there.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة غدًا",
+      "en": "What to watch tomorrow"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "الدعم عند 17.74 (قاع 17 ديسمبر)، والمقاومة 18.25 ثم 18.72.",
+       "en": "Support at 17.74 (17 December low); resistance at 18.25, then 18.72.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "هل تستمر الكمية فوق المتوسط مع النزول.",
+       "en": "Whether volume stays above average on falls.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-21",
    "slot": "am",
