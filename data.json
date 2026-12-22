@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-22",
-  "priceThrough": "2026-12-21",
+  "priceThrough": "2026-12-22",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1489,6 +1489,145 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-22",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الثلاثاء 22 ديسمبر 2026",
+    "en": "After-close report: Tuesday 22 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 18.15 ريال بانخفاض 0.04 (−0.22%)، وتراوحت الجلسة بين 17.79 و18.26.",
+       "en": "Closed at SAR 18.15, down 0.04 (−0.22%). Range 17.79 to 18.26.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 183,443 سهمًا بقيمة 3.31 مليون ريال في 524 صفقة، نحو نصف متوسط الجلسات العشر السابقة.",
+       "en": "Volume 183,443 shares worth SAR 3.31m in 524 trades, about half the previous 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "اقترب السهم خلال الجلسة من قاع 52 أسبوعًا (17.79 مقابل 17.74) ثم ارتد. منذ بداية الأسبوع +1.6%، ومنذ بداية السنة −22.2%.",
+       "en": "Intraday the stock neared the 52-week low (17.79 vs 17.74) before recovering. Week to date +1.6%; year to date −22.2%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة اليوم.",
+       "en": "No new disclosures today.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة.",
+       "en": "No new Yamama news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "تداول هادئ قرب القاع؛ لا ضغط بيع قوي ولا طلب واضح.",
+       "en": "Quiet trading near the low; no heavy selling and no clear buying.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة غدًا",
+      "en": "What to watch tomorrow"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "الدعم 17.74، والمقاومة 18.25.",
+       "en": "Support 17.74; resistance 18.25.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "أي إفصاح قبل نهاية السنة عن التوزيعات أو أرض المصنع القديم.",
+       "en": "Any year-end disclosure on dividends or the old plant land.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-22",
    "slot": "am",
