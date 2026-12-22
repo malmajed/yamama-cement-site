@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "priceThrough": "2026-12-21",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1489,6 +1489,150 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-22",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الثلاثاء 22 ديسمبر 2026",
+    "en": "Pre-open report: Tuesday 22 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة الاثنين 21 ديسمبر",
+      "en": "Monday 21 December session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 18.19 ريال بانخفاض 0.30 (−1.62%)، وتراوحت الجلسة بين 18.07 و18.72.",
+       "en": "Closed at SAR 18.19, down 0.30 (−1.62%), range 18.07 to 18.72.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 412,103 سهمًا بقيمة 7.57 مليون ريال، أعلى بنحو 28% من متوسط الجلسات العشر السابقة.",
+       "en": "Volume 412,103 shares worth SAR 7.57m, about 28% above the previous 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع +1.8% (من 17.87)، ومنذ بداية السنة −22.0%. قاع 52 أسبوعًا 17.74.",
+       "en": "Week to date +1.8% (from 17.87); year to date −22.0%. 52-week low 17.74.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تراجع تاسي 0.68% إلى 9,890.00 نقطة.",
+       "en": "TASI fell 0.68% to 9,890.00.",
+       "src": [
+        {
+         "t": "Mubasher (TASI)",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة.",
+       "en": "No new Yamama news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "الدعم 17.74 والمقاومة 18.25 ثم 18.72.",
+       "en": "Support 17.74; resistance 18.25, then 18.72.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "اتجاه تاسي حول مستوى 9,900.",
+       "en": "TASI's direction around 9,900.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-21",
    "slot": "pm",
