@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-23",
-  "priceThrough": "2026-12-22",
+  "priceThrough": "2026-12-23",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1489,6 +1489,145 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-23",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الأربعاء 23 ديسمبر 2026",
+    "en": "After-close report: Wednesday 23 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.98 ريال بانخفاض 0.17 (−0.94%)، وتراوحت الجلسة بين 17.81 و18.05.",
+       "en": "Closed at SAR 17.98, down 0.17 (−0.94%). Range 17.81 to 18.05.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "كمية التداول 266,139 سهمًا بقيمة 4.77 مليون ريال في 661 صفقة، أقل بنحو 22% من متوسط الجلسات العشر السابقة.",
+       "en": "Volume 266,139 shares worth SAR 4.77m in 661 trades, about 22% below the previous 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع +0.6% (من 17.87)، ومنذ بداية السنة −22.9%. قاع 52 أسبوعًا 17.74.",
+       "en": "Week to date +0.6% (from 17.87); year to date −22.9%. 52-week low 17.74.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة اليوم.",
+       "en": "No new disclosures today.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن اليمامة.",
+       "en": "No new Yamama news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "السهم يتحرك في نطاق ضيق بين 17.8 و18.3 منذ أسبوع، بكميات متوسطة أو أقل.",
+       "en": "The stock has traded in a narrow 17.8–18.3 band for a week on average or lighter volume.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج وأرض المصنع القديم والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj plant, old plant land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة غدًا (آخر جلسة في الأسبوع)",
+      "en": "What to watch tomorrow (last session of the week)"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "الإغلاق الأسبوعي مقارنة بـ17.87: هل ينهي السهم الأسبوع على ارتفاع.",
+       "en": "The weekly close versus 17.87: whether the stock ends the week higher.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "كسر 17.74 يعني قاعًا جديدًا في 52 أسبوعًا.",
+       "en": "A break of 17.74 would be a new 52-week low.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-23",
    "slot": "am",
