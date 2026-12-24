@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "priceThrough": "2026-12-23",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1489,6 +1489,150 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-24",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الخميس 24 ديسمبر 2026",
+    "en": "Pre-open report: Thursday 24 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "وقائع جلسة الأربعاء",
+      "en": "Wednesday session facts"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.98 ريال (−0.94%)، بنطاق 17.81 إلى 18.05.",
+       "en": "Closed at SAR 17.98 (−0.94%), range 17.81 to 18.05.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 266,139 سهمًا، أقل بنحو 22% من متوسط الجلسات العشر.",
+       "en": "Volume 266,139 shares, about 22% below the 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع +0.6% ومنذ بداية السنة −22.9%.",
+       "en": "Week to date +0.6%; year to date −22.9%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تاسي أغلق عند 9,838.70 نقطة (−0.52%).",
+       "en": "TASI closed at 9,838.70 (−0.52%).",
+       "src": [
+        {
+         "t": "Mubasher TASI",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات تداول",
+      "en": "Tadawul disclosures"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة لليمامة.",
+       "en": "No new Yamama disclosures.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "آخر خبر قطاعي: مبيعات الأسمنت تتجاوز 49 مليون طن في 11 شهرًا من 2026.",
+       "en": "Latest sector item: cement sales above 49m tonnes in 11 months of 2026.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/news/21591571"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم (آخر جلسة في الأسبوع)",
+      "en": "What to watch today (last session of the week)"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "الإغلاق الأسبوعي مقابل 17.87: فوقه يعني أسبوعًا إيجابيًا.",
+       "en": "Weekly close versus 17.87: above it means a positive week.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "دعم 17.74 (قاع 52 أسبوعًا) ومقاومة 18.5.",
+       "en": "Support 17.74 (52-week low), resistance 18.5.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-23",
    "slot": "pm",
