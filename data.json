@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-24",
-  "priceThrough": "2026-12-23",
+  "priceThrough": "2026-12-24",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -258,6 +258,13 @@
   ]
  },
  "news": [
+  {
+   "d": "2026-12-24",
+   "en": "Mubasher Research: Yamama faces continued selling pressure after failing to break resistance near SAR 18.45; key support at 17.74, and a daily close below it could extend the decline.",
+   "ar": "مباشر للأبحاث: سهم اليمامة يواجه ضغوطًا بيعية مستمرة بعد فشله في تجاوز مقاومة 18.45 ريال، والدعم المحوري عند 17.74 وكسره يوميًا قد يمدد التراجع.",
+   "src": "Mubasher",
+   "url": "https://www.mubasher.info/news/21594727"
+  },
   {
    "d": "2026-12-06",
    "en": "November sales figures published. Saudi domestic cement deliveries across all 17 producers fell 7.1% year on year to 4.71 Mt.",
@@ -1489,6 +1496,146 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-24",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الخميس 24 ديسمبر 2026",
+    "en": "After-close report: Thursday 24 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.82 ريال بانخفاض 0.16 (−0.89%)، قرب قاع 52 أسبوعًا عند 17.74.",
+       "en": "Closed at SAR 17.82, down 0.16 (−0.89%), near the 52-week low of 17.74.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 143,301 سهمًا بقيمة 2.56 مليون ريال في 582 صفقة، أقل بنحو 59% من متوسط الجلسات العشر.",
+       "en": "Volume 143,301 shares worth SAR 2.56m in 582 trades, about 59% below the 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الأسبوع انتهى بانخفاض 0.3% (من 17.87)، ومنذ بداية السنة −23.6%.",
+       "en": "The week ended down 0.3% (from 17.87); year to date −23.6%.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "نطاق الجلسة سيُحدَّث عند نشر البيانات الكاملة.",
+       "en": "The session range will be filled in when full data is published.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة.",
+       "en": "No new disclosures.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "analyst",
+       "ar": "مباشر للأبحاث: السهم فشل في تجاوز 18.45 ويختبر دعم 17.74، وكسره بإغلاق يومي قد يمدد التراجع.",
+       "en": "Mubasher Research: the stock failed at 18.45 and is testing 17.74 support; a daily close below could extend the fall.",
+       "src": [
+        {
+         "t": "Mubasher Research",
+         "u": "https://www.mubasher.info/news/21594727"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة الأحد",
+      "en": "What to watch on Sunday"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "صمود 17.74 من عدمه في أول جلسة الأسبوع، مع ضعف السيولة.",
+       "en": "Whether 17.74 holds in the first session of the week, on thin liquidity.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "بيانات مبيعات الأسمنت لشهر ديسمبر متوقعة مطلع يناير.",
+       "en": "December cement sales data is expected in early January.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-24",
    "slot": "am",
