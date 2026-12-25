@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "priceThrough": "2026-12-24",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1497,6 +1497,146 @@
  },
  "reports": [
   {
+   "d": "2026-12-25",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "ملخص نهاية الأسبوع: 20 إلى 24 ديسمبر 2026",
+    "en": "Weekend summary: 20 to 24 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "وقائع الأسبوع",
+      "en": "Week in review"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أنهى السهم الأسبوع عند 17.82 ريال بانخفاض 0.3% عن 17.87، بعد قمة أسبوعية 18.72 (21 ديسمبر) وقاع 17.75 (24 ديسمبر).",
+       "en": "The stock ended the week at SAR 17.82, down 0.3% from 17.87, after a weekly high of 18.72 (21 Dec) and low of 17.75 (24 Dec).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "جلسة الخميس: −0.89% بنطاق 17.75 إلى 18.00 وكمية 143,301 سهمًا، وهي الأدنى في الأسبوع.",
+       "en": "Thursday: −0.89%, range 17.75 to 18.00, volume 143,301 shares, the week's lowest.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية السنة −23.6% (مقابل 23.32 بنهاية 2025).",
+       "en": "Year to date −23.6% (vs 23.32 at end-2025).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تاسي أغلق الخميس عند 9,829.78 (−0.09%).",
+       "en": "TASI closed Thursday at 9,829.78 (−0.09%).",
+       "src": [
+        {
+         "t": "Mubasher TASI",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات تداول",
+      "en": "Tadawul disclosures"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة لليمامة هذا الأسبوع.",
+       "en": "No new Yamama disclosures this week.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "analyst",
+       "ar": "مباشر للأبحاث (24 ديسمبر): ضغوط بيعية بعد الفشل عند 18.45، والدعم المحوري 17.74.",
+       "en": "Mubasher Research (24 Dec): selling pressure after failing at 18.45; pivotal support 17.74.",
+       "src": [
+        {
+         "t": "Mubasher Research",
+         "u": "https://www.mubasher.info/news/21594727"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد. متابعة الأرض بالأقمار الصناعية مستمرة.",
+       "en": "Nothing new. Satellite land monitoring continues.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة الأحد",
+      "en": "What to watch on Sunday"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "السهم على بعد 0.08 ريال من قاع 52 أسبوعًا؛ إغلاق دون 17.74 يفتح قاعًا جديدًا.",
+       "en": "The stock is SAR 0.08 above its 52-week low; a close below 17.74 would set a new low.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "آخر أسبوع في السنة: تحركات إعادة توازن المحافظ قد ترفع التذبذب.",
+       "en": "Last week of the year: portfolio rebalancing may raise volatility.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
+  {
    "d": "2026-12-24",
    "slot": "pm",
    "by": "auto",
@@ -1513,8 +1653,8 @@
      "items": [
       {
        "k": "fact",
-       "ar": "أغلق السهم عند 17.82 ريال بانخفاض 0.16 (−0.89%)، قرب قاع 52 أسبوعًا عند 17.74.",
-       "en": "Closed at SAR 17.82, down 0.16 (−0.89%), near the 52-week low of 17.74.",
+       "ar": "أغلق السهم عند 17.82 ريال بانخفاض 0.16 (−0.89%)، بنطاق 17.75 إلى 18.00، قرب قاع 52 أسبوعًا عند 17.74.",
+       "en": "Closed at SAR 17.82, down 0.16 (−0.89%), range 17.75 to 18.00, near the 52-week low of 17.74.",
        "src": [
         {
          "t": "Mubasher",
@@ -1537,17 +1677,6 @@
        "k": "fact",
        "ar": "الأسبوع انتهى بانخفاض 0.3% (من 17.87)، ومنذ بداية السنة −23.6%.",
        "en": "The week ended down 0.3% (from 17.87); year to date −23.6%.",
-       "src": [
-        {
-         "t": "Mubasher",
-         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
-        }
-       ]
-      },
-      {
-       "k": "fact",
-       "ar": "نطاق الجلسة سيُحدَّث عند نشر البيانات الكاملة.",
-       "en": "The session range will be filled in when full data is published.",
        "src": [
         {
          "t": "Mubasher",
