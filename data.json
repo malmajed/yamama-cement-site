@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "priceThrough": "2026-12-24",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1496,6 +1496,157 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-27",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الأحد 27 ديسمبر 2026",
+    "en": "Pre-open report: Sunday 27 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "وقائع جلسة الخميس",
+      "en": "Thursday session facts"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.82 ريال (−0.89%)، بنطاق 17.75 إلى 18.00.",
+       "en": "Closed at SAR 17.82 (−0.89%), range 17.75 to 18.00.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 143,301 سهمًا، أقل بنحو 59% من متوسط الجلسات العشر.",
+       "en": "Volume 143,301 shares, about 59% below the 10-session average.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الأسبوع الماضي −0.3%، ومنذ بداية السنة −23.6%.",
+       "en": "Last week −0.3%; year to date −23.6%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تاسي أغلق الخميس عند 9,829.78 (−0.09%).",
+       "en": "TASI closed Thursday at 9,829.78 (−0.09%).",
+       "src": [
+        {
+         "t": "Mubasher TASI",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات تداول",
+      "en": "Tadawul disclosures"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة لليمامة منذ الخميس.",
+       "en": "No new Yamama disclosures since Thursday.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة خلال عطلة نهاية الأسبوع.",
+       "en": "No new news over the weekend.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "analyst",
+       "ar": "آخر قراءة فنية (مباشر، 24 ديسمبر): الدعم المحوري 17.74 والمقاومة 18.45.",
+       "en": "Latest technical read (Mubasher, 24 Dec): pivotal support 17.74, resistance 18.45.",
+       "src": [
+        {
+         "t": "Mubasher Research",
+         "u": "https://www.mubasher.info/news/21594727"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد. آخر صورة فضائية للأرض بتاريخ 25 ديسمبر دون تغيّر يُذكر.",
+       "en": "Nothing new. Latest land satellite image (25 Dec) shows no notable change.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "صمود 17.74 في أول جلسة من آخر أسبوع في السنة.",
+       "en": "Whether 17.74 holds in the first session of the year's last week.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "بيانات مبيعات ديسمبر ونتائج الربع الرابع لاحقًا ستكون المحرك الأساسي.",
+       "en": "December sales data and Q4 results later will be the main drivers.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-25",
    "slot": "am",
