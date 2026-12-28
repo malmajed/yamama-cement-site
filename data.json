@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-28",
-  "priceThrough": "2026-12-27",
+  "priceThrough": "2026-12-28",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1498,6 +1498,139 @@
  "reports": [
   {
    "d": "2026-12-28",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الاثنين 28 ديسمبر 2026",
+    "en": "After-close report: Monday 28 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.70 ريال بارتفاع 0.21 (+1.20%)، بنطاق 17.45 إلى 17.73. القاع اليومي 17.45 هو الأدنى في 52 أسبوعًا.",
+       "en": "Closed at SAR 17.70, up 0.21 (+1.20%), range 17.45 to 17.73. The intraday low of 17.45 is a new 52-week low.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 417,245 سهمًا بقيمة 7.34 مليون ريال في 1,312 صفقة، أعلى بنحو 18% من متوسط الجلسات العشر.",
+       "en": "Volume 417,245 shares worth SAR 7.34m in 1,312 trades, about 18% above the 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        },
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −0.7% (من 17.82)، ومنذ بداية السنة −24.1%.",
+       "en": "Week to date −0.7% (from 17.82); year to date −24.1%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة على تداول",
+      "en": "Company disclosures on Tadawul"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة.",
+       "en": "No new disclosures.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن الشركة.",
+       "en": "No new company news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "ارتداد من 17.45 وإغلاق قرب أعلى الجلسة بكمية جيدة، لكن السهم ما زال دون 17.74.",
+       "en": "A bounce off 17.45 and a close near the session high on good volume, but the stock is still below 17.74.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة غدًا",
+      "en": "What to watch tomorrow"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "استعادة 17.74 ستُضعف إشارة الكسر؛ العودة دون 17.45 تعني استمرار الهبوط.",
+       "en": "Reclaiming 17.74 would weaken the breakdown signal; a drop below 17.45 would mean the decline continues.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "d": "2026-12-28",
    "slot": "am",
    "by": "auto",
    "title": {
@@ -1513,8 +1646,8 @@
      "items": [
       {
        "k": "fact",
-       "ar": "أغلق السهم عند 17.49 ريال بانخفاض 0.33 (−1.85%)، وهو أدنى إغلاق في 52 أسبوعًا بعد كسر دعم 17.74.",
-       "en": "Closed at SAR 17.49, down 0.33 (−1.85%), the lowest close in 52 weeks after breaking the 17.74 support.",
+       "ar": "أغلق السهم عند 17.49 ريال بانخفاض 0.33 (−1.85%)، بنطاق 17.46 إلى 17.97، وهو أدنى إغلاق في 52 أسبوعًا بعد كسر دعم 17.74.",
+       "en": "Closed at SAR 17.49, down 0.33 (−1.85%), range 17.46 to 17.97, the lowest close in 52 weeks after breaking the 17.74 support.",
        "src": [
         {
          "t": "Mubasher",
@@ -1552,17 +1685,6 @@
         {
          "t": "Mubasher TASI",
          "u": "https://www.mubasher.info/markets/TDWL"
-        }
-       ]
-      },
-      {
-       "k": "fact",
-       "ar": "نطاق جلسة الأحد سيُضاف عند نشر البيانات الكاملة.",
-       "en": "Sunday's range will be added when full data is published.",
-       "src": [
-        {
-         "t": "Mubasher",
-         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
         }
        ]
       }
