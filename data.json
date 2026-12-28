@@ -5281,5 +5281,77 @@
     }
    ]
   }
- ]
+ ],
+ "plant": {
+  "intro": {
+   "en": "Yamama's current plant sits at Al-Halal North, about 85 km east of central Riyadh. These free Sentinel-2 images show it each December since 2017, from construction to full operation, plus the newest clear pass. The site is checked twice a day with the old land.",
+   "ar": "يقع مصنع اليمامة الحالي في الحلال الشمالي على بعد نحو 85 كم شرق وسط الرياض. تعرض صور Sentinel-2 المجانية المصنع في ديسمبر من كل عام منذ 2017، من مرحلة البناء حتى التشغيل الكامل، إضافة إلى أحدث صورة صافية. يُفحص الموقع مرتين يوميًا مع الأرض القديمة."
+  },
+  "facts": [
+   {
+    "en": "Site area",
+    "ar": "مساحة الموقع",
+    "v": "~10 km²",
+    "url": "https://www.argaam.com/en/article/articledetail/id/1710684"
+   },
+   {
+    "en": "Cost (2015–2022)",
+    "ar": "التكلفة (2015–2022)",
+    "v": "~SAR 4.7bn",
+    "url": "https://www.argaam.com/en/article/articledetail/id/1710684"
+   },
+   {
+    "en": "Commercial start",
+    "ar": "بدء التشغيل التجاري",
+    "v": "1 Nov 2022",
+    "url": "https://www.argaam.com/en/article/articledetail/id/1710684"
+   },
+   {
+    "en": "Third line (Sinoma)",
+    "ar": "الخط الثالث (سينوما)",
+    "v": "12,500 t/day, Jul 2026",
+    "url": "https://www.argaam.com/en/article/articledetail/id/1912440"
+   }
+  ],
+  "obs": [
+   {
+    "y": "2017",
+    "en": "Construction under way: foundations, first structures and site roads inside the fenced compound.",
+    "ar": "البناء جارٍ: أساسات وأولى المنشآت وطرق داخل السور."
+   },
+   {
+    "y": "2019",
+    "en": "Kiln lines, preheater towers and round silos clearly visible; the limestone quarry to the south-east has opened.",
+    "ar": "خطوط الأفران وأبراج التسخين والصوامع الدائرية واضحة، وبدأ المحجر جنوب الشرق."
+   },
+   {
+    "y": "2022",
+    "en": "Plant completed (October) and in commercial operation from 1 November.",
+    "ar": "اكتمل المصنع (أكتوبر) وبدأ التشغيل التجاري في 1 نوفمبر."
+   },
+   {
+    "y": "2024–26",
+    "en": "Larger dark stockpile areas west of the lines and a much wider quarry pit, consistent with full production and the third line. Reading from imagery only.",
+    "ar": "مساحات تخزين داكنة أكبر غرب الخطوط ومحجر أوسع بكثير، بما يتسق مع الإنتاج الكامل والخط الثالث. قراءة من الصور فقط."
+   }
+  ],
+  "labels": [
+   {
+    "x": 0.33,
+    "y": 0.07,
+    "en": "Plant compound",
+    "ar": "سور المصنع"
+   },
+   {
+    "x": 0.86,
+    "y": 0.69,
+    "en": "Limestone quarry",
+    "ar": "محجر الحجر الجيري"
+   }
+  ],
+  "method": {
+   "en": "Same method as the old land: Copernicus Sentinel-2 true colour at 10 m per pixel from the public AWS archive, about 8 × 8 km, north up. The change index compares the newest clear image with the previous one inside the dashed outline (approximate, drawn from imagery). Day-to-day plant activity, such as stockpiles and dust, often moves it a few percent.",
+   "ar": "بنفس طريقة الأرض القديمة: صور Copernicus Sentinel-2 بالألوان الطبيعية بدقة 10 أمتار من الأرشيف العام على AWS، نحو 8 × 8 كم، الشمال للأعلى. مؤشر التغير يقارن أحدث صورة صافية بالسابقة داخل الخط المتقطع (حدود تقريبية من الصور). نشاط المصنع اليومي مثل المخزونات والغبار يحركه عادة بضع نقاط."
+  }
+ }
 }

@@ -141,6 +141,7 @@ footer a{color:#fff}
       <a href="#sector"><span lang="en">Cement sector</span><span lang="ar">قطاع الأسمنت</span></a>
       <a href="#projects"><span lang="en">Projects</span><span lang="ar">المشاريع</span></a>
       <a href="#land"><span lang="en">Old plant land</span><span lang="ar">أرض المصنع القديم</span></a>
+      <a href="#plant"><span lang="en">New plant from space</span><span lang="ar">المصنع الجديد من الفضاء</span></a>
       <a href="#history"><span lang="en">History</span><span lang="ar">التاريخ</span></a>
       <a href="#audit"><span lang="en">Forensic audit</span><span lang="ar">المراجعة الجنائية</span></a>
       <a href="#sources"><span lang="en">Sources and updates</span><span lang="ar">المصادر والتحديث</span></a>
@@ -359,6 +360,36 @@ footer a{color:#fff}
     </div>
   </div></div>
 </section>
+<!-- NEW PLANT -->
+<section data-page="plant">
+  <div class="band"><div class="wrap">
+    <h2><span lang="en">New plant, Al-Halal North: satellite views over the years</span><span lang="ar">المصنع الجديد في الحلال الشمالي: صور فضائية عبر السنين</span></h2>
+    <p id="plantintro"></p>
+    <div class="grid2">
+      <div>
+        <div class="seg" role="group" id="pyrs"></div>
+        <div class="sat"><img id="pimg" alt="Sentinel-2 satellite image of the new plant" width="800" height="800"><svg id="psvg" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg></div>
+        <p class="note" id="pcap"></p>
+      </div>
+      <div>
+        <div class="grid3" id="plantfacts"></div>
+        <h3 style="margin-top:20px"><span lang="en">What the images show</span><span lang="ar">ما تُظهره الصور</span></h3>
+        <div class="tl" id="plantobs"></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="wrap grid2">
+    <div>
+      <h3><span lang="en">Monitoring log</span><span lang="ar">سجل المتابعة</span></h3>
+      <p class="note" id="pchecked"></p>
+      <div class="scroll"><table id="t-plant"></table></div>
+    </div>
+    <div>
+      <h3><span lang="en">Method</span><span lang="ar">المنهجية</span></h3>
+      <p class="note" id="pmethod"></p>
+    </div>
+  </div></div>
+</section>
 
 <!-- HISTORY -->
 <section data-page="history">
@@ -499,7 +530,7 @@ const ema=(a,n)=>{const k=2/(n+1);const o=[];a.forEach((v,i)=>o.push(i?v*k+o[i-1
 const rsiF=(a,n=14)=>{const o=a.map(()=>null);let g=0,l=0;for(let i=1;i<=n&&i<a.length;i++){const c=a[i]-a[i-1];g+=Math.max(c,0);l+=Math.max(-c,0)}g/=n;l/=n;if(a.length>n)o[n]=100-100/(1+g/(l||1e-9));for(let i=n+1;i<a.length;i++){const c=a[i]-a[i-1];g=(g*(n-1)+Math.max(c,0))/n;l=(l*(n-1)+Math.max(-c,0))/n;o[i]=100-100/(1+g/(l||1e-9))}return o};
 const sd=(a,n)=>a.map((_,i)=>{if(i<n-1)return null;const w=a.slice(i-n+1,i+1);const m=w.reduce((x,y)=>x+y,0)/n;return Math.sqrt(w.reduce((x,y)=>x+(y-m)**2,0)/n)});
 
-let P=null,D=null,T={},range=252,LJ=null;
+let P=null,D=null,T={},range=252,LJ=null,LN=null;
 
 const fmtDate=(iso,opt={day:'numeric',month:'short',year:'numeric'})=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(iso))return null;const [y,m,d]=iso.split('-').map(Number);const dt=new Date(y,m-1,d);return {en:dt.toLocaleDateString('en-GB',opt),ar:dt.toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',opt)}};
 const dateL=iso=>{const f=fmtDate(iso);if(f)return L(f.en,f.ar);if(/^\d{4}-\d{2}$/.test(iso)){const g=fmtDate(iso+'-01',{month:'short',year:'numeric'});return L(g.en,g.ar)}return esc(iso.replace('-',' '))};
@@ -724,6 +755,24 @@ function lmap(){
   $('#lfull').onclick=()=>{const w=$('#lmapwrap');(w.requestFullscreen?w.requestFullscreen():Promise.reject()).then(()=>{$('#lmap').style.height='100vh';setTimeout(()=>MAP&&MAP.invalidateSize&&MAP.invalidateSize(),200)}).catch(()=>{})};
   document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement){$('#lmap').style.height='min(72vh,600px)';setTimeout(()=>MAP&&MAP.invalidateSize&&MAP.invalidateSize(),200)}});
 }
+function plantPage(){
+  const G=D.plant,J=LN;if(!G||!J)return;
+  const iv='?v='+encodeURIComponent(J.checked||'');
+  $('#plantintro').innerHTML=L(G.intro.en,G.intro.ar);
+  $('#plantfacts').innerHTML=G.facts.map(f=>`<div class="fact"><small>${L(f.en,f.ar)}</small><strong><bdi dir="ltr">${esc(f.v)}</bdi></strong>${f.url?`<a class="src" style="display:block;margin-top:4px;font-size:12px" href="${esc(f.url)}">${L('source','المصدر')}</a>`:''}</div>`).join('');
+  $('#plantobs').innerHTML=G.obs.map(o=>`<div><b dir="ltr" style="text-align:start">${esc(o.y)}</b>${L(o.en,o.ar)}</div>`).join('');
+  const last=J.log.length?J.log[J.log.length-1]:null;
+  const opts=[...(J.history||[]).filter(h=>!last||String(h.year)!==last.date.slice(0,4)).map(h=>({k:String(h.year),f:'land/new/'+h.year+'.jpg'+iv,d:h.date.slice(0,4)+'-'+h.date.slice(4,6)+'-'+h.date.slice(6)})),...(last?[{k:'latest',f:'land/new/latest.jpg'+iv,d:last.date}]:[])];
+  const pts=(J.polyPx||[]).map(([x,y])=>(x*1000).toFixed(0)+','+(y*1000).toFixed(0)).join(' ');
+  $('#psvg').innerHTML=`<polygon points="${pts}" fill="rgba(255,74,28,.10)" stroke="#ff4a1c" stroke-width="4" stroke-dasharray="14 8"/>`+G.labels.map(l=>`<text x="${l.x*1000}" y="${l.y*1000}" text-anchor="middle"><tspan lang="en">${esc(l.en)}</tspan></text><text x="${l.x*1000}" y="${l.y*1000}" text-anchor="middle" class="ar"><tspan lang="ar">${esc(l.ar)}</tspan></text>`).join('');
+  const show=o=>{$('#pimg').src=o.f;$('#pcap').innerHTML=L(`Sentinel-2, ${o.d}. Dashed line: approximate plant compound. About 8 × 8 km, north up.`,`Sentinel-2، ${o.d}. الخط المتقطع: سور المصنع التقريبي. نحو 8 × 8 كم، الشمال للأعلى.`);document.querySelectorAll('#pyrs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===o.k))};
+  $('#pyrs').innerHTML=opts.map(o=>`<button type="button" data-k="${esc(o.k)}" aria-pressed="false">${o.k==='latest'?L('Latest','الأحدث'):esc(o.k)}</button>`).join('');
+  document.querySelectorAll('#pyrs button').forEach(b=>b.addEventListener('click',()=>show(opts.find(o=>o.k===b.dataset.k))));
+  if(opts.length)show(opts[opts.length-1]);
+  $('#pchecked').innerHTML=L('Last checked '+(J.checked||'–').replace('T',' ')+' UTC. Change above 10% is flagged.','آخر فحص '+(J.checked||'–').replace('T',' ')+' UTC. التغير فوق 10% يُعلَّم.');
+  $('#t-plant').innerHTML=`<thead><tr><th>${L('Image date','تاريخ الصورة')}</th><th class="n">${L('Clear sky','صفاء')}</th><th class="n">${L('Change','التغير')}</th><th>${L('Reading','القراءة')}</th></tr></thead><tbody>`+J.log.slice(-10).reverse().map(r=>`<tr><td>${esc(r.date)}</td><td class="n">${esc(nf(r.clear,0))}%</td><td class="n">${r.change==null?'–':esc(nf(r.change,1))+'%'}</td><td>${r.change==null?L('Baseline','خط الأساس'):r.change>10?`<b class="down">${L('Flagged: check','مُعلَّم: يحتاج مراجعة')}</b>`:L('No notable change','لا تغير ملحوظ')}</td></tr>`).join('')+'</tbody>';
+  $('#pmethod').innerHTML=L(G.method.en,G.method.ar);
+}
 function landPage(){
   const G=D.land,J=LJ;if(!G||!J)return;
   $('#landintro').innerHTML=L(G.intro.en,G.intro.ar);
@@ -747,10 +796,11 @@ document.querySelectorAll('#rng button').forEach(b=>b.addEventListener('click',(
 
 const NC={cache:'no-cache'},IV=()=>'?v='+encodeURIComponent((LJ&&LJ.checked)||'');
 fetch('land.json',NC).then(r=>r.json()).then(j=>{LJ=j;if(D)landPage()}).catch(()=>{});
+fetch('land_new.json',NC).then(r=>r.json()).then(j=>{LN=j;if(D)plantPage()}).catch(()=>{});
 Promise.all([fetch('data.json',NC).then(r=>r.json()),fetch('prices.csv',NC).then(r=>r.text())]).then(([d,csv])=>{
   D=d;
   P=csv.trim().split('\n').slice(1).map(l=>{const [dt,o,h,lw,c,a,v]=l.split(',');return {d:dt,o:+o,h:+h,l:+lw,c:+c,a:+a||+c,v:+v}}).filter(r=>r.c>0).sort((x,y)=>x.d<y.d?-1:1);
-  computeTA();overview();financials();taTable();rest();if(LJ)landPage();route();
+  computeTA();overview();financials();taTable();rest();if(LJ)landPage();if(LN)plantPage();route();
   const sp=new ResizeObserver(()=>{spark();if(location.hash==='#technical')drawTA()});sp.observe($('#spark').parentElement);
   const tp=new ResizeObserver(()=>{if(location.hash==='#technical')drawTA()});tp.observe($('#pc').parentElement);
 }).catch(e=>{$('#finding').textContent='Data could not be loaded: '+e.message});

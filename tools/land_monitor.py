@@ -7,9 +7,13 @@ Reads Sentinel-2 L2A Cloud-Optimised GeoTIFFs from the public AWS bucket
   land/YYYY-MM.jpg       newest clear image of each month
   land.json              scene log with a simple change index
 
+Two sites: the old plant land (default, files in land/ and land.json) and the
+new Al-Halal North plant near Al-Kharj (--site new, files in land/new/ and
+land_new.json).
+
 Usage:
-  python3 tools/land_monitor.py            # daily check
-  python3 tools/land_monitor.py --history  # rebuild yearly images
+  python3 tools/land_monitor.py [--site new]            # daily check
+  python3 tools/land_monitor.py [--site new] --history  # rebuild yearly images
 Needs: pip install rasterio pillow numpy
 """
 import json, os, re, sys, datetime as dt, urllib.request
@@ -20,13 +24,21 @@ from rasterio.features import rasterize
 from PIL import Image, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TILE = ("38", "R", "PN")
+SITES = {
+    "old": dict(tile=("38", "R", "PN"), center=(24.613, 46.794), half=2500, out="land", json="land.json", first=2019,
+                # Approximate outline of the cleared site, digitised from imagery (lat, lon)
+                poly=[[24.62089,46.77584],[24.62389,46.78181],[24.62375,46.79391],[24.61999,46.79435],[24.62014,46.80842],[24.61028,46.81396],[24.60642,46.81539],[24.60355,46.81065],[24.60574,46.79686],[24.60765,46.788],[24.60911,46.77962],[24.61233,46.77473],[24.61683,46.77578]]),
+    "new": dict(tile=("38", "R", "QN"), center=(24.6982, 47.5449), half=4000, out="land/new", json="land_new.json", first=2017,
+                # Approximate outline of the fenced plant compound, digitised from imagery (lat, lon)
+                poly=[[24.72752,47.53181],[24.70316,47.55729],[24.68647,47.53796],[24.70993,47.50821]]),
+}
+SITE = sys.argv[sys.argv.index("--site") + 1] if "--site" in sys.argv else "old"
+S = SITES[SITE]
+TILE, CENTER, HALF, POLY = S["tile"], S["center"], S["half"], S["poly"]
+OUT = os.path.join(ROOT, S["out"]); JSON = os.path.join(ROOT, S["json"])
+os.makedirs(OUT, exist_ok=True)
 BUCKET = "https://sentinel-cogs.s3.us-west-2.amazonaws.com"
-CENTER = (24.613, 46.794)          # lat, lon
-HALF = 2500                        # metres either side of the centre
 PX = 800                           # output image size
-# Approximate outline of the cleared site, digitised from imagery (lat, lon)
-POLY = [[24.62089,46.77584],[24.62389,46.78181],[24.62375,46.79391],[24.61999,46.79435],[24.62014,46.80842],[24.61028,46.81396],[24.60642,46.81539],[24.60355,46.81065],[24.60574,46.79686],[24.60765,46.788],[24.60911,46.77962],[24.61233,46.77473],[24.61683,46.77578]]
 
 xs, ys = wt("EPSG:4326", "EPSG:32638", [CENTER[1]], [CENTER[0]])
 X0, Y0 = xs[0], ys[0]
@@ -73,24 +85,24 @@ def change(a, b):
     return round(float((np.abs(g1 - g2)[m] > 1.0).mean() * 100), 2)   # % of site pixels that changed clearly
 
 def save(img, name):
-    img.save(os.path.join(ROOT, "land", name), quality=85)
+    img.save(os.path.join(OUT, name), quality=85)
 
 def history():
     out = []
-    for y in range(2019, dt.date.today().year + 1):
-        for sid in reversed(scenes(y, 12) or scenes(y, 11)):
+    for y in range(S["first"], dt.date.today().year + 1):
+        for sid in sorted(scenes(y, 12) or scenes(y, 11), key=lambda s: s.split("_")[2], reverse=True):
             c = clear_fraction(sid)
             if c > 0.98:
                 save(image(sid), f"{y}.jpg"); out.append({"year": y, "scene": sid, "date": sid.split("_")[2]}); print(y, sid, round(c, 3)); break
     return out
 
 def daily():
-    path = os.path.join(ROOT, "land.json")
+    path = JSON
     D = json.load(open(path)) if os.path.exists(path) else {"log": []}
     last = D["log"][-1]["scene"] if D["log"] else ""
     today = dt.date.today(); prev = today.replace(day=1) - dt.timedelta(days=1)
     cand = [s for s in scenes(prev.year, prev.month) + scenes(today.year, today.month) if s.split("_")[2] > (last.split("_")[2] if last else "0")]
-    prev_img = Image.open(os.path.join(ROOT, "land", "latest.jpg")) if os.path.exists(os.path.join(ROOT, "land", "latest.jpg")) else None
+    prev_img = Image.open(os.path.join(OUT, "latest.jpg")) if os.path.exists(os.path.join(OUT, "latest.jpg")) else None
     for sid in sorted(cand, key=lambda s: s.split("_")[2]):
         c = clear_fraction(sid)
         d = sid.split("_")[2]; iso = f"{d[:4]}-{d[4:6]}-{d[6:]}"
@@ -106,7 +118,7 @@ def daily():
 
 if __name__ == "__main__":
     if "--history" in sys.argv:
-        H = history(); p = os.path.join(ROOT, "land.json")
+        H = history(); p = JSON
         D = json.load(open(p)) if os.path.exists(p) else {"log": []}
         D["history"] = H; json.dump(D, open(p, "w"), ensure_ascii=False, indent=1)
     daily()
