@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-27",
-  "priceThrough": "2026-12-24",
+  "updated": "2026-12-28",
+  "priceThrough": "2026-12-27",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1496,6 +1496,174 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-28",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الاثنين 28 ديسمبر 2026",
+    "en": "Pre-open report: Monday 28 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "وقائع جلسة الأحد",
+      "en": "Sunday session facts"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.49 ريال بانخفاض 0.33 (−1.85%)، وهو أدنى إغلاق في 52 أسبوعًا بعد كسر دعم 17.74.",
+       "en": "Closed at SAR 17.49, down 0.33 (−1.85%), the lowest close in 52 weeks after breaking the 17.74 support.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 591,192 سهمًا بقيمة 10.4 مليون ريال في 1,455 صفقة، أعلى بنحو 83% من متوسط الجلسات العشر.",
+       "en": "Volume 591,192 shares worth SAR 10.4m in 1,455 trades, about 83% above the 10-session average.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −1.85% (من 17.82)، ومنذ بداية السنة −25.0%.",
+       "en": "Week to date −1.85% (from 17.82); year to date −25.0%.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "تاسي أغلق عند 9,765.00 نقطة (−0.66%).",
+       "en": "TASI closed at 9,765.00 (−0.66%).",
+       "src": [
+        {
+         "t": "Mubasher TASI",
+         "u": "https://www.mubasher.info/markets/TDWL"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "نطاق جلسة الأحد سيُضاف عند نشر البيانات الكاملة.",
+       "en": "Sunday's range will be added when full data is published.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات تداول",
+      "en": "Tadawul disclosures"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات جديدة لليمامة.",
+       "en": "No new Yamama disclosures.",
+       "src": [
+        {
+         "t": "Saudi Exchange announcements",
+         "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأخبار والتحليلات",
+      "en": "News and analysis"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة عن الشركة.",
+       "en": "No new company news.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      },
+      {
+       "k": "analyst",
+       "ar": "مباشر للأبحاث (24 ديسمبر) حذّر من أن الإغلاق دون 17.74 قد يمدد موجة التراجع، وهو ما حدث الأحد.",
+       "en": "Mubasher Research (24 Dec) warned a close below 17.74 could extend the decline, which happened on Sunday.",
+       "src": [
+        {
+         "t": "Mubasher Research",
+         "u": "https://www.mubasher.info/news/21594727"
+        }
+       ]
+      },
+      {
+       "k": "opinion",
+       "ar": "الكسر جاء بكمية مرتفعة، ما يرجّح أنه بيع فعلي وليس تذبذبًا عابرًا، وقد يكون جزء منه لإعادة توازن المحافظ قبل نهاية السنة.",
+       "en": "The break came on heavy volume, suggesting real selling rather than noise; some may be year-end portfolio rebalancing.",
+       "src": []
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد. صورة الأرض الفضائية بتاريخ 27 ديسمبر دون تغيّر يُذكر.",
+       "en": "Nothing new. Land satellite image of 27 Dec shows no notable change.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "هل يستعيد السهم 17.74 أم يواصل الهبوط؛ الكمية ستحسم ذلك.",
+       "en": "Whether the stock reclaims 17.74 or keeps falling; volume will tell.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "مستوى 17.0 هو الحاجز النفسي التالي.",
+       "en": "SAR 17.0 is the next psychological level.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-27",
    "slot": "am",
