@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-29",
-  "priceThrough": "2026-12-28",
+  "priceThrough": "2026-12-29",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1496,6 +1496,127 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-29",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الثلاثاء 29 ديسمبر 2026",
+    "en": "After-close report: Tuesday 29 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.50 ريال بانخفاض 0.20 (−1.13%)، بنطاق 17.35 إلى 17.76. القاع اليومي 17.35 أدنى مستوى في 52 أسبوعًا.",
+       "en": "Closed at SAR 17.50, down 0.20 (−1.13%), range 17.35 to 17.76. The intraday low of 17.35 is a new 52-week low.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 488,609 سهمًا، أعلى بنحو 50% من متوسط الجلسات العشر.",
+       "en": "Volume 488,609 shares, about 50% above the 10-session average.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −1.8% (من 17.82)، ومنذ بداية السنة −25.0%.",
+       "en": "Week to date −1.8% (from 17.82); year to date −25.0%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "analyst",
+       "ar": "متوسط السعر المستهدف للمحللين على StockAnalysis عند 29.54 ريال (تقييم: شراء قوي)، ومكرر الربحية 6.8 مرة والعائد 5.7%.",
+       "en": "StockAnalysis shows an average analyst target of SAR 29.54 (Strong Buy), P/E 6.8x and a 5.7% yield.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة والأخبار",
+      "en": "Company disclosures and news"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة على صفحة السهم في مباشر.",
+       "en": "No new items on Mubasher's stock page.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة غدًا",
+      "en": "What to watch tomorrow"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "الضغط البيعي مستمر بكميات فوق المتوسط؛ 17.0 مستوى نفسي تالٍ، واستعادة 17.74 ضرورية لتحسن الصورة.",
+       "en": "Selling continues on above-average volume; 17.0 is the next psychological level, and reclaiming 17.74 is needed to improve the picture.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "غدًا آخر جلسات السنة تقريبًا؛ قد يتأثر الإغلاق بتسويات نهاية العام.",
+       "en": "Tomorrow is among the last sessions of the year; year-end positioning may affect the close.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-29",
    "slot": "am",
