@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-30",
-  "priceThrough": "2026-12-29",
+  "priceThrough": "2026-12-30",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1496,6 +1496,116 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-30",
+   "slot": "pm",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما بعد الإغلاق: الأربعاء 30 ديسمبر 2026",
+    "en": "After-close report: Wednesday 30 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة اليوم",
+      "en": "Today's session"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.36 ريال بانخفاض 0.14 (−0.80%)، بنطاق 17.22 إلى 17.54. الإغلاق والقاع اليومي هما الأدنى في 52 أسبوعًا.",
+       "en": "Closed at SAR 17.36, down 0.14 (−0.80%), range 17.22 to 17.54. Both the close and the intraday low are 52-week lows.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 607,165 سهمًا، أعلى بنحو 70% من متوسط الجلسات العشر.",
+       "en": "Volume 607,165 shares, about 70% above the 10-session average.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −2.6% ومنذ بداية السنة −25.6%.",
+       "en": "Week to date −2.6%; year to date −25.6%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات الشركة والأخبار",
+      "en": "Company disclosures and news"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة على صفحة السهم في مباشر.",
+       "en": "No new items on Mubasher's stock page.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة غدًا (آخر جلسة في 2026)",
+      "en": "What to watch tomorrow (last session of 2026)"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "ثلاث جلسات متتالية بكميات فوق المتوسط وقيعان أدنى؛ الضغط البيعي لم يتوقف بعد.",
+       "en": "Three straight sessions of above-average volume and lower lows; the selling has not stopped yet.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "إغلاق الغد يحدد أداء السنة؛ عند هذا السعر الخسارة السنوية نحو 25.6%.",
+       "en": "Tomorrow's close sets the full-year result; at today's price the annual loss is about 25.6%.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-30",
    "slot": "am",
