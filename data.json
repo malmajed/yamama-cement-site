@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "priceThrough": "2026-12-29",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1496,6 +1496,127 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-30",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الأربعاء 30 ديسمبر 2026",
+    "en": "Pre-open report: Wednesday 30 December 2026"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "وقائع جلسة الثلاثاء",
+      "en": "Tuesday session facts"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.50 ريال (−1.13%)، بنطاق 17.35 إلى 17.76؛ القاع 17.35 هو الأدنى في 52 أسبوعًا.",
+       "en": "Closed at SAR 17.50 (−1.13%), range 17.35 to 17.76; the 17.35 low is a 52-week low.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 488,609 سهمًا، أعلى بنحو 50% من متوسط الجلسات العشر.",
+       "en": "Volume 488,609 shares, about 50% above the 10-session average.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −1.8%، ومنذ بداية السنة −25.0%.",
+       "en": "Week to date −1.8%; year to date −25.0%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "analyst",
+       "ar": "متوسط السعر المستهدف 29.54 ريال (شراء قوي)، ومكرر الربحية نحو 6.8 مرة.",
+       "en": "Average analyst target SAR 29.54 (Strong Buy); P/E about 6.8x.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات تداول والأخبار",
+      "en": "Tadawul disclosures and news"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "تعذّر فتح مباشر هذا الصباح (حماية الموقع)، فلم يُتحقق من أخبار أو مؤشر تاسي؛ لا أخبار جديدة حتى أمس.",
+       "en": "Mubasher was blocked by its bot check this morning, so news and TASI were not checked; there was no new news as of yesterday.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "صمود 17.35؛ كسره يقرّب السهم من 17.0.",
+       "en": "Whether 17.35 holds; a break brings 17.0 into view.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "بيانات مبيعات الأسمنت لديسمبر وإغلاق السنة غدًا.",
+       "en": "December cement sales data, and the year-end close tomorrow.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-29",
    "slot": "pm",
