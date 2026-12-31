@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "priceThrough": "2026-12-30",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
@@ -1496,6 +1496,116 @@
   }
  },
  "reports": [
+  {
+   "d": "2026-12-31",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "تقرير ما قبل الافتتاح: الخميس 31 ديسمبر 2026 (آخر جلسة في السنة)",
+    "en": "Pre-open report: Thursday 31 December 2026 (last session of the year)"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "وقائع جلسة الأربعاء",
+      "en": "Wednesday session facts"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.36 ريال (−0.80%)، بنطاق 17.22 إلى 17.54؛ الإغلاق والقاع هما الأدنى في 52 أسبوعًا.",
+       "en": "Closed at SAR 17.36 (−0.80%), range 17.22 to 17.54; both the close and the low are 52-week lows.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 607,165 سهمًا، أعلى بنحو 70% من متوسط الجلسات العشر، وثالث جلسة متتالية بكمية فوق المتوسط.",
+       "en": "Volume 607,165 shares, about 70% above the 10-session average, the third straight above-average session.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "منذ بداية الأسبوع −2.6%، ومنذ بداية السنة −25.6%.",
+       "en": "Week to date −2.6%; year to date −25.6%.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "إفصاحات تداول والأخبار",
+      "en": "Tadawul disclosures and news"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا أخبار جديدة على صفحة السهم في مباشر.",
+       "en": "No new items on Mubasher's stock page.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد.",
+       "en": "Nothing new.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة اليوم",
+      "en": "What to watch today"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "إغلاق اليوم يحدد أداء 2026 (الأساس 23.32 بنهاية 2025).",
+       "en": "Today's close sets the 2026 result (base: 23.32 at end-2025).",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "بعد نهاية السنة: بيانات مبيعات ديسمبر مطلع يناير، والنتائج السنوية متوقعة نحو 25 فبراير.",
+       "en": "After year-end: December sales data in early January, and annual results expected around 25 February.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-30",
    "slot": "pm",
