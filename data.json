@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-31",
-  "priceThrough": "2026-12-30",
+  "updated": "2027-01-01",
+  "priceThrough": "2026-12-31",
   "financialsThrough": "Q3 2026 (30 Sep 2026)",
   "ticker": "3020",
   "exchange": "Saudi Exchange (Tadawul)",
@@ -1496,6 +1496,127 @@
   }
  },
  "reports": [
+  {
+   "d": "2027-01-01",
+   "slot": "am",
+   "by": "auto",
+   "title": {
+    "ar": "ملخص الأسبوع ونهاية 2026",
+    "en": "Week and 2026 year-end summary"
+   },
+   "sections": [
+    {
+     "h": {
+      "ar": "جلسة الخميس (آخر جلسة في 2026)",
+      "en": "Thursday (last session of 2026)"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "أغلق السهم عند 17.44 ريال (+0.46%)، بنطاق 17.17 إلى 17.45؛ القاع 17.17 أدنى مستوى في 52 أسبوعًا، ثم ارتد ليغلق قرب أعلى الجلسة.",
+       "en": "Closed at SAR 17.44 (+0.46%), range 17.17 to 17.45; the 17.17 low is a 52-week low, then it recovered to close near the session high.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "الكمية 459,779 سهمًا.",
+       "en": "Volume 459,779 shares.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "الأسبوع والسنة",
+      "en": "The week and the year"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "الأسبوع (27 إلى 31 ديسمبر): −2.1% من 17.82 إلى 17.44، بكميات أعلى من المتوسط في معظم الجلسات.",
+       "en": "Week (27–31 Dec): −2.1%, from 17.82 to 17.44, on above-average volume in most sessions.",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "أداء 2026: −25.2% (من 23.32 إلى 17.44). أعلى سعر في السنة 28.14 (2026-02-03) وأدنى سعر 17.17 (2026-12-31).",
+       "en": "2026 performance: −25.2% (from 23.32 to 17.44). Year high 28.14 (2026-02-03), year low 17.17 (2026-12-31).",
+       "src": [
+        {
+         "t": "StockAnalysis",
+         "u": "https://stockanalysis.com/quote/tadawul/3020/history/"
+        }
+       ]
+      },
+      {
+       "k": "fact",
+       "ar": "لا إفصاحات أو أخبار جديدة عن الشركة هذا الأسبوع.",
+       "en": "No new company disclosures or news this week.",
+       "src": [
+        {
+         "t": "Mubasher",
+         "u": "https://www.mubasher.info/markets/TDWL/stocks/3020"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "العقود والأطراف ذات العلاقة ومصنع الخرج والأرض القديمة والتوزيعات",
+      "en": "Contracts, related parties, Al-Kharj, old land and dividends"
+     },
+     "items": [
+      {
+       "k": "fact",
+       "ar": "لا جديد في صور الأرض القديمة أو المصنع الجديد.",
+       "en": "No change in the old land or new plant images.",
+       "src": [
+        {
+         "t": "Sentinel-2 / site land page",
+         "u": "https://malmajed.github.io/yamama-cement-site/#land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": {
+      "ar": "ما يستحق المتابعة الأحد 3 يناير",
+      "en": "What to watch on Sunday 3 January"
+     },
+     "items": [
+      {
+       "k": "opinion",
+       "ar": "الارتداد من 17.17 يوم الخميس أول إشارة لتوقف البيع؛ يحتاج تأكيدًا باستعادة 17.74.",
+       "en": "Thursday's rebound from 17.17 is a first sign selling may pause; it needs confirmation by reclaiming 17.74.",
+       "src": []
+      },
+      {
+       "k": "opinion",
+       "ar": "بيانات مبيعات الأسمنت لشهر ديسمبر متوقعة خلال الأسبوع الأول من يناير، والنتائج السنوية نحو 25 فبراير.",
+       "en": "December cement sales data is expected in the first week of January; annual results around 25 February.",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-31",
    "slot": "am",
